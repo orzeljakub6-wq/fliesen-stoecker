@@ -8,7 +8,8 @@ export default async function (req) {
     const { request_id } = await req.json();
     if (!request_id || typeof request_id !== "string") return Response.json({ error: "request_id fehlt" }, { status: 400 });
 
-    const r = await base44.asServiceRole.entities.ProjectRequest.get(request_id);
+    let r = null;
+    try { r = await base44.asServiceRole.entities.ProjectRequest.get(request_id); } catch { r = null; }
     if (!r) return Response.json({ error: "Nicht gefunden" }, { status: 404 });
     // Nur für frisch eingegangene Anfragen senden
     if (Date.now() - new Date(r.created_date).getTime() > 15 * 60 * 1000) return Response.json({ skipped: true });
