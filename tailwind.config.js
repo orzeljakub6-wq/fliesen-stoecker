@@ -11,6 +11,11 @@ module.exports = {
   			sm: 'calc(var(--radius) - 4px)'
   		},
   		colors: {
+  			bone: '#FAF9F6',
+  			sand: '#F2EFE9',
+  			bordeaux: { DEFAULT: '#6B1D23', hover: '#561419' },
+  			anthracite: '#2D2D2A',
+  			stone: '#6D6D66',
   			background: 'hsl(var(--background))',
   			foreground: 'hsl(var(--foreground))',
   			card: {

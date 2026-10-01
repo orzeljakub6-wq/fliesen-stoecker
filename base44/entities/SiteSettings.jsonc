@@ -1,0 +1,101 @@
+{
+  "name": "SiteSettings",
+  "type": "object",
+  "properties": {
+    "company_name": {
+      "type": "string",
+      "default": "Fliesen St\u00f6cker"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "street": {
+      "type": "string"
+    },
+    "zip": {
+      "type": "string"
+    },
+    "city": {
+      "type": "string"
+    },
+    "opening_hours": {
+      "type": "string",
+      "description": "Mehrzeilig"
+    },
+    "instagram_url": {
+      "type": "string"
+    },
+    "facebook_url": {
+      "type": "string"
+    },
+    "maps_embed_url": {
+      "type": "string"
+    },
+    "tour_3d_url": {
+      "type": "string"
+    },
+    "die_meister_url": {
+      "type": "string"
+    },
+    "google_rating": {
+      "type": "number"
+    },
+    "google_review_count": {
+      "type": "integer"
+    },
+    "google_reviews_url": {
+      "type": "string"
+    },
+    "banner_active": {
+      "type": "boolean",
+      "default": false
+    },
+    "banner_headline": {
+      "type": "string"
+    },
+    "banner_text": {
+      "type": "string"
+    },
+    "banner_link": {
+      "type": "string"
+    },
+    "banner_link_text": {
+      "type": "string"
+    },
+    "impressum_markdown": {
+      "type": "string"
+    },
+    "datenschutz_markdown": {
+      "type": "string"
+    },
+    "logo_url": {
+      "type": "string"
+    },
+    "notification_email": {
+      "type": "string",
+      "default": "info@fliesen-stoecker.de"
+    }
+  },
+  "required": [],
+  "rls": {
+    "read": {},
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

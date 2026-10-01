@@ -1,0 +1,40 @@
+{
+  "description": "Sendet bei jeder neuen Projektanfrage eine E-Mail an die Benachrichtigungsadresse.",
+  "name": "Neue Anfrage \u2013 E-Mail-Benachrichtigung",
+  "trigger": {
+    "condition": null,
+    "config": {
+      "trigger_type": "entity",
+      "events": [
+        "create"
+      ],
+      "entity_name": "ProjectRequest"
+    }
+  },
+  "definition": {
+    "document": {
+      "dsl": "1.0.0",
+      "name": "neue_anfrage_benachrichtigung",
+      "version": "1.0",
+      "namespace": "base44"
+    },
+    "do": [
+      {
+        "send_notification": {
+          "call": "invoke_backend_function",
+          "with": {
+            "function_name": "notifyNewRequest",
+            "args": {
+              "request_id": "${ .trigger.entity_id }"
+            }
+          },
+          "then": "end",
+          "x-base44": {
+            "title": "E-Mail senden",
+            "description": "An Benachrichtigungsadresse"
+          }
+        }
+      }
+    ]
+  }
+}

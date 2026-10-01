@@ -1,0 +1,95 @@
+{
+  "name": "ProjectRequest",
+  "type": "object",
+  "properties": {
+    "category": {
+      "type": "string"
+    },
+    "project_type": {
+      "type": "string"
+    },
+    "stage": {
+      "type": "string"
+    },
+    "timeframe": {
+      "type": "string"
+    },
+    "message": {
+      "type": "string"
+    },
+    "attachments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "uri": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "first_name": {
+      "type": "string"
+    },
+    "last_name": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "zip": {
+      "type": "string"
+    },
+    "city": {
+      "type": "string"
+    },
+    "privacy_accepted": {
+      "type": "boolean"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "neu",
+        "in_bearbeitung",
+        "abgeschlossen"
+      ],
+      "default": "neu"
+    },
+    "source_page": {
+      "type": "string"
+    },
+    "internal_note": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "category",
+    "first_name",
+    "last_name",
+    "email",
+    "phone"
+  ],
+  "rls": {
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}
