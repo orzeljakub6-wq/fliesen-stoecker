@@ -8,15 +8,17 @@ import Logo from "./Logo";
 export default function MobileMenu({ open, onClose, phone, tel }) {
   const [servicesOpen, setServicesOpen] = useState(true);
   const closeRef = useRef(null);
+  const onCloseRef = useRef(onClose);
+  onCloseRef.current = onClose;
 
   useEffect(() => {
     if (!open) return;
     document.body.style.overflow = "hidden";
     closeRef.current?.focus();
-    const onKey = (e) => e.key === "Escape" && onClose();
+    const onKey = (e) => e.key === "Escape" && onCloseRef.current();
     document.addEventListener("keydown", onKey);
     return () => { document.body.style.overflow = ""; document.removeEventListener("keydown", onKey); };
-  }, [open, onClose]);
+  }, [open]);
 
   const linkCls = ({ isActive }) => `block py-3.5 text-xl font-semibold border-b border-anthracite/10 ${isActive ? "text-bordeaux" : "text-anthracite"}`;
   return (
