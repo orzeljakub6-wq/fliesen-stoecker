@@ -7,7 +7,7 @@ import { setConsent } from "@/lib/consent";
 import { toast } from "@/components/ui/use-toast";
 import Logo from "./Logo";
 
-const COMPANY = [["Ausstellung", "/ausstellung"], ["Über uns", "/ueber-uns"], ["Kontakt", "/kontakt"], ["Downloads", "/downloads"]];
+const COMPANY = [["Ausstellung", "/ausstellung"], ["Über uns", "/ueber-uns"], ["Kontakt", "/kontakt"]];
 const LOCAL = [["Fliesenleger Recklinghausen", "/fliesenleger-recklinghausen"], ["Fliesenleger Herne", "/fliesenleger-herne"], ["Fliesenleger Gelsenkirchen", "/fliesenleger-gelsenkirchen"]];
 const col = "text-xs font-semibold uppercase tracking-[0.14em] text-bone/60";
 const link = "hover:text-bone transition-colors";
