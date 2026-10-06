@@ -5,7 +5,7 @@ import Lightbox from "@/components/ui/Lightbox";
 import { IMG } from "@/lib/siteData";
 
 const ITEMS = [
-  { src: IMG.echt_showroom, alt: "Musterständer, Musterdusche und Treppe in der Fliesenausstellung", caption: "Blick in die Ausstellung – Musterständer, Musterdusche und Treppenmuster", col: "md:col-span-12", aspect: "aspect-[16/9] md:aspect-[3/1]" },
+  { src: IMG.echt_showroom, alt: "Überblick über die Fliesenausstellung", caption: "Blick in die Ausstellung", col: "md:col-span-12", aspect: "aspect-[16/9] md:aspect-[3/1]" },
   { src: IMG.echt_exterior, alt: "Meisterhaus von Fliesen Stöcker mit Ausstellung, Friedrich-Ebert-Str. 100", caption: "Das Meisterhaus mit Ausstellung und Parkplätzen direkt vor der Tür", col: "md:col-span-7", aspect: "aspect-[4/3]" },
   { src: IMG.naturstein, alt: "Natursteinmuster aus Travertin, Kalkstein, Schiefer und Marmor", col: "md:col-span-5", aspect: "aspect-[4/3] md:aspect-[4/5]" },
 ];

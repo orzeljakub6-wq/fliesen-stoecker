@@ -30,7 +30,7 @@ export default function Ausstellung() {
   useJsonLd("breadcrumb", breadcrumbLd(CRUMBS));
   return (
     <>
-      <PageHero image={IMG.echt_showroom} alt="Fliesenausstellung von Fliesen Stöcker mit Musterständern" label="Ausstellung" title="Unsere Fliesenausstellung am Meisterhaus." text="Eine große, gut sortierte Auswahl an Wand- und Bodenfliesen, Großformaten, Naturstein und Cotto – mit Beratung von qualifizierten Mitarbeitern und Fliesenlegermeistern." breadcrumb={<PageBreadcrumb items={CRUMBS} />}>
+      <PageHero image={IMG.echt_showroom} alt="Überblick über die Fliesenausstellung von Fliesen Stöcker" label="Ausstellung" title="Unsere Fliesenausstellung am Meisterhaus." text="Eine große, gut sortierte Auswahl an Wand- und Bodenfliesen, Großformaten, Naturstein und Cotto – mit Beratung von qualifizierten Mitarbeitern und Fliesenlegermeistern." breadcrumb={<PageBreadcrumb items={CRUMBS} />}>
         <Link to="/kontakt#anfrage" className="btn-primary">Beratung vereinbaren</Link>
         <a href="#rundgang" className="btn-ghost-light">Virtueller Rundgang</a>
       </PageHero>

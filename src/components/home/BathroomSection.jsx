@@ -9,7 +9,7 @@ const TOPICS = ["Badsanierung", "Badgestaltung", "3D-Planung", "Großformatflies
 
 export default function BathroomSection() {
   return (
-    <SplitSection image={IMG.badsanierung} alt="Barrierefreies Bad mit bodengleicher Dusche und großformatigen Fliesen" reverse className="bg-sand">
+    <SplitSection image={IMG.badsanierung} alt="Saniertes Bad mit bodengleicher Dusche und Fliesen in Marmoroptik" reverse className="bg-sand">
       <SectionHeader label="Bad & Sanierung" title="Ein Bad, das geplant ist – nicht nur gefliest." />
       <p className="mt-5 text-stone text-lg">Aufteilung, Materialien und Ablauf klären wir, bevor gearbeitet wird. So läuft die Umsetzung ruhig, und das Ergebnis trägt über Jahre.</p>
       <ul className="mt-7 grid sm:grid-cols-2 gap-x-6 gap-y-3">

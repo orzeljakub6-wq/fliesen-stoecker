@@ -19,7 +19,7 @@ export default function CraftSection() {
           <Reveal className="col-span-3">
             <figure>
               <div className="aspect-[3/4] overflow-hidden rounded-[4px] bg-sand">
-                <Image src={IMG.echt_verlegung} alt="Mit Glasmosaik geflieste Sitzbank auf großformatigem Bodenbelag – Kundenprojekt" loading="lazy" className="h-full w-full object-cover" />
+                <Image src={IMG.echt_verlegung} alt="Verlegung großformatiger Platten auf einer Terrasse" loading="lazy" className="h-full w-full object-cover" />
               </div>
               <figcaption className="mt-2 text-xs text-stone">Mosaikbank auf Großformat – aus einem Kundenprojekt</figcaption>
             </figure>

@@ -41,7 +41,7 @@ export const IMG = {
   projektBad: p("bad-walk-in-dusche-ornamentboden.jpg"),
   projektWohnraum: p("vn-wohnraum-nachher.jpg"),
   projektTerrasse: p("terrasse-grossformat-backsteinhaus.jpg"),
-  projektTreppe: p("vn-wohnraum-nachher.jpg"),
+  projektTreppe: p("vn-eingangstreppe-nachher.jpg"),
   holzoptik: p("kueche-grossformat-boden.jpg"),
   naturstein: p("ausstellung-musterstaender-natursteinplatten.jpg"),
   material: p("ausstellung-xlight-grossformate.jpg"),
@@ -59,7 +59,7 @@ export const IMG = {
 
 // Logo des Netzwerks „Die Meister“ (fest im Projekt)
 export const DIE_MEISTER_LOGO = p("die-meister-logo.png");
-export const LOGO_FALLBACK = "https://www.fliesen-stoecker.de/images/logo.png";
+export const LOGO_FALLBACK = p("logo.png");
 export const SITE_URL = "https://www.fliesen-stoecker.de";
 
 export const NAV = [

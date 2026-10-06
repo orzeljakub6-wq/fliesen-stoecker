@@ -36,7 +36,7 @@ export default function Hero() {
         </div>
         <motion.div {...fade(0.2)} className="lg:col-span-7 relative pb-16 sm:pb-20">
           <div className="aspect-[4/3] sm:aspect-[16/10] overflow-hidden rounded-[4px] bg-bone/5">
-            <Image src={IMG.echt_showroom} alt="Blick in die Fliesenausstellung von Fliesen Stöcker mit Musterständern und Musterduschen" fetchpriority="high" loading="eager" className="h-full w-full object-cover" />
+            <Image src={IMG.echt_showroom} alt="Blick in die Fliesenausstellung von Fliesen Stöcker" fetchpriority="high" loading="eager" className="h-full w-full object-cover" />
           </div>
           <figure className="absolute left-4 sm:left-8 bottom-0 w-[46%] sm:w-[38%] rounded-[4px] bg-anthracite p-1.5 shadow-xl">
             <div className="aspect-[4/3] overflow-hidden rounded-[2px]">

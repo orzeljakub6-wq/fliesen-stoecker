@@ -49,7 +49,7 @@ export const SERVICE_PAGES = {
     gallery: [
       g(IMG.projektBad, "Bad mit Wandfliesen in Marmoroptik und gefliester Wanne"),
       g(IMG.baeder, "Bad mit großformatigen Fliesen und bodengleicher Dusche"),
-      g(IMG.badsanierung, "Barrierefreie Dusche mit großformatigen Fliesen"),
+      g(IMG.badsanierung, "Saniertes Bad mit bodengleicher Dusche in Marmoroptik"),
     ],
     faq: [
       q("Muss für eine neue Dusche das ganze Bad raus?", "Nein. Bei einer Teilsanierung erneuern wir gezielt Dusche, Wanne oder einzelne Wandflächen. Ob das sinnvoll ist, klären wir nach einem Blick auf Abdichtung und Untergrund."),
@@ -124,7 +124,7 @@ export const SERVICE_PAGES = {
     ],
     gallery: [
       g(IMG.treppen, "Treppe in Blockstufenoptik aus Naturstein"),
-      g(IMG.projektTreppe, "Anthrazitfarbene Großformattreppe"),
+      g(IMG.projektTreppe, "Gefliester Eingang mit Treppenstufen"),
       g(IMG.eingang, "Eingangsbereich mit Treppenanschluss"),
     ],
     faq: [
@@ -165,7 +165,7 @@ export const SERVICE_PAGES = {
     gallery: [
       g(IMG.boden, "Frisch versiegelter Natursteinboden"),
       g(IMG.naturstein, "Natursteinmuster in verschiedenen Oberflächen"),
-      g(IMG.projektTerrasse, "Aufgefrischte Natursteinterrasse"),
+      g(IMG.projektTerrasse, "Terrasse mit großformatigen Platten"),
     ],
     faq: [
       q("Lohnt sich die Aufbereitung statt eines neuen Bodens?", "Oft ja. Viele Naturstein- und Fliesenböden lassen sich reinigen, auffrischen und versiegeln – schneller und günstiger als ein Austausch."),
@@ -231,7 +231,7 @@ export const SERVICE_PAGES = {
       t("Verlegearten", "Lose auf Splitt, auf Stelzlagern oder fest im Drainmörtel."),
     ],
     gallery: [
-      g(IMG.projektTerrasse, "Terrasse mit Natursteinplatten und Stufen"),
+      g(IMG.projektTerrasse, "Terrasse mit Plattenbelag am Backsteinhaus"),
       g(IMG.terrassen, "Gartenterrasse mit Großformatplatten"),
       g(IMG.holzoptik, "Übergang von Wohnraum zur Terrasse"),
     ],
@@ -267,7 +267,7 @@ export const SERVICE_PAGES = {
     ],
     gallery: [
       g(IMG.eingang, "Eingangsbereich mit Großformatfliesen"),
-      g(IMG.projektTreppe, "Treppe im Eingangsbereich"),
+      g(IMG.projektTreppe, "Gefliester Hauseingang mit Stufen"),
       g(IMG.wohnraum, "Übergang vom Flur in den Wohnraum"),
     ],
     faq: [

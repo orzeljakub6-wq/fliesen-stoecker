@@ -12,7 +12,7 @@ export default function ShowroomSection() {
         <div className="grid gap-4 md:gap-6 md:grid-cols-12">
           <Reveal className="md:col-span-8">
             <div className="aspect-[16/9] md:aspect-[16/8] overflow-hidden rounded-[4px] bg-bone">
-              <Image src={IMG.echt_showroom} alt="Fliesenausstellung von Fliesen Stöcker mit Musterständern, Musterdusche und Treppe" loading="lazy" className="h-full w-full object-cover" />
+              <Image src={IMG.echt_showroom} alt="Überblick über die Fliesenausstellung im Meisterhaus" loading="lazy" className="h-full w-full object-cover" />
             </div>
           </Reveal>
           <Reveal className="md:col-span-4" delay={0.08}>
