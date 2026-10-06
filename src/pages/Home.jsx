@@ -10,6 +10,7 @@ import ServicesGrid from "@/components/home/ServicesGrid";
 import BathroomSection from "@/components/home/BathroomSection";
 import NetworkSection from "@/components/home/NetworkSection";
 import ProjectsGallery from "@/components/home/ProjectsGallery";
+import BeforeAfterSection from "@/components/home/BeforeAfterSection";
 import LeadSection from "@/components/home/LeadSection";
 import ContactSection from "@/components/home/ContactSection";
 
@@ -30,6 +31,7 @@ export default function Home() {
       <BathroomSection />
       <NetworkSection />
       <ProjectsGallery />
+      <BeforeAfterSection className="bg-sand" limit={6} />
       <LeadSection />
       <ContactSection />
     </>
