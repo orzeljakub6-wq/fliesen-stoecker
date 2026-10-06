@@ -61,7 +61,7 @@ export default function ReviewsCarousel({ className = "bg-sand" }) {
       {REVIEWS.length > 0 && (
         <div ref={track} onScroll={update} className="flex gap-6 overflow-x-auto snap-x snap-mandatory no-scrollbar pb-2 px-5 sm:px-8 lg:pl-[max(3rem,calc((100vw-1320px)/2+3rem))] lg:pr-12 scroll-px-5 sm:scroll-px-8 lg:scroll-pl-[max(3rem,calc((100vw-1320px)/2+3rem))]">
           {REVIEWS.map((r, i) => (
-            <article key={`${r.author_name}-${i}`} className="snap-start shrink-0 w-[85%] sm:w-[420px] flex flex-col rounded-[4px] border border-anthracite/10 bg-bone p-6 md:p-8">
+            <article key={`${r.author_name}-${i}`} className="snap-start shrink-0 w-[85%] sm:w-[420px] flex flex-col rounded-[4px] border border-anthracite/10 bg-white p-6 md:p-8">
               <Stars rating={r.rating} />
               <p className="mt-4 flex-1 text-[15px] leading-relaxed">„{r.text}“</p>
               <footer className="mt-6 flex items-center justify-between gap-4 text-sm">
