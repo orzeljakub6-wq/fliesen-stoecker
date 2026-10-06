@@ -11,6 +11,7 @@ import SectionHeader from "@/components/ui/SectionHeader";
 import Reveal from "@/components/ui/Reveal";
 import CtaBand from "@/components/ui/CtaBand";
 import { Image } from "@/components/ui/image";
+import BeforeAfterSection from "@/components/home/BeforeAfterSection";
 import ServiceNav from "@/components/services/ServiceNav";
 import ServiceFaq from "@/components/services/ServiceFaq";
 import { SERVICES, SITE_URL } from "@/lib/siteData";
@@ -87,6 +88,8 @@ export default function ServiceDetail() {
           <ImageGrid items={page.gallery} />
         </div>
       </section>
+
+      <BeforeAfterSection bereich={slug} className="bg-sand" label="Vorher & Nachher" title={`${service.title}: der Unterschied.`} />
 
       <ServiceFaq items={page.faq} />
       <ServiceNav current={slug} />
