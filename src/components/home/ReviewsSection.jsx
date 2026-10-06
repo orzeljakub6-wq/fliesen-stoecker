@@ -1,19 +1,15 @@
 import React from "react";
-import { useQuery } from "@tanstack/react-query";
 import { ArrowUpRight } from "lucide-react";
-import { base44 } from "@/api/base44Client";
 import Reveal from "@/components/ui/Reveal";
 import SectionHeader from "@/components/ui/SectionHeader";
 import Stars from "@/components/ui/Stars";
 import ReviewCard from "./ReviewCard";
 import { useSiteSettings } from "@/hooks/useSiteSettings";
+import { REVIEWS } from "@/lib/siteData";
 
 export default function ReviewsSection({ limit = 6, className = "bg-sand" }) {
   const s = useSiteSettings();
-  const { data: reviews = [] } = useQuery({
-    queryKey: ["reviews", limit],
-    queryFn: () => base44.entities.Review.filter({ visible: true }, "-review_date", limit),
-  });
+  const reviews = REVIEWS.slice(0, limit);
 
   return (
     <section id="bewertungen" className={`section ${className}`}>
@@ -34,7 +30,7 @@ export default function ReviewsSection({ limit = 6, className = "bg-sand" }) {
         {reviews.length > 0 && (
           <div className="-mx-5 px-5 sm:mx-0 sm:px-0 flex md:grid md:grid-cols-3 gap-4 md:gap-6 overflow-x-auto md:overflow-visible snap-x snap-mandatory no-scrollbar pb-2">
             {reviews.map((r, i) => (
-              <Reveal key={r.id} delay={(i % 3) * 0.06} className="snap-start shrink-0 w-[85%] sm:w-[60%] md:w-auto">
+              <Reveal key={`${r.author_name}-${i}`} delay={(i % 3) * 0.06} className="snap-start shrink-0 w-[85%] sm:w-[60%] md:w-auto">
                 <ReviewCard review={r} />
               </Reveal>
             ))}
