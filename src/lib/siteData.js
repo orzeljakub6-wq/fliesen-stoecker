@@ -114,16 +114,8 @@ export const REVIEWS = [
   { author_name: "Sportler rennrad", rating: 5, text: "Vollste Zufriedenheit / Fam. Koehler Angefangen mit einer sachkundigen und netten Beratung, raschen Terminvergabe, …", source: "Google" },
   { author_name: "Uwe Malik", rating: 5, text: "Wir haben unser Bad komplett renovieren lassen. Die Fa. Stöcker hat für die Handwerkskooperation „dieMeister“ die Projektleitung übernommen und auch die Fliesen …", source: "Google" },
   { author_name: "Marion Klatta", rating: 5, text: "Wir können Fliesen-Stöcker zu 100% empfehlen. Vom aussuchen der Fliesen, über die Beratung und Planung bis hin zur Fertigstellung des Badezimmers waren wir …", source: "Google" },
-  { author_name: "HD", rating: 4, text: "Es wurde eine gute Handwerkliche Arbeit von allen beteiligten abgeliefert. Die Komunikation mit unserem Hausinstallateuer und die gemeinsamen Arbeiten waren …", source: "Google" },
   { author_name: "Birgit Spichal", rating: 5, text: "Wir haben schon mehrfach Arbeiten von der Firma Stöcker bei uns durchführen lassen (Balkonsanierung, Badrenovierung u. Verlegung von neuen Bodenfliesen) und waren sowohl mit der Beratung als mit der Ausführung sehr zufrieden.", source: "Google" },
   { author_name: "Monika Walle", rating: 5, text: "Wir haben ein neues Bad bekommen, sowie eine Etage Steinfliesen in Holzoptik. Alle Arbeiten sind sehr gut ausgeführt worden. TOLLE BERATUNG und saubere Arbeit. Vielen Dank", source: "Google" },
-  { author_name: "Familie L", rating: 5, text: "Wir hatten schon 2 mal das kompetente Team hier bei uns und sind sehr zufrieden. …", source: "Google" },
-  { author_name: "Mareike Loock", rating: 5, text: "Wir können diese Firma uneingeschränkt empfehlen. Von der Planung bis zur Fertigstellung alles top.", source: "Google" },
-  { author_name: "Hendrik Eßers", rating: 5, text: "Kompetente und fachmännische Beratung. Große Auswahl. Wir sind erneut zufrieden.", source: "Google" },
-  { author_name: "Jörg Zurstraßen", rating: 5, text: "Gute Beratung und freundliches Personal", source: "Google" },
-  { author_name: "Ni Ni", rating: 5, text: "Sehr hilfsbereit und freundlich! Weiter so !", source: "Google" },
-  { author_name: "Wolfgang Egbert", rating: 5, text: "Von der Beratung bis zur Auftragsausführung alles Bestens!!!", source: "Google" },
-  { author_name: "Ilka Ginzel", rating: 5, text: "Sehr zu empfehlen!", source: "Google" },
 ];
 
 // Team-Fotos (fest im Projekt)
