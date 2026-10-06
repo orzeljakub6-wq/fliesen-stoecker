@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { Paperclip, X, Loader2 } from "lucide-react";
-import { base44 } from "@/api/base44Client";
+import { uploadAttachment } from "@/lib/contactApi";
 import { ERROR_TEXT } from "./formOptions";
 
 const MAX_FILES = 5;
@@ -30,7 +30,7 @@ export default function DetailsStep({ form, update, onUploading }) {
     try {
       const uploaded = [];
       for (const file of files) {
-        const { file_uri } = await base44.integrations.Core.UploadPrivateFile({ file });
+        const { file_uri } = await uploadAttachment(file);
         uploaded.push({ name: file.name, uri: file_uri });
       }
       update({ attachments: [...form.attachments, ...uploaded] });
