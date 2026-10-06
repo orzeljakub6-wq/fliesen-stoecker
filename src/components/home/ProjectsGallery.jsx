@@ -1,6 +1,4 @@
 import React, { useState } from "react";
-import { useQuery } from "@tanstack/react-query";
-import { base44 } from "@/api/base44Client";
 import { Image } from "@/components/ui/image";
 import Reveal from "@/components/ui/Reveal";
 import SectionHeader from "@/components/ui/SectionHeader";
@@ -11,11 +9,7 @@ const SPANS = ["md:col-span-7 aspect-[4/3]", "md:col-span-5 aspect-[4/3] md:aspe
 
 export default function ProjectsGallery() {
   const [active, setActive] = useState(null);
-  const { data } = useQuery({
-    queryKey: ["project-images-home"],
-    queryFn: () => base44.entities.ProjectImage.filter({ visible: true, show_on_home: true }, "sort_order", 12),
-  });
-  const items = data?.length ? data.map((p) => ({ title: p.title, category: p.category, src: p.image_url, alt: p.alt || p.title || "Projektbild" })) : PROJECTS;
+  const items = PROJECTS;
 
   return (
     <section id="projekte" className="section">
