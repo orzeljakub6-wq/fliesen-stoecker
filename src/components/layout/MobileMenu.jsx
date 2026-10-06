@@ -50,7 +50,6 @@ export default function MobileMenu({ open, onClose, phone, tel }) {
               <NavLink key={n.to} to={n.to} end={n.to === "/"} onClick={onClose} className={linkCls}>{n.label}</NavLink>
             ))}
             <div className="flex flex-wrap gap-x-6 gap-y-2 pt-5 text-sm text-stone">
-              <Link to="/downloads" onClick={onClose}>Downloads</Link>
               <Link to="/impressum" onClick={onClose}>Impressum</Link>
               <Link to="/datenschutz" onClick={onClose}>Datenschutz</Link>
             </div>
