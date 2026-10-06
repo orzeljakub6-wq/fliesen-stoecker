@@ -1,18 +1,24 @@
 import React from "react";
-import { useQuery } from "@tanstack/react-query";
-import { base44 } from "@/api/base44Client";
 import ImageGrid from "@/components/ui/ImageGrid";
+import { IMG } from "@/lib/siteData";
 
-// Zusätzliche, im Admin gepflegte Bilder der Kategorie "Ausstellung"
+const ITEMS = [
+  { src: IMG.ausstellung_musterbad, alt: "Musterbad in der Ausstellung mit Waschtisch und Wandfliesen", title: "Musterbad" },
+  { src: IMG.ausstellung_marmor, alt: "Badausstellung mit dunklen Marmorfliesen", title: "Marmor & Naturstein" },
+  { src: IMG.ausstellung_naturstein, alt: "Musterständer mit Natursteinplatten", title: "Naturstein" },
+  { src: IMG.ausstellung_schiefer, alt: "Großformatige Schieferplatten in der Ausstellung", title: "Schiefer" },
+  { src: IMG.ausstellung_feinsteinzeug, alt: "Musterständer mit Feinsteinzeug", title: "Feinsteinzeug" },
+  { src: IMG.ausstellung_drehstaender, alt: "Drehständer mit Fliesenmustern", title: "Fliesenmuster" },
+  { src: IMG.ausstellung_regale, alt: "Musterwand mit Regalen voller Fliesenmuster", title: "Musterwand" },
+  { src: IMG.ausstellung_xlight, alt: "Großformate der Serie XLight in der Ausstellung", title: "Großformate" },
+  { src: IMG.meisterhaus_luftbild, alt: "Luftbild des Meisterhauses von Fliesen Stöcker", title: "Das Meisterhaus" },
+];
+
+// Zusätzliche Ausstellungsbilder, fest im Projekt hinterlegt.
 export default function ShowroomGallery() {
-  const { data = [] } = useQuery({
-    queryKey: ["project-images-ausstellung"],
-    queryFn: () => base44.entities.ProjectImage.filter({ visible: true, category: "Ausstellung" }, "sort_order", 30),
-  });
-  if (!data.length) return null;
   return (
     <div className="mt-4 md:mt-6">
-      <ImageGrid items={data.map((p) => ({ src: p.image_url, alt: p.alt || p.title || "Ausstellung", title: p.title }))} />
+      <ImageGrid items={ITEMS} />
     </div>
   );
 }
