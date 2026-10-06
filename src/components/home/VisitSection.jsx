@@ -18,7 +18,7 @@ export default function VisitSection() {
         </Reveal>
         <Reveal className="lg:col-span-5" delay={0.1}>
           <SectionHeader label="Besuchen Sie uns in Recklinghausen" title="Ausstellung, Beratung und Handwerk unter einem Dach." />
-          <p className="mt-5 text-lg text-stone">Im Meisterhaus an der Friedrich-Ebert-Straße finden Sie unsere Fliesenausstellung, den Groß- und Einzelhandel und die Menschen, die Ihre Fliesen später auch verlegen.</p>
+          <p className="mt-5 text-lg text-stone">Neben dem Meisterhaus an der Friedrich-Ebert-Straße finden Sie unsere Fliesenausstellung, den Groß- und Einzelhandel und die Menschen, die Ihre Fliesen später auch verlegen.</p>
           <address className="mt-8 not-italic border-y border-anthracite/10 py-6 grid sm:grid-cols-2 gap-6">
             <div>
               <p className="text-xs font-semibold uppercase tracking-[0.12em] text-stone">Adresse</p>

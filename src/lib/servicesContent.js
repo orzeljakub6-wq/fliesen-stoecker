@@ -109,7 +109,7 @@ export const SERVICE_PAGES = {
     heroText: "Ob Renovierung oder Neubau: Wir belegen Treppen mit Fliesen, Großformaten und Naturstein – sauber, sicher und passend zum Boden.",
     image: IMG.treppen,
     intro: [
-      "Eine Treppe ist eine der am stärksten beanspruchten Flächen im Haus. Sie muss trittsicher sein, Kanten müssen halten, und die Optik soll zum angrenzenden Boden passen.",
+      "Eine Treppe ist eine der am stärksten beanspruchten Flächen im Haus. Sie muss trittsicher sein, Kanten müssen halten, und die Optik zum angrenzenden Boden passen.",
       "Wir belegen Innen- und Außentreppen – vom klassischen Fliesenformat bis zur Blockstufenoptik aus Naturstein oder Großformat.",
     ],
     featureImage: IMG.projektTreppe,

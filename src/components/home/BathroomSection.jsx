@@ -5,7 +5,7 @@ import SplitSection from "@/components/ui/SplitSection";
 import SectionHeader from "@/components/ui/SectionHeader";
 import { IMG } from "@/lib/siteData";
 
-const TOPICS = ["Badsanierung", "Badgestaltung", "3D-Planung", "Großformatfliesen", "Barrierefreie Umbauten", "Teil- und Komplettsanierungen"];
+const TOPICS = ["Badsanierung", "Badgestaltung", "3D-Planung", "Großformatfliesen", "Barrierefreie Umbauten", "Teil- und Komplettsanierungen", "Verbindliche Terminplanung", "Gewerke übergreifende Koordination"];
 
 export default function BathroomSection() {
   return (
