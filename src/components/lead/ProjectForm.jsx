@@ -2,7 +2,7 @@ import React, { useRef, useState } from "react";
 import { useLocation } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowLeft, ArrowRight, Loader2 } from "lucide-react";
-import { base44 } from "@/api/base44Client";
+import { submitProjectRequest } from "@/lib/contactApi";
 import { STEPS, EMPTY_FORM, BEREICH_MAP, ERROR_TEXT, validateContact } from "./formOptions";
 import SelectionTiles from "./SelectionTiles";
 import DetailsStep from "./DetailsStep";
@@ -47,7 +47,7 @@ export default function ProjectForm() {
     submitLock.current = true;
     setSaving(true); setError("");
     try {
-      await base44.entities.ProjectRequest.create({
+      await submitProjectRequest({
         ...form, email: form.email.trim(), phone: form.phone.trim(), status: "neu", source_page: pathname,
       });
       setDone(true);
