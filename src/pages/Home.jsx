@@ -1,7 +1,6 @@
 import React from "react";
 import { usePageMeta } from "@/hooks/usePageMeta";
 import Hero from "@/components/home/Hero";
-import ReviewsStrip from "@/components/home/ReviewsStrip";
 import ReviewsCarousel from "@/components/home/ReviewsCarousel";
 import VisitSection from "@/components/home/VisitSection";
 import ShowroomSection from "@/components/home/ShowroomSection";
@@ -23,7 +22,6 @@ export default function Home() {
   return (
     <>
       <Hero />
-      <ReviewsStrip />
       <VisitSection />
       <ShowroomSection />
       <CraftSection />
