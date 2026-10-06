@@ -11,7 +11,7 @@ export default function BathroomSection() {
   return (
     <SplitSection image={IMG.badsanierung} alt="Saniertes Bad mit bodengleicher Dusche und Fliesen in Marmoroptik" reverse className="bg-sand">
       <SectionHeader label="Bad & Sanierung" title="Ein Bad, das geplant ist – nicht nur gefliest." />
-      <p className="mt-5 text-stone text-lg">Aufteilung, Materialien und Ablauf klären wir, bevor gearbeitet wird. So läuft die Umsetzung ruhig, und das Ergebnis trägt über Jahre.</p>
+      <p className="mt-5 text-stone text-lg">Aufteilung, Materialien und Ablauf klären wir, bevor gearbeitet wird. So läuft die Umsetzung entspannt, termingerecht und das Ergebnis trägt über Jahre.</p>
       <ul className="mt-7 grid sm:grid-cols-2 gap-x-6 gap-y-3">
         {TOPICS.map((t) => <li key={t} className="flex items-center gap-3 text-[15px]"><Check className="h-4 w-4 text-bordeaux shrink-0" strokeWidth={2.25} />{t}</li>)}
       </ul>

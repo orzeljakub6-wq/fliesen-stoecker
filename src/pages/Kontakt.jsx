@@ -18,7 +18,7 @@ export default function Kontakt() {
   useJsonLd("breadcrumb", breadcrumbLd(CRUMBS));
   return (
     <>
-      <PageHero image={IMG.echt_exterior} alt="Meisterhaus von Fliesen Stöcker in Recklinghausen" label="Kontakt" title="Sprechen wir über Ihr Projekt." text="Rufen Sie an, schreiben Sie uns oder nutzen Sie die Projektanfrage – wir melden uns persönlich." compact breadcrumb={<PageBreadcrumb items={CRUMBS} />} />
+      <PageHero image={IMG.meisterhaus_hecke} alt="Meisterhaus von Fliesen Stöcker an der Friedrich-Ebert-Straße" label="Kontakt" title="Sprechen wir über Ihr Projekt." text="Rufen Sie an, schreiben Sie uns oder nutzen Sie die Projektanfrage – wir melden uns persönlich." compact breadcrumb={<PageBreadcrumb items={CRUMBS} />} />
 
       <section className="section">
         <div className="container-x grid gap-10 lg:grid-cols-12">

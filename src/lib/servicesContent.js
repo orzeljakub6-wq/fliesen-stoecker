@@ -23,7 +23,7 @@ export const SERVICE_PAGES = {
       "Ob Sie nur die Dusche erneuern oder das komplette Bad neu denken: Wir zeigen, was in Ihrem Raum möglich ist, und begleiten das Projekt von der ersten Skizze bis zur Abnahme.",
     ],
     featureImage: IMG.badsanierung,
-    featureAlt: "Barrierefreies Bad mit bodengleicher Dusche und großformatigen Fliesen",
+    featureAlt: "Saniertes Bad mit bodengleicher Dusche in Marmoroptik",
     topics: [
       t("Badgestaltung", "Raumaufteilung, Fliesenspiegel, Nischen und Ablagen – abgestimmt auf Nutzung und Licht."),
       t("Großformatfliesen", "Wenige Fugen, ruhige Flächen: Großformate lassen auch kleine Bäder großzügiger wirken."),
@@ -47,9 +47,15 @@ export const SERVICE_PAGES = {
       t("Mosaik und Dekor", "Gezielte Akzente in Nischen, Duschböden oder auf einzelnen Wandflächen."),
     ],
     gallery: [
-      g(IMG.projektBad, "Bad mit Wandfliesen in Marmoroptik und gefliester Wanne"),
-      g(IMG.baeder, "Bad mit großformatigen Fliesen und bodengleicher Dusche"),
+      g(IMG.baeder, "Modernes Bad mit Walk-in-Dusche und großformatigen Fliesen"),
+      g(IMG.bad_wanne, "Bad mit freistehender Wanne und Holzwaschtisch"),
+      g(IMG.bad_skandinavisch, "Skandinavisch gestaltetes Bad mit beleuchtetem Rundspiegel"),
+      g(IMG.bad_gruen, "Dusche mit grünen Ornamentfliesen"),
+      g(IMG.bad_doppel, "Bad mit Doppelwaschtisch und Ornamentboden"),
+      g(IMG.projektBad, "Bad mit Walk-in-Dusche und Ornamentboden"),
       g(IMG.badsanierung, "Saniertes Bad mit bodengleicher Dusche in Marmoroptik"),
+      g(IMG.wc_nachher, "Gäste-WC mit dunklen Großformatfliesen"),
+      g(IMG.wc_nischen, "Gäste-WC mit Wandnischen und Waschtisch"),
     ],
     faq: [
       q("Muss für eine neue Dusche das ganze Bad raus?", "Nein. Bei einer Teilsanierung erneuern wir gezielt Dusche, Wanne oder einzelne Wandflächen. Ob das sinnvoll ist, klären wir nach einem Blick auf Abdichtung und Untergrund."),
@@ -68,7 +74,7 @@ export const SERVICE_PAGES = {
       "Wir planen den gesamten Aufbau: vom Estrich über die Heizung bis zum sichtbaren Belag. So entstehen fugenarme Flächen, die vom Flur bis zur Terrassentür durchlaufen.",
     ],
     featureImage: IMG.holzoptik,
-    featureAlt: "Wohnraum mit großformatigen Fliesen in heller Holzoptik",
+    featureAlt: "Küche mit großformatigen Bodenfliesen",
     topics: [
       t("Fliesen im Wohnbereich", "Durchgehende Böden für Wohnen, Küche, Essen und Flur – mit sauberen Übergängen."),
       t("Estrich", "Der richtige Untergrund entscheidet über Ebenheit und Haltbarkeit des Belags."),
@@ -86,9 +92,9 @@ export const SERVICE_PAGES = {
       t("Naturstein", "Echte Steinböden für repräsentative Wohnbereiche."),
     ],
     gallery: [
-      g(IMG.projektWohnraum, "Küche und Essbereich mit Fliesen in Holzoptik"),
-      g(IMG.wohnraum, "Wohnraum mit großformatigen Fliesen in Betonoptik"),
-      g(IMG.holzoptik, "Helle Fliesen in Holzoptik mit Blick in den Garten"),
+      g(IMG.wohnraum, "Heller Wohnraum mit Fliesenboden in Holzoptik"),
+      g(IMG.projektWohnraum, "Wohnraum mit neuem grauen Fliesenboden"),
+      g(IMG.holzoptik, "Küche mit großformatigen Bodenfliesen"),
     ],
     faq: [
       q("Passen Fliesen zur Fußbodenheizung?", "Sehr gut, denn Fliesen leiten Wärme besonders effizient. Wir stimmen Estrich, Heizung und Verlegung aufeinander ab."),
@@ -107,7 +113,7 @@ export const SERVICE_PAGES = {
       "Wir belegen Innen- und Außentreppen – vom klassischen Fliesenformat bis zur Blockstufenoptik aus Naturstein oder Großformat.",
     ],
     featureImage: IMG.projektTreppe,
-    featureAlt: "Sanierte Treppe mit anthrazitfarbenen Großformatfliesen",
+    featureAlt: "Neu gefliester Hauseingang mit dunklen Stufen",
     topics: [
       t("Klassische Fliesen", "Bewährte Formate mit passenden Stufenkanten und Sockeln."),
       t("Fugenbild", "Fugen laufen von der Stufe in den Boden durch – ein Detail, das man sieht."),
@@ -123,9 +129,8 @@ export const SERVICE_PAGES = {
       t("Stufenprofile", "Kanten aus Metall oder Stein für Sicherheit und Haltbarkeit."),
     ],
     gallery: [
-      g(IMG.treppen, "Treppe in Blockstufenoptik aus Naturstein"),
-      g(IMG.projektTreppe, "Gefliester Eingang mit Treppenstufen"),
-      g(IMG.eingang, "Eingangsbereich mit Treppenanschluss"),
+      g(IMG.treppen, "Innentreppe mit grau gefliesten Stufen und Holzhandlauf"),
+      g(IMG.eingang, "Neu gefliester Hauseingang mit dunklen Stufen"),
     ],
     faq: [
       q("Kann eine bestehende Treppe neu belegt werden?", "In vielen Fällen ja, auch über vorhandenen Belägen. Wir prüfen vor Ort Untergrund, Aufbauhöhen und Stufenmaße."),
@@ -143,7 +148,7 @@ export const SERVICE_PAGES = {
       "Mit der passenden Reinigung, Oberflächenbehandlung und Versiegelung bringen wir bestehende Beläge wieder in einen guten Zustand – schneller und günstiger als ein Austausch.",
     ],
     featureImage: IMG.naturstein,
-    featureAlt: "Natursteinmuster aus Travertin, Kalkstein und Schiefer",
+    featureAlt: "Muster verschiedener Natursteinplatten in der Ausstellung",
     topics: [
       t("Reinigung", "Grund- und Intensivreinigung von Fliesen, Fugen und Naturstein mit materialgerechten Mitteln."),
       t("Beläge auffrischen", "Matte oder fleckige Oberflächen wieder gleichmäßig und ansehnlich machen."),
@@ -163,9 +168,9 @@ export const SERVICE_PAGES = {
       t("Fugen", "Fugen reinigen, auffrischen oder komplett erneuern."),
     ],
     gallery: [
-      g(IMG.boden, "Frisch versiegelter Natursteinboden"),
-      g(IMG.naturstein, "Natursteinmuster in verschiedenen Oberflächen"),
-      g(IMG.projektTerrasse, "Terrasse mit großformatigen Platten"),
+      g(IMG.boden, "Gereinigter Plattenbelag nach der Bodenaufbereitung"),
+      g(IMG.naturstein, "Musterständer mit Natursteinplatten"),
+      g(IMG.ausstellung_schiefer, "Großformatige Schieferplatten in der Ausstellung"),
     ],
     faq: [
       q("Lohnt sich die Aufbereitung statt eines neuen Bodens?", "Oft ja. Viele Naturstein- und Fliesenböden lassen sich reinigen, auffrischen und versiegeln – schneller und günstiger als ein Austausch."),
@@ -183,7 +188,7 @@ export const SERVICE_PAGES = {
       "Deshalb betrachten wir bei jeder Balkonsanierung den gesamten Aufbau und wählen Fliesen, die dauerhaft frostsicher und rutschhemmend sind.",
     ],
     featureImage: IMG.balkone,
-    featureAlt: "Sanierter Balkon mit großformatigen Feinsteinzeugfliesen",
+    featureAlt: "Neu belegte Fläche in Holzoptik mit Edelstahlgeländer",
     topics: [
       t("Fliesen für außen", "Frostsicheres Feinsteinzeug mit rutschhemmender Oberfläche."),
       t("Klassische Formate", "Bewährte Formate mit ausreichenden Fugen für Bewegungen im Untergrund."),
@@ -197,9 +202,9 @@ export const SERVICE_PAGES = {
       t("Randprofile und Entwässerung", "Saubere Abschlüsse und ein funktionierender Wasserablauf."),
     ],
     gallery: [
-      g(IMG.balkone, "Balkon mit großformatigen Außenfliesen"),
-      g(IMG.terrassen, "Terrasse mit Natursteinplatten"),
-      g(IMG.eingang, "Außenbereich mit anthrazitfarbenen Großformaten"),
+      g(IMG.balkone, "Neu belegte Fläche in Holzoptik mit Edelstahlgeländer"),
+      g(IMG.terrasse_verlegung, "Verlegung von Platten in Holzoptik"),
+      g(IMG.terrassen, "Fertige Terrasse mit Glasdach"),
     ],
     faq: [
       q("Warum ist die Abdichtung beim Balkon so wichtig?", "Schäden entstehen meist unter dem Belag. Deshalb betrachten wir Abdichtung, Gefälle und Anschlüsse immer mit."),
@@ -217,7 +222,7 @@ export const SERVICE_PAGES = {
       "Daraus ergeben sich Material, Format und Aufbau. Wir verlegen Feinsteinzeug und Naturstein auf Splitt, auf Stelzlagern oder im festen Verbund – je nach Untergrund und Anspruch.",
     ],
     featureImage: IMG.projektTerrasse,
-    featureAlt: "Gartenterrasse aus hellen Natursteinplatten",
+    featureAlt: "Terrasse mit großformatigen Platten und Treppe am Backsteinhaus",
     topics: [
       t("Fliesen für Außenflächen", "Frostsicher, rutschhemmend und farbecht – auch bei direkter Sonne."),
       t("Naturstein", "Kalkstein, Granit oder Quarzit mit natürlicher Oberfläche."),
@@ -231,9 +236,15 @@ export const SERVICE_PAGES = {
       t("Verlegearten", "Lose auf Splitt, auf Stelzlagern oder fest im Drainmörtel."),
     ],
     gallery: [
-      g(IMG.projektTerrasse, "Terrasse mit Plattenbelag am Backsteinhaus"),
-      g(IMG.terrassen, "Gartenterrasse mit Großformatplatten"),
-      g(IMG.holzoptik, "Übergang von Wohnraum zur Terrasse"),
+      g(IMG.projektTerrasse, "Terrasse mit großformatigen Platten am Backsteinhaus"),
+      g(IMG.terrassen, "Fertige Terrasse mit Glasdach"),
+      g(IMG.terrasse_verlegung, "Verlegung von Platten in Holzoptik"),
+      g(IMG.terrassenbau_handwerker, "Handwerker beim Terrassenbau im Garten"),
+      g(IMG.terrassenbau_pflaster, "Pflasterarbeiten beim Terrassenbau"),
+      g(IMG.terrassenbau_drainage, "Verlegung auf Drainagemörtel"),
+      g(IMG.verlegung_drainage, "Drainagemörtel auf der Terrasse"),
+      g(IMG.verlegung_hof, "Terrassenplatten im Hofbereich"),
+      g(IMG.echt_verlegung, "Verlegung großformatiger Platten auf einer Terrasse"),
     ],
     faq: [
       q("Welche Verlegearten gibt es?", "Lose auf Splitt, auf Stelzlagern oder fest im Drainmörtel. Welche passt, hängt vom Untergrund und von der Nutzung ab."),
@@ -251,7 +262,7 @@ export const SERVICE_PAGES = {
       "Gleichzeitig ist der Eingang das Erste, was Besucher sehen. Wir kombinieren robuste Materialien mit einer klaren, hochwertigen Gestaltung.",
     ],
     featureImage: IMG.eingang,
-    featureAlt: "Eingangsbereich mit anthrazitfarbenen Großformatfliesen",
+    featureAlt: "Neu gefliester Hauseingang mit dunklen Stufen",
     topics: [
       t("Fliesen", "Strapazierfähiges Feinsteinzeug mit rutschhemmender Oberfläche."),
       t("Naturstein", "Granit, Basalt oder Schiefer für repräsentative Eingänge."),
@@ -266,9 +277,9 @@ export const SERVICE_PAGES = {
       t("Sauberlaufzonen", "Integrierte Matten und Roste, sauber in den Belag eingefasst."),
     ],
     gallery: [
-      g(IMG.eingang, "Eingangsbereich mit Großformatfliesen"),
-      g(IMG.projektTreppe, "Gefliester Hauseingang mit Stufen"),
-      g(IMG.wohnraum, "Übergang vom Flur in den Wohnraum"),
+      g(IMG.eingang, "Neu gefliester Hauseingang mit dunklen Stufen"),
+      g(IMG.treppen, "Innentreppe mit grau gefliesten Stufen"),
+      g(IMG.wohnraum, "Fliesenboden im Wohnraum"),
     ],
     faq: [
       q("Welche Fliesen eignen sich für den Hauseingang?", "Abriebfeste, rutschhemmende Beläge, außen frostsicher. Innen und außen lässt sich oft dieselbe Serie verwenden."),

@@ -11,6 +11,9 @@ const ITEMS = [
   { src: IMG.ausstellung_drehstaender, alt: "Drehständer mit Fliesenmustern", title: "Fliesenmuster" },
   { src: IMG.ausstellung_regale, alt: "Musterwand mit Regalen voller Fliesenmuster", title: "Musterwand" },
   { src: IMG.ausstellung_xlight, alt: "Großformate der Serie XLight in der Ausstellung", title: "Großformate" },
+  { src: IMG.meisterhaus_fassade, alt: "Fassade des Meisterhauses mit Fliesen-Stöcker-Schriftzug", title: "Das Meisterhaus" },
+  { src: IMG.meisterhaus_die_meister, alt: "Meisterhaus mit Logo der Handwerkerkooperation Die Meister", title: "Meisterhaus mit „Die Meister“" },
+  { src: IMG.meisterhaus_musterwand, alt: "Außenmusterwand am Parkplatz des Meisterhauses", title: "Außenmusterwand" },
   { src: IMG.meisterhaus_luftbild, alt: "Luftbild des Meisterhauses von Fliesen Stöcker", title: "Das Meisterhaus" },
 ];
 
