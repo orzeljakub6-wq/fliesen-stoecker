@@ -1,29 +1,64 @@
 import { IMPRESSUM_DEFAULT, DATENSCHUTZ_DEFAULT } from "./legalDefaults";
 
-// Zentrale Bildquellen. "echt_" = echte Fotos des Betriebs, alle anderen sind Beispielbilder.
+// Alle Bilder liegen als feste Dateien im Projekt (public/images) – keine externen Quellen, keine Datenbank.
+const p = (file) => `/images/${file}`;
+
 export const IMG = {
-  echt_exterior: "https://base44.app/api/apps/6aaa9e87cce8cda8cb4bea3a/files/mp/public/6aaa9e87cce8cda8cb4bea3a/79fe10c08_fliesen_stoecker.jpg",
-  echt_showroom: "https://base44.app/api/apps/6aaa9e87cce8cda8cb4bea3a/files/mp/public/6aaa9e87cce8cda8cb4bea3a/fe66a2221_s7.jpg",
-  echt_owners: "https://base44.app/api/apps/6aaa9e87cce8cda8cb4bea3a/files/mp/public/6aaa9e87cce8cda8cb4bea3a/efeb062a8_markus_patrick.png",
-  echt_verlegung: "https://base44.app/api/apps/6aaa9e87cce8cda8cb4bea3a/files/mp/public/6aaa9e87cce8cda8cb4bea3a/63c6b528b_verlegung.jpg",
-  baeder: "https://media.base44.com/images/public/6aaa9e87cce8cda8cb4bea3a/adf8772bc_generated_image.png",
-  wohnraum: "https://media.base44.com/images/public/6aaa9e87cce8cda8cb4bea3a/2111c60f0_generated_image.png",
-  treppen: "https://media.base44.com/images/public/6aaa9e87cce8cda8cb4bea3a/a56231db2_generated_image.png",
-  boden: "https://media.base44.com/images/public/6aaa9e87cce8cda8cb4bea3a/a950e4114_generated_image.png",
-  balkone: "https://media.base44.com/images/public/6aaa9e87cce8cda8cb4bea3a/4638422c3_generated_image.png",
-  terrassen: "https://media.base44.com/images/public/6aaa9e87cce8cda8cb4bea3a/d21e7186d_generated_image.png",
-  eingang: "https://media.base44.com/images/public/6aaa9e87cce8cda8cb4bea3a/cf69f1488_generated_image.png",
-  badsanierung: "https://media.base44.com/images/public/6aaa9e87cce8cda8cb4bea3a/e9b55b8f3_generated_image.png",
-  projektBad: "https://media.base44.com/images/public/6aaa9e87cce8cda8cb4bea3a/59343c7af_generated_image.png",
-  projektWohnraum: "https://media.base44.com/images/public/6aaa9e87cce8cda8cb4bea3a/a9174b272_generated_image.png",
-  projektTerrasse: "https://media.base44.com/images/public/6aaa9e87cce8cda8cb4bea3a/663459936_generated_image.png",
-  projektTreppe: "https://media.base44.com/images/public/6aaa9e87cce8cda8cb4bea3a/e02428c5d_generated_image.png",
-  holzoptik: "https://media.base44.com/images/public/6aaa9e87cce8cda8cb4bea3a/2ad5f95e3_generated_image.png",
-  naturstein: "https://media.base44.com/images/public/6aaa9e87cce8cda8cb4bea3a/4a32feaf2_generated_image.png",
-  material: "https://media.base44.com/images/public/6aaa9e87cce8cda8cb4bea3a/a8c65320f_generated_image.png",
-  handwerk: "https://media.base44.com/images/public/6aaa9e87cce8cda8cb4bea3a/893de998b_generated_image.png",
+  // Meisterhaus (Außen)
+  echt_exterior: p("meisterhaus-ansicht-ecke.jpg"),
+  meisterhaus_fassade: p("meisterhaus-fassade-fliesen-stoecker.jpg"),
+  meisterhaus_die_meister: p("meisterhaus-die-meister-fassade.jpg"),
+  meisterhaus_hecke: p("meisterhaus-ansicht-hecke.jpg"),
+  meisterhaus_musterwand: p("meisterhaus-aussenmusterwand-parkplatz.jpg"),
+  meisterhaus_luftbild: p("meisterhaus-luftbild.jpg"),
+  // Ausstellung
+  echt_showroom: p("ausstellung-ueberblick-halle.jpg"),
+  ausstellung_musterbad: p("ausstellung-musterbad-waschtisch.jpg"),
+  ausstellung_naturstein: p("ausstellung-musterstaender-natursteinplatten.jpg"),
+  ausstellung_marmor: p("ausstellung-badausstellung-dunkler-marmor.jpg"),
+  ausstellung_drehstaender: p("ausstellung-drehstaender-fliesenmuster.jpg"),
+  ausstellung_schiefer: p("ausstellung-grossformat-schiefer.jpg"),
+  ausstellung_feinsteinzeug: p("ausstellung-musterstaender-feinsteinzeug.jpg"),
+  ausstellung_regale: p("ausstellung-musterwand-regale.jpg"),
+  ausstellung_xlight: p("ausstellung-xlight-grossformate.jpg"),
+  // Team
+  echt_owners: p("markus-und-patrick-stoecker.jpg"),
+  team_familie: p("familie-stoecker-treppe.jpg"),
+  // Verlegung
+  echt_verlegung: p("verlegung-grossformat-terrasse.jpg"),
+  handwerk: p("verlegung-wandfliesen-bad.jpg"),
+  verlegung_drainage: p("verlegung-drainagemoertel-terrasse.jpg"),
+  verlegung_hof: p("verlegung-terrassenplatten-hof.jpg"),
+  // Leistungen / Projekte
+  baeder: p("bad-walk-in-dusche-minimalistisch.jpg"),
+  wohnraum: p("wohnraum-holzoptik.jpg"),
+  treppen: p("vn-treppe-innen-nachher.jpg"),
+  boden: p("vn-bodenreinigung-nachher.jpg"),
+  balkone: p("terrasse-holzoptik-gelaender.jpg"),
+  terrassen: p("terrasse-glasdach-fertig.jpg"),
+  eingang: p("vn-eingangstreppe-nachher.jpg"),
+  badsanierung: p("vn-bad-marmor-nachher.jpg"),
+  projektBad: p("bad-walk-in-dusche-ornamentboden.jpg"),
+  projektWohnraum: p("vn-wohnraum-nachher.jpg"),
+  projektTerrasse: p("terrasse-grossformat-backsteinhaus.jpg"),
+  projektTreppe: p("vn-wohnraum-nachher.jpg"),
+  holzoptik: p("kueche-grossformat-boden.jpg"),
+  naturstein: p("ausstellung-musterstaender-natursteinplatten.jpg"),
+  material: p("ausstellung-xlight-grossformate.jpg"),
+  bad_wanne: p("bad-badewanne-holzwaschtisch.jpg"),
+  bad_skandinavisch: p("bad-skandinavisch-rundspiegel.jpg"),
+  bad_gruen: p("bad-dusche-gruene-ornamentfliesen.jpg"),
+  bad_doppel: p("bad-doppelwaschtisch-ornamentboden.jpg"),
+  wc_nachher: p("gaeste-wc-grossformat-nachher.jpg"),
+  wc_nischen: p("gaeste-wc-nischen-waschtisch.jpg"),
+  terrasse_verlegung: p("terrasse-holzoptik-verlegung.jpg"),
+  terrassenbau_handwerker: p("terrassenbau-handwerker-garten.jpg"),
+  terrassenbau_pflaster: p("terrassenbau-pflasterarbeiten.jpg"),
+  terrassenbau_drainage: p("terrassenbau-drainagemoertel.jpg"),
 };
 
+// Logo des Netzwerks „Die Meister“ (fest im Projekt)
+export const DIE_MEISTER_LOGO = p("die-meister-logo.png");
 export const LOGO_FALLBACK = "https://www.fliesen-stoecker.de/images/logo.png";
 export const SITE_URL = "https://www.fliesen-stoecker.de";
 
@@ -36,22 +71,47 @@ export const NAV = [
 ];
 
 export const SERVICES = [
-  { slug: "baeder", bereich: "bad", title: "Bäder", teaser: "Badgestaltung, 3D-Planung, Sanierung und barrierefreie Umbauten", image: IMG.baeder, alt: "Bodengleiche Dusche mit großformatigen Fliesen in warmem Steingrau" },
-  { slug: "wohnraum", bereich: "wohnraum", title: "Wohnraum", teaser: "Böden für Wohnen, Küche und Flur – inklusive Estrich und Fußbodenheizung", image: IMG.wohnraum, alt: "Wohnraum mit großformatigen Fliesen in heller Betonoptik" },
-  { slug: "treppen", bereich: "treppen", title: "Treppen", teaser: "Klassische Fliesen, Großformate und Naturstein in Blockstufenoptik", image: IMG.treppen, alt: "Treppe mit Natursteinfliesen in Blockstufenoptik" },
-  { slug: "bodenaufbereitung", bereich: "bodenaufbereitung", title: "Bodenaufbereitung", teaser: "Reinigung, Versiegelung und Auffrischung bestehender Beläge", image: IMG.boden, alt: "Frisch versiegelter Natursteinboden im Detail" },
-  { slug: "balkone", bereich: "balkon", title: "Balkone", teaser: "Frostsichere Beläge, Sanierung und saubere Anschlüsse", image: IMG.balkone, alt: "Sanierter Balkon mit großformatigen Feinsteinzeugfliesen" },
-  { slug: "terrassen", bereich: "terrasse", title: "Terrassen", teaser: "Naturstein und Großformat für dauerhafte Außenflächen", image: IMG.terrassen, alt: "Gartenterrasse mit großformatigen Natursteinplatten" },
-  { slug: "eingangsbereiche", bereich: "eingangsbereich", title: "Eingangsbereiche", teaser: "Robuste Oberflächen mit repräsentativer Wirkung", image: IMG.eingang, alt: "Eingangsbereich mit anthrazitfarbenen Großformatfliesen" },
+  { slug: "baeder", bereich: "bad", title: "Bäder", teaser: "Badgestaltung, 3D-Planung, Sanierung und barrierefreie Umbauten", image: IMG.baeder, alt: "Modernes Bad mit bodengleicher Walk-in-Dusche und großformatigen Fliesen" },
+  { slug: "wohnraum", bereich: "wohnraum", title: "Wohnraum", teaser: "Böden für Wohnen, Küche und Flur – inklusive Estrich und Fußbodenheizung", image: IMG.wohnraum, alt: "Heller Wohnraum mit Bodenfliesen in Holzoptik" },
+  { slug: "treppen", bereich: "treppen", title: "Treppen", teaser: "Klassische Fliesen, Großformate und Naturstein in Blockstufenoptik", image: IMG.treppen, alt: "Innentreppe mit grau gefliesten Stufen und Holzhandlauf" },
+  { slug: "bodenaufbereitung", bereich: "bodenaufbereitung", title: "Bodenaufbereitung", teaser: "Reinigung, Versiegelung und Auffrischung bestehender Beläge", image: IMG.boden, alt: "Gereinigter Plattenbelag mit sichtbarem Unterschied zum verschmutzten Bereich" },
+  { slug: "balkone", bereich: "balkon", title: "Balkone", teaser: "Frostsichere Beläge, Sanierung und saubere Anschlüsse", image: IMG.balkone, alt: "Neu belegte Fläche in Holzoptik mit Edelstahlgeländer" },
+  { slug: "terrassen", bereich: "terrasse", title: "Terrassen", teaser: "Naturstein und Großformat für dauerhafte Außenflächen", image: IMG.terrassen, alt: "Fertige Terrasse mit Glasdach und Belag in Holzoptik" },
+  { slug: "eingangsbereiche", bereich: "eingangsbereich", title: "Eingangsbereiche", teaser: "Robuste Oberflächen mit repräsentativer Wirkung", image: IMG.eingang, alt: "Neu gefliester Hauseingang mit dunklen Stufen" },
 ].map((s) => ({ ...s, href: `/leistungen/${s.slug}` }));
 
 export const PROJECTS = [
-  { title: "Bad mit Marmoroptik", category: "Bad", src: IMG.projektBad, alt: "Bad mit weißen Wandfliesen in Marmoroptik und gefliester Wannenverkleidung" },
-  { title: "Küche in Holzoptik", category: "Wohnraum", src: IMG.projektWohnraum, alt: "Küchenboden mit Fliesen in Holzoptik" },
-  { title: "Treppe in Anthrazit", category: "Treppen", src: IMG.projektTreppe, alt: "Treppe mit anthrazitfarbenen Großformatfliesen in Blockstufenoptik" },
-  { title: "Flur in Holzoptik", category: "Wohnraum", src: IMG.holzoptik, alt: "Flur mit Fliesen in heller Holzoptik" },
-  { title: "Barrierefreies Bad", category: "Bad", src: IMG.badsanierung, alt: "Barrierefreies Bad mit bodengleicher Dusche, Haltegriff und Klappsitz" },
-  { title: "Terrasse aus Naturstein", category: "Außen", src: IMG.projektTerrasse, alt: "Gartenterrasse mit hellen Natursteinplatten und Stufen zum Rasen" },
+  { title: "Bad mit Walk-in-Dusche", category: "Bad", src: IMG.baeder, alt: "Modernes Bad mit Walk-in-Dusche, Glaswand und schwarzem Handtuchheizkörper" },
+  { title: "Wohnraum in Holzoptik", category: "Wohnraum", src: IMG.wohnraum, alt: "Heller Wohnraum mit durchgehendem Fliesenboden in Holzoptik" },
+  { title: "Innentreppe", category: "Treppen", src: IMG.treppen, alt: "Innentreppe mit grau gefliesten Stufen und Holzhandlauf" },
+  { title: "Bad mit Ornamentboden", category: "Bad", src: IMG.projektBad, alt: "Bad mit Walk-in-Dusche und Zementfliesen-Optik im Boden" },
+  { title: "Küche mit Großformat", category: "Wohnraum", src: IMG.holzoptik, alt: "Küche mit großformatigen Bodenfliesen" },
+  { title: "Terrasse mit Großformatplatten", category: "Außen", src: IMG.projektTerrasse, alt: "Terrasse mit großformatigen hellen Platten und Treppe am Backsteinhaus" },
+  { title: "Terrasse mit Glasdach", category: "Außen", src: IMG.terrassen, alt: "Fertige Terrasse mit Glasdach und Belag in Holzoptik" },
+  { title: "Hauseingang", category: "Treppen", src: IMG.eingang, alt: "Neu gefliester Hauseingang mit dunklen Stufen" },
+];
+
+// Vorher-/Nachher-Vergleiche (feste Bilder, kein Backend). `bereiche` verweist auf die Leistungs-Slugs.
+export const BEFORE_AFTER = [
+  { id: "wohnraum", title: "Wohnraum: neuer Boden", text: "Vom Rohbau-Untergrund zum durchgehenden Fliesenboden.", ratio: "4/3", bereiche: ["wohnraum"], before: p("vn-wohnraum-vorher.jpg"), after: p("vn-wohnraum-nachher.jpg"), beforeAlt: "Wohnraum vor der Sanierung mit freiliegendem Untergrund", afterAlt: "Derselbe Wohnraum mit neuem grauen Fliesenboden" },
+  { id: "treppe", title: "Innentreppe", text: "Aus der Baustelle wird eine saubere, trittsichere Fliesentreppe.", ratio: "3/4", bereiche: ["treppen"], before: p("vn-treppe-innen-vorher.jpg"), after: p("vn-treppe-innen-nachher.jpg"), beforeAlt: "Treppe vor der Sanierung mit Abbruch und Verlegevorbereitung", afterAlt: "Fertig gefliesten Innentreppe mit Holzhandlauf" },
+  { id: "eingang", title: "Hauseingang", text: "Verwitterte Stufen werden zu einem hochwertigen Eingang.", ratio: "3/4", bereiche: ["eingangsbereiche", "treppen"], before: p("vn-eingangstreppe-vorher.jpg"), after: p("vn-eingangstreppe-nachher.jpg"), beforeAlt: "Alte, bemooste Eingangsstufen vor der Sanierung", afterAlt: "Neu gefliester Hauseingang mit dunklen Stufen" },
+  { id: "bad-marmor", title: "Bad mit Marmoroptik", text: "Aus dem Bad mit Duschvorhang wird eine Walk-in-Dusche.", ratio: "4/3", bereiche: ["baeder"], before: p("vn-bad-marmor-vorher.jpg"), after: p("vn-bad-marmor-nachher.jpg"), beforeAlt: "Altes Bad vor der Sanierung", afterAlt: "Saniertes Bad mit bodengleicher Dusche und Fliesen in Marmoroptik" },
+  { id: "bad-dach", title: "Bad unter der Dachschräge", text: "Mehr Platz und eine bodengleiche Dusche statt Badewannenkombination.", ratio: "3/4", bereiche: ["baeder"], before: p("vn-bad-dachschraege-vorher.jpg"), after: p("vn-bad-dachschraege-nachher.jpg"), beforeAlt: "Altes Bad mit Duschkabine unter der Dachschräge", afterAlt: "Neues Bad mit dunklen Fliesen und bodengleicher Dusche" },
+  { id: "bad-fenster", title: "Bad mit Fenster", text: "Komplette Erneuerung von Wand- und Bodenflächen.", ratio: "4/3", bereiche: ["baeder"], before: p("vn-bad-fenster-vorher.jpg"), after: p("vn-bad-fenster-nachher.jpg"), beforeAlt: "Altes Bad mit weißen Wandfliesen", afterAlt: "Neues Bad mit dunklen Wandfliesen und beleuchtetem Spiegel" },
+  { id: "gaeste-wc", title: "Gäste-WC", text: "Neue Oberflächen für ein stark genutztes Gäste-WC.", ratio: "3/4", bereiche: ["baeder"], before: p("vn-gaeste-wc-vorher.jpg"), after: p("vn-gaeste-wc-nachher.jpg"), beforeAlt: "Gäste-WC mit rotem Boden vor der Sanierung", afterAlt: "Gäste-WC mit dunklen Großformatfliesen nach der Sanierung" },
+  { id: "bodenreinigung", title: "Bodenaufbereitung", text: "Gründliche Reinigung bringt den Belag zurück.", ratio: "4/3", bereiche: ["bodenaufbereitung", "terrassen"], before: p("vn-bodenreinigung-vorher.jpg"), after: p("vn-bodenreinigung-nachher.jpg"), beforeAlt: "Verschmutzter Plattenbelag vor der Reinigung", afterAlt: "Gereinigter Plattenbelag" },
+  { id: "terrasse", title: "Terrasse", text: "Neuer Belag für den Sitzplatz am Haus.", ratio: "4/3", bereiche: ["terrassen", "balkone"], before: p("vn-terrasse-vorher.jpg"), after: p("terrasse-glasdach-fertig.jpg"), beforeAlt: "Terrasse vor der Neugestaltung", afterAlt: "Fertige Terrasse mit Glasdach und Belag in Holzoptik" },
+];
+
+// Bewertungen: fest im Code (kein Datenbankzugriff). Einträge im Format
+// { author_name, rating, text, source: "Google", review_date }.
+export const REVIEWS = [];
+
+// Team-Fotos (fest im Projekt)
+export const TEAM = [
+  { name: "Markus und Patrick Stöcker", role: "Geschäftsführung, Fliesenlegermeister", photo_url: IMG.echt_owners },
+  { name: "Das Team von Fliesen Stöcker", role: "Familie und Mitarbeiter im Meisterhaus", photo_url: IMG.team_familie },
 ];
 
 export const TIMELINE = [
@@ -76,7 +136,7 @@ export const DEFAULT_SETTINGS = {
   maps_embed_url: "https://www.google.com/maps?q=Friedrich-Ebert-Str.+100,+45659+Recklinghausen&output=embed",
   tour_3d_url: "https://www.fliesen-stoecker.de/vtour/vtour/tour.html",
   die_meister_url: "http://www.diemeister.net/",
-  logo_die_meister: "",
+  logo_die_meister: DIE_MEISTER_LOGO,
   google_rating: 4.8,
   google_review_count: 22,
   google_reviews_url: "https://www.google.com/maps/search/?api=1&query=Fliesen+St%C3%B6cker+Friedrich-Ebert-Str.+100+Recklinghausen",
