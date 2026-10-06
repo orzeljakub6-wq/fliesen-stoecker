@@ -17,9 +17,9 @@ import { IMG } from "@/lib/siteData";
 
 const CRUMBS = [{ label: "Home", to: "/" }, { label: "Ausstellung", to: "/ausstellung" }];
 const AREAS = [
-  { title: "Wandfliesen", text: "Für Bad, Küche und Wohnbereich – von klassischen Formaten bis zu großen, ruhigen Flächen." },
+  { title: "Wandfliesen", text: "Für Bad, Küche und Wohnbereich – ob im klassischen Design oder auch modern bis extravagant." },
   { title: "Bodenfliesen", text: "Feinsteinzeug in Stein-, Beton- und Holzoptik für innen und außen." },
-  { title: "Großformate", text: "Platten bis 120 × 120 cm und größer – als Musterflächen im Raum zu sehen." },
+  { title: "Großformate", text: "Platten bis 120 × 270 cm – als Musterflächen im Raum zu sehen." },
   { title: "Naturstein", text: "Marmor, Travertin, Kalkstein und Schiefer – auf Wunsch mit Auswahl direkt beim Natursteinhändler." },
   { title: "Cotto", text: "Handgeformte Tonfliesen mit natürlicher Oberfläche – eines unserer Themen seit 1987." },
   { title: "Formate & Oberflächen", text: "Matt, poliert oder strukturiert, klein oder groß – direkt nebeneinander vergleichen." },
@@ -30,7 +30,7 @@ export default function Ausstellung() {
   useJsonLd("breadcrumb", breadcrumbLd(CRUMBS));
   return (
     <>
-      <PageHero image={IMG.echt_showroom} alt="Fliesenausstellung von Fliesen Stöcker mit Musterständern" label="Ausstellung" title="Unsere Fliesenausstellung im Meisterhaus." text="Eine große, gut sortierte Auswahl an Wand- und Bodenfliesen, Großformaten, Naturstein und Cotto – mit Beratung von Fliesenlegermeistern." breadcrumb={<PageBreadcrumb items={CRUMBS} />}>
+      <PageHero image={IMG.echt_showroom} alt="Fliesenausstellung von Fliesen Stöcker mit Musterständern" label="Ausstellung" title="Unsere Fliesenausstellung am Meisterhaus." text="Eine große, gut sortierte Auswahl an Wand- und Bodenfliesen, Großformaten, Naturstein und Cotto – mit Beratung von qualifizierten Mitarbeitern und Fliesenlegermeistern." breadcrumb={<PageBreadcrumb items={CRUMBS} />}>
         <Link to="/kontakt#anfrage" className="btn-primary">Beratung vereinbaren</Link>
         <a href="#rundgang" className="btn-ghost-light">Virtueller Rundgang</a>
       </PageHero>
@@ -40,7 +40,6 @@ export default function Ausstellung() {
           <Reveal className="lg:col-span-5"><SectionHeader label="Die Ausstellung" title="Große Auswahl, echte Musterflächen." /></Reveal>
           <Reveal className="lg:col-span-7 space-y-5 text-lg text-stone" delay={0.1}>
             <p>Seit 1987 haben wir eine eigene Fliesenausstellung, 2007 ist sie ins Meisterhaus an der Friedrich-Ebert-Straße gezogen und 2015 um ein weiteres Gebäude mit 300 m² gewachsen. Hier sehen Sie Fliesen und Platten für innen und außen, für Wohn- und Geschäftsbereiche, klassisch oder modern.</p>
-            <p>Fast alle Fliesen und Platten beziehen wir direkt ab Werk. Als eingetragener Groß- und Einzelhandel beliefern wir Privatkunden und Objekte bundesweit – und auch andere Fliesenverlegebetriebe. Sie müssen bei uns gekaufte Materialien selbstverständlich nicht von uns verlegen lassen.</p>
           </Reveal>
         </div>
       </section>

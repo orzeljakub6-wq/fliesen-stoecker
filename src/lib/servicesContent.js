@@ -19,7 +19,7 @@ export const SERVICE_PAGES = {
     heroText: "Von der Teilsanierung bis zum vollständig neuen Bad: Wir planen Aufteilung, Material und Ablauf und setzen fachgerecht um.",
     image: IMG.baeder,
     intro: [
-      "Ein Bad wird selten zweimal in zehn Jahren gemacht. Umso wichtiger ist, dass Aufteilung, Materialien und Details vor der Umsetzung geklärt sind. Wir nehmen uns dafür Zeit – in der Beratung, in der Planung und in der Ausstellung.",
+      "Heutzutage ist ein Bad keine „Nasszelle“ mehr, sondern der Raum, in dem Sie gerne in den Tag starten möchten. Umso wichtiger ist, dass Aufteilung, Materialien und Details vor der Umsetzung geklärt sind. Wir nehmen uns dafür Zeit – in der Beratung, in der Planung und in der Ausstellung.",
       "Ob Sie nur die Dusche erneuern oder das komplette Bad neu denken: Wir zeigen, was in Ihrem Raum möglich ist, und begleiten das Projekt von der ersten Skizze bis zur Abnahme.",
     ],
     featureImage: IMG.badsanierung,
@@ -103,7 +103,7 @@ export const SERVICE_PAGES = {
     heroText: "Ob Renovierung oder Neubau: Wir belegen Treppen mit Fliesen, Großformaten und Naturstein – sauber, sicher und passend zum Boden.",
     image: IMG.treppen,
     intro: [
-      "Eine Treppe ist eine der am stärksten beanspruchten Flächen im Haus. Sie muss trittsicher sein, Kanten müssen halten, und das Fugenbild soll zum angrenzenden Boden passen.",
+      "Eine Treppe ist eine der am stärksten beanspruchten Flächen im Haus. Sie muss trittsicher sein, Kanten müssen halten, und die Optik soll zum angrenzenden Boden passen.",
       "Wir belegen Innen- und Außentreppen – vom klassischen Fliesenformat bis zur Blockstufenoptik aus Naturstein oder Großformat.",
     ],
     featureImage: IMG.projektTreppe,
@@ -139,7 +139,7 @@ export const SERVICE_PAGES = {
     heroText: "Nicht jeder Boden muss raus. Viele Fliesen- und Natursteinflächen lassen sich reinigen, auffrischen und dauerhaft schützen.",
     image: IMG.boden,
     intro: [
-      "Naturstein verliert mit den Jahren seinen Glanz, Fugen verfärben sich, einzelne Fliesen sind beschädigt. Oft ist das kein Grund für einen neuen Boden.",
+      "Fliesen und Naturstein verlieren mit den Jahren ihren Glanz, Fugen verfärben sich, einzelne Fliesen sind beschädigt. Oft ist das kein Grund für einen neuen Boden.",
       "Mit der passenden Reinigung, Oberflächenbehandlung und Versiegelung bringen wir bestehende Beläge wieder in einen guten Zustand – schneller und günstiger als ein Austausch.",
     ],
     featureImage: IMG.naturstein,

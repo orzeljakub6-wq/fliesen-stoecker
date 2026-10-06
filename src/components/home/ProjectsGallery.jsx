@@ -20,7 +20,7 @@ export default function ProjectsGallery() {
   return (
     <section id="projekte" className="section">
       <div className="container-x">
-        <Reveal><SectionHeader label="Projekte & Inspiration" title="Bäder, Böden, Treppen und Terrassen." text="Beispiele aus den Bereichen, in denen wir täglich arbeiten – vom Bad im Einfamilienhaus bis zur neuen Terrasse." className="mb-12" /></Reveal>
+        <Reveal><SectionHeader label="Projekte & Inspiration" title="Bäder, Böden, Treppen und Terrassen." text="Beispiele aus den Bereichen, in denen wir täglich arbeiten – vom Bad über Außenbereiche bis zum kompletten Umbau." className="mb-12" /></Reveal>
         <div className="grid gap-4 md:gap-6 md:grid-cols-12">
           {items.map((p, i) => (
             <Reveal key={`${p.src}-${i}`} delay={(i % 3) * 0.06} className={`relative overflow-hidden rounded-[4px] bg-sand ${SPANS[i % SPANS.length]}`}>

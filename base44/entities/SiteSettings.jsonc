@@ -40,6 +40,10 @@
     "die_meister_url": {
       "type": "string"
     },
+    "logo_die_meister": {
+      "type": "string",
+      "description": "Logo der Handwerkerkooperation Die Meister (optional)"
+    },
     "google_rating": {
       "type": "number"
     },

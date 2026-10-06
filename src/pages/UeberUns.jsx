@@ -34,15 +34,15 @@ export default function UeberUns() {
           <Reveal className="lg:col-span-7"><OwnersPhoto /></Reveal>
           <Reveal className="lg:col-span-5" delay={0.1}>
             <SectionHeader label="Geschäftsführung" title="Markus und Patrick Stöcker." />
-            <p className="mt-5 text-lg text-stone">Beide sind gelernte Fliesenleger, haben 2001 ihre Meisterprüfung abgelegt und 2002 den Betrieb von ihrem Vater Bernhard Stöcker übernommen. Beide sind bis heute selbst auf den Baustellen tätig.</p>
-            <p className="mt-4 text-lg text-stone">Markus Stöcker ist öffentlich bestellter und vereidigter Sachverständiger für das Fliesen-, Platten- und Mosaiklegerhandwerk. Patrick Stöcker ist zusätzlich Geschäftsführer der Handwerkerkooperation „Die Meister“.</p>
+            <p className="mt-5 text-lg text-stone">Beide sind gelernte Fliesenleger, haben 2001 ihre Meisterprüfung abgelegt und 2002 den Betrieb von ihrem Vater Bernhard Stöcker übernommen. Patrick Stöcker ist bis heute selbst auf den Baustellen tätig und zusätzlich Geschäftsführer der Handwerkerkooperation „Die Meister“.</p>
+            <p className="mt-4 text-lg text-stone">Markus Stöcker ist auch öffentlich bestellter und vereidigter Sachverständiger für das Fliesen-, Platten- und Mosaiklegerhandwerk.</p>
           </Reveal>
         </div>
       </section>
 
       <SplitSection image={IMG.echt_showroom} alt="Fliesenausstellung im Meisterhaus" className="bg-sand" reverse>
         <SectionHeader label="Wer wir sind" title="Ein mittelständisches Familienunternehmen zwischen Ruhrgebiet und Münsterland." />
-        <p className="mt-5 text-lg text-stone">Gute Innengestaltung, hohe Qualität, Sicherheit, technischer Pfiff und termingerechte Ausführung – daran richten wir unsere Arbeit seit Jahrzehnten aus. Mit Philip und Noah Stöcker arbeitet inzwischen die dritte Generation im Betrieb mit.</p>
+        <p className="mt-5 text-lg text-stone">Gute Innengestaltung, hohe Qualität, Sicherheit, technischer Pfiff und termingerechte Ausführung – daran richten wir unsere Arbeit seit Jahrzehnten aus. Mit Philip, Noah und Robin Stöcker arbeitet inzwischen die dritte Generation im Betrieb mit.</p>
         <Link to="/ausstellung" className="btn-outline mt-8">Zur Ausstellung</Link>
       </SplitSection>
 

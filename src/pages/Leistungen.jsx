@@ -18,7 +18,7 @@ export default function Leistungen() {
   useJsonLd("breadcrumb", breadcrumbLd(CRUMBS));
   return (
     <>
-      <PageHero image={IMG.wohnraum} alt="Wohnraum mit großformatigen Fliesen" label="Leistungen" title="Leistungen für Räume, die dauerhaft funktionieren." text="Sieben Leistungsbereiche, ein Anspruch: Materialien, die zum Haus passen – sorgfältig geplant und handwerklich präzise verlegt." breadcrumb={<PageBreadcrumb items={CRUMBS} />} />
+      <PageHero image={IMG.wohnraum} alt="Wohnraum mit großformatigen Fliesen" label="Leistungen" title="Leistungen für Räume, die dauerhaft funktionieren." text="Viele Leistungsbereiche, ein Anspruch: Materialien, die zum Haus passen – sorgfältig geplant und handwerklich präzise verlegt." breadcrumb={<PageBreadcrumb items={CRUMBS} />} />
       <section className="section">
         <div className="container-x space-y-12 md:space-y-16">
           {SERVICES.map((s, i) => (

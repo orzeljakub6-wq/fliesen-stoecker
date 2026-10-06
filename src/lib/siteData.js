@@ -60,7 +60,7 @@ export const TIMELINE = [
   { year: "2002", title: "Zweite Generation", text: "Markus und Patrick Stöcker, seit 2001 Fliesenlegermeister, übernehmen den Betrieb vom Vater." },
   { year: "2007", title: "Meisterhaus", text: "Die neue Ausstellung eröffnet als Teil des Informationszentrums der Handwerkerkooperation „Die Meister“." },
   { year: "2015 / 2017", title: "Erweiterung & Gutachter", text: "Die Ausstellung wächst um ein Gebäude mit 300 m². Markus Stöcker wird öffentlich bestellter und vereidigter Sachverständiger." },
-  { year: "2021 / 2022", title: "Dritte Generation", text: "Philip Stöcker und Noah Stöcker, die Söhne von Markus und Patrick, steigen in den Betrieb ein." },
+  { year: "2021 / 2023", title: "Dritte Generation", text: "Philip, Noah und Robin Stöcker, die Söhne von Markus und Patrick, steigen in den Betrieb ein." },
 ];
 
 export const DEFAULT_SETTINGS = {
@@ -76,6 +76,7 @@ export const DEFAULT_SETTINGS = {
   maps_embed_url: "https://www.google.com/maps?q=Friedrich-Ebert-Str.+100,+45659+Recklinghausen&output=embed",
   tour_3d_url: "https://www.fliesen-stoecker.de/vtour/vtour/tour.html",
   die_meister_url: "http://www.diemeister.net/",
+  logo_die_meister: "",
   google_rating: 4.8,
   google_review_count: 22,
   google_reviews_url: "https://www.google.com/maps/search/?api=1&query=Fliesen+St%C3%B6cker+Friedrich-Ebert-Str.+100+Recklinghausen",

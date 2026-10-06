@@ -1,6 +1,7 @@
 import React from "react";
 import { usePageMeta } from "@/hooks/usePageMeta";
 import Hero from "@/components/home/Hero";
+import ReviewsMarquee from "@/components/home/ReviewsMarquee";
 import VisitSection from "@/components/home/VisitSection";
 import ShowroomSection from "@/components/home/ShowroomSection";
 import CraftSection from "@/components/home/CraftSection";
@@ -9,7 +10,6 @@ import ServicesGrid from "@/components/home/ServicesGrid";
 import BathroomSection from "@/components/home/BathroomSection";
 import NetworkSection from "@/components/home/NetworkSection";
 import ProjectsGallery from "@/components/home/ProjectsGallery";
-import ReviewsSection from "@/components/home/ReviewsSection";
 import LeadSection from "@/components/home/LeadSection";
 import ContactSection from "@/components/home/ContactSection";
 
@@ -21,6 +21,7 @@ export default function Home() {
   return (
     <>
       <Hero />
+      <ReviewsMarquee />
       <VisitSection />
       <ShowroomSection />
       <CraftSection />
@@ -29,7 +30,6 @@ export default function Home() {
       <BathroomSection />
       <NetworkSection />
       <ProjectsGallery />
-      <ReviewsSection />
       <LeadSection />
       <ContactSection />
     </>

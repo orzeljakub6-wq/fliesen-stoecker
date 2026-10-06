@@ -7,7 +7,7 @@ import { IMG } from "@/lib/siteData";
 
 const POINTS = [
   { title: "Großformate", text: "Auch Beläge größer als 1 m² – mit abgestimmten Verlegesystemen der Bindemittelhersteller." },
-  { title: "Außenbereiche", text: "Drainagesysteme und Einkornmörtel für eine sichere Wasserabführung unter dem Belag." },
+  { title: "Außenbereiche", text: "Drainage- bzw. Einkornmörtel – für einen sicheren und dauerhaften Bodenbelag ohne Frostschäden." },
   { title: "Naturstein & Cotto", text: "Materialgerechte Verlegung, Behandlung und Pflegehinweise für jeden Stein." },
 ];
 
@@ -32,7 +32,7 @@ export default function CraftSection() {
         </div>
         <Reveal className="lg:col-span-6 lg:pt-6" delay={0.1}>
           <SectionHeader label="Eigene Verlegung" title="Verlegung – wir wissen, wovon wir reden." />
-          <p className="mt-5 text-lg text-stone">Wir sind nicht nur Fliesenhandel. Unsere eigenen Fliesenleger verlegen, was Sie in der Ausstellung aussuchen – und beide Geschäftsführer sind als Fliesenlegermeister selbst auf den Baustellen tätig. Markus Stöcker ist zudem öffentlich bestellter und vereidigter Sachverständiger.</p>
+          <p className="mt-5 text-lg text-stone">Wir sind nicht nur Fliesenhandel. Unsere eigenen Fliesenleger verlegen, was Sie in der Ausstellung aussuchen. Unser gesamtes Fliesenlegerteam besteht aus Mitgliedern der Familie Stöcker – Markus Stöcker ist zudem öffentlich bestellter und vereidigter Sachverständiger des Fliesenlegerhandwerks.</p>
           <ul className="mt-8 divide-y divide-anthracite/10 border-y border-anthracite/10">
             {POINTS.map((p) => (
               <li key={p.title} className="py-4 grid sm:grid-cols-3 gap-1 sm:gap-4">

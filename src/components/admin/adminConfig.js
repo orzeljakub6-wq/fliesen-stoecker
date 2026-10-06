@@ -84,7 +84,10 @@ export const SETTINGS_GROUPS = [
     { key: "google_reviews_url", label: "Link zu den Bewertungen" },
   ] },
   { title: "Karte & 3D-Rundgang", fields: [{ key: "maps_embed_url", label: "Google-Maps-Embed-URL" }, { key: "tour_3d_url", label: "3D-Rundgang-URL" }] },
-  { title: "Netzwerk „Die Meister“", fields: [{ key: "die_meister_url", label: "Link" }] },
+  { title: "Netzwerk „Die Meister“", fields: [
+    { key: "die_meister_url", label: "Link" },
+    { key: "logo_die_meister", label: "Logo „Die Meister“", type: "file", accept: "image/*", hint: "Wird im Abschnitt „Die Meister“ neben dem Link angezeigt, sobald hinterlegt." },
+  ] },
   { title: "Logo", fields: [{ key: "logo_url", label: "Logo-Datei", type: "file", accept: "image/*", hint: "Wird im Footer automatisch weiß dargestellt." }] },
   { title: "Benachrichtigungs-E-Mail", fields: [{ key: "notification_email", label: "Empfänger für neue Anfragen" }] },
 ];
