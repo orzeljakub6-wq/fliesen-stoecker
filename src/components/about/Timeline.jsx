@@ -1,15 +1,9 @@
 import React from "react";
-import { useQuery } from "@tanstack/react-query";
-import { base44 } from "@/api/base44Client";
 import Reveal from "@/components/ui/Reveal";
 import { TIMELINE } from "@/lib/siteData";
 
 export default function Timeline() {
-  const { data } = useQuery({
-    queryKey: ["timeline"],
-    queryFn: () => base44.entities.TimelineEntry.list("sort_order", 50),
-  });
-  const items = data?.length ? data : TIMELINE;
+  const items = TIMELINE;
   return (
     <ol className="ml-2 md:ml-0 border-l md:border-l-0 border-anthracite/15 grid gap-10 md:grid-cols-3 md:gap-x-8 md:gap-y-12">
       {items.map((it, i) => (
