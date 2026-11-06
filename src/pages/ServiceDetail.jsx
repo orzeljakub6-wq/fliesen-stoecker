@@ -4,13 +4,13 @@ import { usePageMeta } from "@/hooks/usePageMeta";
 import { useJsonLd, breadcrumbLd, AREA_SERVED } from "@/hooks/useJsonLd";
 import PageHero from "@/components/ui/PageHero";
 import PageBreadcrumb from "@/components/ui/PageBreadcrumb";
-import SplitSection from "@/components/ui/SplitSection";
 import FeatureList from "@/components/ui/FeatureList";
 import ImageGrid from "@/components/ui/ImageGrid";
 import SectionHeader from "@/components/ui/SectionHeader";
 import Reveal from "@/components/ui/Reveal";
 import CtaBand from "@/components/ui/CtaBand";
 import { Image } from "@/components/ui/image";
+import ReviewsCarousel from "@/components/home/ReviewsCarousel";
 import BeforeAfterSection from "@/components/home/BeforeAfterSection";
 import ServiceNav from "@/components/services/ServiceNav";
 import ServiceFaq from "@/components/services/ServiceFaq";
@@ -42,6 +42,8 @@ export default function ServiceDetail() {
         <Link to="/ausstellung" className="btn-ghost-light">Ausstellung entdecken</Link>
       </PageHero>
 
+      <ReviewsCarousel />
+
       <section className="section">
         <div className="container-x grid gap-8 lg:grid-cols-12">
           <Reveal className="lg:col-span-4"><SectionHeader label="Einleitung" title={service.title} /></Reveal>
@@ -68,19 +70,6 @@ export default function ServiceDetail() {
           <FeatureList items={page.process} numbered />
         </div>
       </section>
-
-      <SplitSection image={page.gallery[0].src} alt={page.gallery[0].alt} reverse>
-        <SectionHeader label="Materialien & Möglichkeiten" title="Materialien, die zu Raum und Nutzung passen." />
-        <dl className="mt-8 divide-y divide-anthracite/10 border-y border-anthracite/10">
-          {page.materials.map((m) => (
-            <div key={m.title} className="py-4">
-              <dt className="font-semibold">{m.title}</dt>
-              <dd className="mt-1 text-[15px] text-stone">{m.text}</dd>
-            </div>
-          ))}
-        </dl>
-        <Link to="/ausstellung" className="btn-outline mt-8">Materialien in der Ausstellung ansehen</Link>
-      </SplitSection>
 
       <section className="section pt-0">
         <div className="container-x">

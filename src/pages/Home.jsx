@@ -22,11 +22,11 @@ export default function Home() {
   return (
     <>
       <Hero />
+      <ReviewsCarousel />
       <VisitSection />
       <ShowroomSection />
       <CraftSection />
       <FamilySection />
-      <ReviewsCarousel className="" />
       <ServicesGrid />
       <BathroomSection />
       <NetworkSection />
