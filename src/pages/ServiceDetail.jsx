@@ -10,7 +10,7 @@ import SectionHeader from "@/components/ui/SectionHeader";
 import Reveal from "@/components/ui/Reveal";
 import CtaBand from "@/components/ui/CtaBand";
 import { Image } from "@/components/ui/image";
-import ReviewsCarousel from "@/components/home/ReviewsCarousel";
+import ServiceReviews from "@/components/services/ServiceReviews";
 import BeforeAfterSection from "@/components/home/BeforeAfterSection";
 import ServiceNav from "@/components/services/ServiceNav";
 import ServiceFaq from "@/components/services/ServiceFaq";
@@ -41,8 +41,6 @@ export default function ServiceDetail() {
         <Link to={anfrage} className="btn-primary">Projekt anfragen</Link>
         <Link to="/ausstellung" className="btn-ghost-light">Ausstellung entdecken</Link>
       </PageHero>
-
-      <ReviewsCarousel />
 
       <section className="section">
         <div className="container-x grid gap-8 lg:grid-cols-12">
@@ -79,6 +77,8 @@ export default function ServiceDetail() {
       </section>
 
       <BeforeAfterSection bereich={slug} className="bg-sand" label="Vorher & Nachher" title={`${service.title}: der Unterschied.`} />
+
+      <ServiceReviews />
 
       <ServiceFaq items={page.faq} />
       <ServiceNav current={slug} />
