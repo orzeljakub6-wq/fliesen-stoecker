@@ -40,9 +40,9 @@ export default function Hero() {
           </div>
           <figure className="absolute left-4 sm:left-8 bottom-0 w-[46%] sm:w-[38%] rounded-[4px] bg-anthracite p-1.5 shadow-xl">
             <div className="aspect-[4/3] overflow-hidden rounded-[2px]">
-              <Image src={IMG.echt_exterior} alt="Außenansicht des Meisterhauses von Fliesen Stöcker an der Friedrich-Ebert-Straße" className="h-full w-full object-cover" />
+              <Image src={IMG.ausstellung_aussen} alt="Außenansicht der Fliesenausstellung von Fliesen Stöcker an der Friedrich-Ebert-Straße" className="h-full w-full object-cover" />
             </div>
-            <figcaption className="px-1.5 pt-2 pb-1 text-xs text-bone/75">Unser Meisterhaus, Friedrich-Ebert-Str. 100</figcaption>
+            <figcaption className="px-1.5 pt-2 pb-1 text-xs text-bone/75">Unsere Fliesenausstellung, Friedrich-Ebert-Str. 100</figcaption>
           </figure>
         </motion.div>
       </div>

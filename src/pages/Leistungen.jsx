@@ -7,6 +7,7 @@ import PageHero from "@/components/ui/PageHero";
 import PageBreadcrumb from "@/components/ui/PageBreadcrumb";
 import Reveal from "@/components/ui/Reveal";
 import CtaBand from "@/components/ui/CtaBand";
+import ServiceReviews from "@/components/services/ServiceReviews";
 import { Image } from "@/components/ui/image";
 import { SERVICES, IMG } from "@/lib/siteData";
 import { SERVICE_PAGES } from "@/lib/servicesContent";
@@ -43,6 +44,7 @@ export default function Leistungen() {
           ))}
         </div>
       </section>
+      <ServiceReviews className="bg-sand" />
       <CtaBand />
     </>
   );

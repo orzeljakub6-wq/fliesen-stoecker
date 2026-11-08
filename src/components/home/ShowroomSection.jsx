@@ -12,7 +12,7 @@ export default function ShowroomSection() {
         <div className="grid gap-4 md:gap-6 md:grid-cols-12">
           <Reveal className="md:col-span-8">
             <div className="aspect-[16/9] md:aspect-[16/8] overflow-hidden rounded-[4px] bg-bone">
-              <Image src={IMG.echt_showroom} alt="Überblick über die Fliesenausstellung im Meisterhaus" loading="lazy" className="h-full w-full object-cover" />
+              <Image src={IMG.ausstellung_aussen} alt="Außenansicht der Fliesenausstellung von Fliesen Stöcker" loading="lazy" className="h-full w-full object-cover" />
             </div>
           </Reveal>
           <Reveal className="md:col-span-4" delay={0.08}>
@@ -22,7 +22,7 @@ export default function ShowroomSection() {
           </Reveal>
         </div>
         <div className="mt-10 md:mt-14 grid gap-10 lg:grid-cols-12">
-          <Reveal className="lg:col-span-6"><SectionHeader label="Ausstellung im Meisterhaus" title="Eine große, gut sortierte Fliesenausstellung." /></Reveal>
+          <Reveal className="lg:col-span-6"><SectionHeader label="Unsere Fliesenausstellung" title="Eine große, gut sortierte Fliesenausstellung." /></Reveal>
           <Reveal className="lg:col-span-6" delay={0.1}>
             <p className="text-lg text-stone">Auf mehreren hundert Quadratmetern zeigen wir Fliesen und Platten in vielen Formaten und Oberflächen – für innen und außen, klassisch oder modern. Als Groß- und Einzelhandel verkaufen und beliefern wir Privat- wie auch Geschäftskunden.</p>
             <p className="mt-6 text-[15px] text-stone">Vorab umsehen? Unser virtueller Rundgang führt direkt durch die Ausstellung.</p>

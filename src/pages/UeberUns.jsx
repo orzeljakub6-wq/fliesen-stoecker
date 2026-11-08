@@ -12,6 +12,8 @@ import SplitSection from "@/components/ui/SplitSection";
 import Timeline from "@/components/about/Timeline";
 import TeamSection from "@/components/about/TeamSection";
 import OwnersPhoto from "@/components/home/OwnersPhoto";
+import ServiceReviews from "@/components/services/ServiceReviews";
+import MeisterSection from "@/components/about/MeisterSection";
 import { IMG } from "@/lib/siteData";
 
 const CRUMBS = [{ label: "Home", to: "/" }, { label: "Über uns", to: "/ueber-uns" }];
@@ -61,6 +63,8 @@ export default function UeberUns() {
       </section>
 
       <TeamSection />
+      <MeisterSection />
+      <ServiceReviews />
       <CtaBand title="Lernen Sie uns persönlich kennen." text="In unserer Ausstellung in Recklinghausen oder bei einem Ortstermin – wir nehmen uns Zeit für Ihr Projekt." />
     </>
   );

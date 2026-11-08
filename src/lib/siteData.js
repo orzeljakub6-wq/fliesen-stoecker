@@ -12,6 +12,7 @@ export const IMG = {
   meisterhaus_musterwand: p("meisterhaus-aussenmusterwand-parkplatz.jpg"),
   meisterhaus_luftbild: p("meisterhaus-luftbild.jpg"),
   // Ausstellung
+  ausstellung_aussen: p("ausstellung-fliesenausstellung-aussen.jpg"),
   echt_showroom: p("ausstellung-ueberblick-halle.jpg"),
   ausstellung_musterbad: p("ausstellung-musterbad-waschtisch.jpg"),
   ausstellung_naturstein: p("ausstellung-musterstaender-natursteinplatten.jpg"),
@@ -22,8 +23,8 @@ export const IMG = {
   ausstellung_regale: p("ausstellung-musterwand-regale.jpg"),
   ausstellung_xlight: p("ausstellung-xlight-grossformate.jpg"),
   // Team
-  echt_owners: p("markus-und-patrick-stoecker.jpg"),
-  team_familie: p("familie-stoecker-treppe.jpg"),
+  echt_owners: p("markus-und-patrick-stoecker-namen.jpg"),
+  team_familie: p("team-mitarbeiter-familie-stoecker.jpg"),
   // Verlegung
   echt_verlegung: p("verlegung-grossformat-terrasse.jpg"),
   handwerk: p("verlegung-wandfliesen-bad.jpg"),
@@ -34,15 +35,16 @@ export const IMG = {
   wohnraum: p("wohnraum-holzoptik.jpg"),
   treppen: p("vn-treppe-innen-nachher.jpg"),
   boden: p("vn-bodenreinigung-nachher.jpg"),
-  balkone: p("terrasse-holzoptik-gelaender.jpg"),
+  balkone: p("balkon-duennbett-fertig.jpg"),
   terrassen: p("terrasse-glasdach-fertig.jpg"),
   eingang: p("vn-eingangstreppe-nachher.jpg"),
   badsanierung: p("vn-bad-marmor-nachher.jpg"),
+  bad_hauptbild: p("bad-hauptbild.jpg"),
   projektBad: p("bad-walk-in-dusche-ornamentboden.jpg"),
   projektWohnraum: p("vn-wohnraum-nachher.jpg"),
   projektTerrasse: p("terrasse-grossformat-backsteinhaus.jpg"),
   projektTreppe: p("vn-eingangstreppe-nachher.jpg"),
-  holzoptik: p("kueche-grossformat-boden.jpg"),
+  holzoptik: p("wohnraum-sofa-grossformat.jpg"),
   naturstein: p("ausstellung-musterstaender-natursteinplatten.jpg"),
   material: p("ausstellung-xlight-grossformate.jpg"),
   bad_wanne: p("bad-badewanne-holzwaschtisch.jpg"),
@@ -85,7 +87,7 @@ export const PROJECTS = [
   { title: "Wohnraum in Holzoptik", category: "Wohnraum", src: IMG.wohnraum, alt: "Heller Wohnraum mit durchgehendem Fliesenboden in Holzoptik" },
   { title: "Innentreppe", category: "Treppen", src: IMG.treppen, alt: "Innentreppe mit grau gefliesten Stufen und Holzhandlauf" },
   { title: "Bad mit Ornamentboden", category: "Bad", src: IMG.projektBad, alt: "Bad mit Walk-in-Dusche und Zementfliesen-Optik im Boden" },
-  { title: "Küche mit Großformat", category: "Wohnraum", src: IMG.holzoptik, alt: "Küche mit großformatigen Bodenfliesen" },
+  { title: "Wohnraum mit Großformat", category: "Wohnraum", src: IMG.holzoptik, alt: "Wohnraum mit großformatigen Bodenfliesen und Terrassenzugang" },
   { title: "Terrasse mit Großformatplatten", category: "Außen", src: IMG.projektTerrasse, alt: "Terrasse mit großformatigen hellen Platten und Treppe am Backsteinhaus" },
   { title: "Terrasse mit Glasdach", category: "Außen", src: IMG.terrassen, alt: "Fertige Terrasse mit Glasdach und Belag in Holzoptik" },
   { title: "Hauseingang", category: "Treppen", src: IMG.eingang, alt: "Neu gefliester Hauseingang mit dunklen Stufen" },
@@ -101,7 +103,12 @@ export const BEFORE_AFTER = [
   { id: "bad-fenster", title: "Bad mit Fenster", text: "Komplette Erneuerung von Wand- und Bodenflächen.", ratio: "4/3", bereiche: ["baeder"], before: p("vn-bad-fenster-vorher.jpg"), after: p("vn-bad-fenster-nachher.jpg"), beforeAlt: "Altes Bad mit weißen Wandfliesen", afterAlt: "Neues Bad mit dunklen Wandfliesen und beleuchtetem Spiegel" },
   { id: "gaeste-wc", title: "Gäste-WC", text: "Neue Oberflächen für ein stark genutztes Gäste-WC.", ratio: "3/4", bereiche: ["baeder"], before: p("vn-gaeste-wc-vorher.jpg"), after: p("vn-gaeste-wc-nachher.jpg"), beforeAlt: "Gäste-WC mit rotem Boden vor der Sanierung", afterAlt: "Gäste-WC mit dunklen Großformatfliesen nach der Sanierung" },
   { id: "bodenreinigung", title: "Bodenaufbereitung", text: "Gründliche Reinigung bringt den Belag zurück.", ratio: "4/3", bereiche: ["bodenaufbereitung", "terrassen"], before: p("vn-bodenreinigung-vorher.jpg"), after: p("vn-bodenreinigung-nachher.jpg"), beforeAlt: "Verschmutzter Plattenbelag vor der Reinigung", afterAlt: "Gereinigter Plattenbelag" },
-  { id: "terrasse", title: "Terrasse", text: "Neuer Belag für den Sitzplatz am Haus.", ratio: "4/3", bereiche: ["terrassen", "balkone"], before: p("vn-terrasse-vorher.jpg"), after: p("terrasse-glasdach-fertig.jpg"), beforeAlt: "Terrasse vor der Neugestaltung", afterAlt: "Fertige Terrasse mit Glasdach und Belag in Holzoptik" },
+  { id: "terrasse", title: "Terrasse", text: "Neuer Belag für den Sitzplatz am Haus.", ratio: "4/3", bereiche: ["terrassen"], before: p("vn-terrasse-vorher.jpg"), after: p("terrasse-glasdach-fertig.jpg"), beforeAlt: "Terrasse vor der Neugestaltung", afterAlt: "Fertige Terrasse mit Glasdach und Belag in Holzoptik" },
+  { id: "balkon", title: "Balkon im Dünnbett", text: "Alter Belag raus, neuer Fliesenbelag drauf – mit sauberer Abdichtung darunter.", ratio: "4/3", bereiche: ["balkone"], before: p("vn-balkon-vorher.jpg"), after: p("vn-balkon-nachher.jpg"), beforeAlt: "Balkon mit abgetragenem Altbelag vor der Sanierung", afterAlt: "Sanierter Balkon mit neuen hellen Fliesen" },
+  { id: "oberflaeche", title: "Oberflächenreparatur an Marmorstufen", text: "Beschädigte Stellen werden ausgebessert, die Oberfläche wieder gleichmäßig.", ratio: "3/4", bereiche: ["bodenaufbereitung", "treppen"], before: p("vn-oberflaeche-vorher.jpg"), after: p("vn-oberflaeche-nachher.jpg"), beforeAlt: "Marmortreppe mit markierten Schadstellen vor der Reparatur", afterAlt: "Reparierte Marmorstufen mit gleichmäßiger Oberfläche" },
+  { id: "eingang-1", title: "Eingangstreppe mit Granit", text: "Verwitterte Natursteinstufen werden zu einem gepflegten Eingang.", ratio: "3/4", bereiche: ["eingangsbereiche"], before: p("vn-eingang-treppe1-vorher.jpg"), after: p("vn-eingang-treppe1-nachher.jpg"), beforeAlt: "Alte Eingangsstufen vor der Sanierung", afterAlt: "Neu belegte Eingangstreppe mit Granit" },
+  { id: "eingang-2", title: "Hauseingang mit Granitstufen", text: "Aus groben Stufen wird ein repräsentativer Aufgang.", ratio: "3/4", bereiche: ["eingangsbereiche"], before: p("vn-eingang-treppe2-vorher.jpg"), after: p("vn-eingang-treppe2-nachher.jpg"), beforeAlt: "Rohe Natursteinstufen vor dem Hauseingang", afterAlt: "Neu belegte Treppe mit Granitstufen" },
+  { id: "eingang-3", title: "Außentreppe mit Sauberlaufzone", text: "Bemooste Stufen werden durch einen sauberen Belag mit eingefasstem Rost ersetzt.", ratio: "3/4", bereiche: ["eingangsbereiche"], before: p("vn-eingang-treppe3-vorher.jpg"), after: p("vn-eingang-treppe3-nachher.jpg"), beforeAlt: "Bemooste Außentreppe vor der Sanierung", afterAlt: "Neu belegte Außentreppe mit eingefasstem Rost" },
 ];
 
 // Google-Bewertungen: fest im Code (kein Datenbankzugriff). Gekürzte Texte enden mit „…“ wie bei Google.
@@ -120,8 +127,7 @@ export const REVIEWS = [
 
 // Team-Fotos (fest im Projekt)
 export const TEAM = [
-  { name: "Markus und Patrick Stöcker", role: "Geschäftsführung, Fliesenlegermeister", photo_url: IMG.echt_owners },
-  { name: "Das Team von Fliesen Stöcker", role: "Familie und Mitarbeiter im Meisterhaus", photo_url: IMG.team_familie },
+  { name: "Mitarbeiter der Familie Stöcker", role: "", photo_url: IMG.team_familie },
 ];
 
 export const TIMELINE = [

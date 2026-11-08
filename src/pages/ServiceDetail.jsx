@@ -49,11 +49,13 @@ export default function ServiceDetail() {
         </div>
       </section>
 
-      <Reveal className="container-x">
-        <div className="aspect-[16/9] md:aspect-[21/9] overflow-hidden rounded-[4px] bg-sand">
-          <Image src={page.featureImage} alt={page.featureAlt} loading="lazy" className="h-full w-full object-cover" />
-        </div>
-      </Reveal>
+      {page.featureImage && (
+        <Reveal className="container-x">
+          <div className="aspect-[16/9] md:aspect-[21/9] overflow-hidden rounded-[4px] bg-sand">
+            <Image src={page.featureImage} alt={page.featureAlt} loading="lazy" className="h-full w-full object-cover" />
+          </div>
+        </Reveal>
+      )}
 
       <section className="section">
         <div className="container-x">
@@ -69,14 +71,16 @@ export default function ServiceDetail() {
         </div>
       </section>
 
-      <section className="section pt-0">
-        <div className="container-x">
-          <Reveal><SectionHeader label="Galerie" title="Ausgeführte Arbeiten." className="mb-10" /></Reveal>
-          <ImageGrid items={page.gallery} />
-        </div>
-      </section>
+      {page.gallery?.length > 0 && (
+        <section className="section pt-0">
+          <div className="container-x">
+            <Reveal><SectionHeader label="Galerie" title="Ausgeführte Arbeiten." className="mb-10" /></Reveal>
+            <ImageGrid items={page.gallery} />
+          </div>
+        </section>
+      )}
 
-      <BeforeAfterSection bereich={slug} className="bg-sand" label="Vorher & Nachher" title={`${service.title}: der Unterschied.`} />
+      <BeforeAfterSection bereich={slug} className={page.gallery?.length > 0 ? "bg-sand" : ""} label="Vorher & Nachher" title={`${service.title}: der Unterschied.`} />
 
       <ServiceReviews />
 

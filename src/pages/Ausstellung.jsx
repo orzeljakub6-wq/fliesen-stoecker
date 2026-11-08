@@ -13,12 +13,13 @@ import OwnersPhoto from "@/components/home/OwnersPhoto";
 import ShowroomImages from "@/components/showroom/ShowroomImages";
 import ShowroomGallery from "@/components/showroom/ShowroomGallery";
 import ContactSection from "@/components/home/ContactSection";
+import ServiceReviews from "@/components/services/ServiceReviews";
 import { IMG } from "@/lib/siteData";
 
 const CRUMBS = [{ label: "Home", to: "/" }, { label: "Ausstellung", to: "/ausstellung" }];
 const AREAS = [
-  { title: "Wandfliesen", text: "Für Bad, Küche und Wohnbereich – ob im klassischen Design oder auch modern bis extravagant." },
-  { title: "Bodenfliesen", text: "Feinsteinzeug in Stein-, Beton- und Holzoptik für innen und außen." },
+  { title: "Wandfliesen, Mosaik & Riemchen", text: "Für Bad, Küche und Wohnbereich – ob im klassischen Design oder auch modern bis extravagant." },
+  { title: "Bodenfliesen", text: "Feinsteinzeug in Stein-, Beton-, Holz- oder Jugendstil-Optik für innen und außen." },
   { title: "Großformate", text: "Platten bis 120 × 270 cm – als Musterflächen im Raum zu sehen." },
   { title: "Naturstein", text: "Marmor, Travertin, Kalkstein und Schiefer – auf Wunsch mit Auswahl direkt beim Natursteinhändler." },
   { title: "Cotto", text: "Handgeformte Tonfliesen mit natürlicher Oberfläche – eines unserer Themen seit 1987." },
@@ -63,6 +64,8 @@ export default function Ausstellung() {
           </Reveal>
         </div>
       </section>
+
+      <ServiceReviews />
 
       <section id="rundgang" className="bg-anthracite text-bone section">
         <div className="container-x">

@@ -7,7 +7,6 @@ import ShowroomSection from "@/components/home/ShowroomSection";
 import CraftSection from "@/components/home/CraftSection";
 import FamilySection from "@/components/home/FamilySection";
 import ServicesGrid from "@/components/home/ServicesGrid";
-import BathroomSection from "@/components/home/BathroomSection";
 import NetworkSection from "@/components/home/NetworkSection";
 import ProjectsGallery from "@/components/home/ProjectsGallery";
 import BeforeAfterSection from "@/components/home/BeforeAfterSection";
@@ -28,7 +27,6 @@ export default function Home() {
       <CraftSection />
       <FamilySection />
       <ServicesGrid />
-      <BathroomSection />
       <NetworkSection />
       <ProjectsGallery />
       <BeforeAfterSection className="bg-sand" limit={6} />

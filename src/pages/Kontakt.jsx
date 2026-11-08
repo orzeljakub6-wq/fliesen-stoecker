@@ -8,6 +8,7 @@ import SectionHeader from "@/components/ui/SectionHeader";
 import ContactDetails from "@/components/contact/ContactDetails";
 import MapEmbed from "@/components/contact/MapEmbed";
 import ProjectForm from "@/components/lead/ProjectForm";
+import ServiceReviews from "@/components/services/ServiceReviews";
 import { IMG } from "@/lib/siteData";
 
 const CRUMBS = [{ label: "Home", to: "/" }, { label: "Kontakt", to: "/kontakt" }];
@@ -42,6 +43,8 @@ export default function Kontakt() {
           <Reveal className="lg:col-span-8" delay={0.1}><ProjectForm /></Reveal>
         </div>
       </section>
+
+      <ServiceReviews />
     </>
   );
 }
