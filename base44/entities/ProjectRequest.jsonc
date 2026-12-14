@@ -66,6 +66,11 @@
     },
     "internal_note": {
       "type": "string"
+    },
+    "notified_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Zeitpunkt der E-Mail-Benachrichtigung (verhindert Mehrfachversand)"
     }
   },
   "required": [

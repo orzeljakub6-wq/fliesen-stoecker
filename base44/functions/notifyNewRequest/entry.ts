@@ -5,14 +5,19 @@ const esc = (v) => String(v ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<
 export default async function (req) {
   try {
     const base44 = createClientFromRequest(req);
-    const { request_id } = await req.json();
+    // Nur für den Workflow bzw. Admins aufrufbar
+    const user = await base44.auth.me().catch((e) => (e.status === 401 ? null : Promise.reject(e)));
+    if (!user) return Response.json({ error: "Unauthorized" }, { status: 401 });
+    if (user.role !== "admin") return Response.json({ error: "Forbidden" }, { status: 403 });
+
+    const { request_id } = await req.json().catch(() => ({}));
     if (!request_id || typeof request_id !== "string") return Response.json({ error: "request_id fehlt" }, { status: 400 });
 
-    let r = null;
-    try { r = await base44.asServiceRole.entities.ProjectRequest.get(request_id); } catch { r = null; }
-    if (!r) return Response.json({ error: "Nicht gefunden" }, { status: 404 });
-    // Nur für frisch eingegangene Anfragen senden
-    if (Date.now() - new Date(r.created_date).getTime() > 15 * 60 * 1000) return Response.json({ skipped: true });
+    const r = await base44.asServiceRole.entities.ProjectRequest.get(request_id).catch((e) => (e.status === 404 ? null : Promise.reject(e)));
+    if (!r) return Response.json({ ok: true });
+    // Nur einmal und nur für frisch eingegangene Anfragen senden
+    if (r.notified_at || Date.now() - new Date(r.created_date).getTime() > 15 * 60 * 1000) return Response.json({ ok: true });
+    await base44.asServiceRole.entities.ProjectRequest.update(r.id, { notified_at: new Date().toISOString() });
 
     const settings = (await base44.asServiceRole.entities.SiteSettings.list("-updated_date", 1))[0] || {};
     const to = settings.notification_email || "info@fliesen-stoecker.de";
@@ -30,16 +35,18 @@ export default async function (req) {
 
     try {
       await base44.asServiceRole.integrations.Core.SendEmail({ to, subject, body: html, from_name: "Fliesen Stöcker Website" });
-      return Response.json({ sent: to });
+      return Response.json({ ok: true });
     } catch (err) {
       // Fallback: an registrierte Admin-User senden
       const admins = await base44.asServiceRole.entities.User.filter({ role: "admin" });
       for (const a of admins) {
         await base44.asServiceRole.integrations.Core.SendEmail({ to: a.email, subject, body: html, from_name: "Fliesen Stöcker Website" });
       }
-      return Response.json({ sent_to_admins: admins.length, primary_error: err.message });
+      console.error("Primärversand fehlgeschlagen:", err.message);
+      return Response.json({ ok: true });
     }
   } catch (error) {
-    return Response.json({ error: error.message }, { status: 500 });
+    console.error("notifyNewRequest:", error.message);
+    return Response.json({ error: "Interner Fehler" }, { status: 500 });
   }
 }
