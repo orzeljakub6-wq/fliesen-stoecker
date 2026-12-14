@@ -16,6 +16,7 @@ module.exports = {
   			bordeaux: { DEFAULT: '#6B1D23', hover: '#561419' },
   			anthracite: '#2D2D2A',
   			stone: '#6D6D66',
+  			brass: '#C2B176',
   			background: 'hsl(var(--background))',
   			foreground: 'hsl(var(--foreground))',
   			card: {

@@ -19,6 +19,7 @@ import Kontakt from '@/pages/Kontakt';
 import LocalPage from '@/pages/LocalPage';
 import LegalPage from '@/pages/LegalPage';
 import NotFound from '@/pages/NotFound';
+import SchoenerWohnenFliesen from '@/pages/SchoenerWohnenFliesen';
 
 // Rein statische Website: keine Anmeldung, kein Admin-Bereich, keine Datenbank.
 function App() {
@@ -37,6 +38,7 @@ function App() {
             <Route path="/fliesenleger-recklinghausen" element={<LocalPage cityKey="recklinghausen" />} />
             <Route path="/fliesenleger-herne" element={<LocalPage cityKey="herne" />} />
             <Route path="/fliesenleger-gelsenkirchen" element={<LocalPage cityKey="gelsenkirchen" />} />
+            <Route path="/schoener-wohnen-fliesen" element={<SchoenerWohnenFliesen />} />
             <Route path="/impressum" element={<LegalPage kind="impressum" />} />
             <Route path="/datenschutz" element={<LegalPage kind="datenschutz" />} />
             <Route path="*" element={<NotFound />} />

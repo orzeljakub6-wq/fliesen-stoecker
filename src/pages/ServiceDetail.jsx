@@ -72,7 +72,7 @@ export default function ServiceDetail() {
       </section>
 
       {page.gallery?.length > 0 && (
-        <section className="section pt-0">
+        <section id="galerie" className="section pt-0">
           <div className="container-x">
             <Reveal><SectionHeader label="Galerie" title="Ausgeführte Arbeiten." className="mb-10" /></Reveal>
             <ImageGrid items={page.gallery} />
