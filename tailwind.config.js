@@ -14,7 +14,7 @@ module.exports = {
   			bone: '#FAF9F6',
   			sand: '#F2EFE9',
   			bordeaux: { DEFAULT: '#6B1D23', hover: '#561419' },
-  			anthracite: '#2D2D2A',
+  			anthracite: { DEFAULT: '#2D2D2A', warm: '#2E2926' },
   			stone: '#6D6D66',
   			brass: '#C2B176',
   			background: 'hsl(var(--background))',
