@@ -2,12 +2,16 @@ import React from "react";
 import { motion } from "framer-motion";
 import { ArrowDown } from "lucide-react";
 import { Image } from "@/components/ui/image";
-import { SWF_HERO } from "@/lib/swfContent";
+import PageBreadcrumb from "@/components/ui/PageBreadcrumb";
+import { SWF_HERO, SWF_CRUMBS } from "@/lib/swfContent";
 
 export default function SwfHero() {
   return (
     <section className="bg-bone">
-      <div className="container-x py-12 md:py-16 lg:py-20 grid gap-10 lg:gap-14 lg:grid-cols-12 lg:items-center">
+      <div className="container-x pt-6 md:pt-8">
+        <PageBreadcrumb onLight items={SWF_CRUMBS} />
+      </div>
+      <div className="container-x pb-12 pt-4 md:pb-16 md:pt-6 lg:pb-20 lg:pt-8 grid gap-10 lg:gap-14 lg:grid-cols-12 lg:items-center">
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }} className="lg:col-span-5">
           <span className="label-caps">SCHÖNER WOHNEN-Fliesen</span>
           <h1 className="mt-5 text-4xl md:text-5xl lg:text-[3.25rem] text-anthracite">Fliesen, die nach Zuhause aussehen</h1>

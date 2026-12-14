@@ -40,4 +40,9 @@ export const SWF_ROOMS = [
   { name: "Terrasse", src: `${BASE}b49d6cb8185860ed62eb70c64fe25278_Terrasse.jpg`, width: 2829, height: 2000, to: "/leistungen/terrassen#galerie", gallery: "Terrassen", wide: true },
 ];
 
+export const SWF_CRUMBS = [
+  { label: "Startseite", to: "/" },
+  { label: "SCHÖNER WOHNEN-Fliesen", to: "/schoener-wohnen-fliesen" },
+];
+
 export const SWF_LICENSE = "® Lizenz der Marke SCHÖNER WOHNEN durch Gruner + Jahr Deutschland GmbH – Alle Rechte vorbehalten –";
