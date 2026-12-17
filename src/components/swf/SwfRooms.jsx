@@ -16,7 +16,7 @@ export default function SwfRooms() {
             text="Ob Wohnzimmer, Bad, Küche oder Terrasse: Lassen Sie sich von den Räumen inspirieren."
           />
         </Reveal>
-        <div className="mt-10 md:mt-12 grid grid-cols-2 gap-3 lg:grid-cols-4">
+        <div className="mt-10 md:mt-12 grid grid-cols-2 items-end gap-x-4 gap-y-8 md:gap-x-5 lg:grid-cols-4">
           {SWF_ROOMS.map((room, i) => (
             <Reveal key={room.name} delay={i * 0.08}>
               <SwfRoomTile room={room} />
