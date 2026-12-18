@@ -1,36 +1,29 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { Image } from "@/components/ui/image";
-import Reveal from "@/components/ui/Reveal";
 import SectionHeader from "@/components/ui/SectionHeader";
 import { IMG } from "@/lib/siteData";
 
+const box = "bg-sand relative overflow-hidden rounded-[4px]";
+
 export default function ShowroomSection() {
   return (
-    <section id="ausstellung" className="bg-sand section">
-      <div className="container-x">
-        <div className="grid gap-4 md:gap-6 md:grid-cols-12">
-          <Reveal className="md:col-span-8">
-            <div className="aspect-[16/9] md:aspect-[16/8] overflow-hidden rounded-[4px] bg-bone">
-              <Image src={IMG.ausstellung_aussen} alt="Außenansicht der Fliesenausstellung von Fliesen Stöcker" loading="lazy" className="h-full w-full object-cover" />
-            </div>
-          </Reveal>
-          <Reveal className="md:col-span-4" delay={0.08}>
-            <div className="aspect-[16/9] md:aspect-auto md:h-full overflow-hidden rounded-[4px] bg-bone">
-              <Image src={IMG.material} alt="Fliesenmuster in verschiedenen Oberflächen und Fugenfarben" loading="lazy" className="h-full w-full object-cover" />
-            </div>
-          </Reveal>
+    <section className="section bg-sand">
+      <div className="container-x grid items-center gap-10 lg:grid-cols-12 lg:gap-16">
+        <div className="order-2 lg:order-1 lg:col-span-7">
+          <div className="grid grid-cols-2 gap-3">
+            <div className={`${box} col-span-2 aspect-[16/9]`}><Image src={IMG.echt_showroom} alt="Überblick über die Fliesenausstellung" loading="lazy" className="h-full w-full object-cover" /></div>
+            <div className={`${box} aspect-[4/3]`}><Image src={IMG.ausstellung_naturstein} alt="Natursteinmuster in der Ausstellung" loading="lazy" className="h-full w-full object-cover" /></div>
+            <div className={`${box} aspect-[4/3]`}><Image src={IMG.ausstellung_xlight} alt="Großformate in der Ausstellung" loading="lazy" className="h-full w-full object-cover" /></div>
+          </div>
         </div>
-        <div className="mt-10 md:mt-14 grid gap-10 lg:grid-cols-12">
-          <Reveal className="lg:col-span-6"><SectionHeader label="Unsere Fliesenausstellung" title="Eine große, gut sortierte Fliesenausstellung." /></Reveal>
-          <Reveal className="lg:col-span-6" delay={0.1}>
-            <p className="text-lg text-stone">Auf mehreren hundert Quadratmetern zeigen wir Fliesen und Platten in vielen Formaten und Oberflächen – für innen und außen, klassisch oder modern. Als Groß- und Einzelhandel verkaufen und beliefern wir Privat- wie auch Geschäftskunden.</p>
-            <p className="mt-6 text-[15px] text-stone">Vorab umsehen? Unser virtueller Rundgang führt direkt durch die Ausstellung.</p>
-            <div className="mt-8 flex flex-col sm:flex-row gap-3">
-              <Link to="/ausstellung" className="btn-primary">Ausstellung entdecken</Link>
-              <Link to="/ausstellung#rundgang" className="btn-outline">Virtueller Rundgang</Link>
-            </div>
-          </Reveal>
+        <div className="order-1 lg:order-2 lg:col-span-5">
+          <SectionHeader label="Unsere Fliesenausstellung" title="Eine große, gut sortierte Fliesenausstellung." text="Auf mehreren hundert Quadratmetern zeigen wir Fliesen und Platten in vielen Formaten und Oberflächen – für innen und außen, klassisch oder modern. Als Groß- und Einzelhandel verkaufen und beliefern wir Privat- wie auch Geschäftskunden." />
+          <p className="text-stone mt-4 max-w-xl text-[15px]">Vorab umsehen? Unser virtueller Rundgang führt direkt durch die Ausstellung.</p>
+          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+            <Link to="/ausstellung" className="btn-primary">Zur Ausstellung</Link>
+            <Link to="/ausstellung#rundgang" className="btn-outline">Virtueller Rundgang</Link>
+          </div>
         </div>
       </div>
     </section>

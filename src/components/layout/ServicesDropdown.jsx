@@ -1,44 +1,29 @@
-import React, { useEffect, useRef, useState } from "react";
-import { Link, useLocation } from "react-router-dom";
-import { ChevronDown, ArrowRight } from "lucide-react";
+import React from "react";
+import { Link, NavLink } from "react-router-dom";
 import { SERVICES } from "@/lib/siteData";
 
+// Wie auf der Live-Website: „Leistungen“ ist ein Link, das Menü öffnet bei Hover oder Tastaturfokus.
 export default function ServicesDropdown() {
-  const [open, setOpen] = useState(false);
-  const { pathname } = useLocation();
-  const btnRef = useRef(null);
-  const active = pathname.startsWith("/leistungen");
-
-  useEffect(() => { setOpen(false); }, [pathname]);
-  useEffect(() => {
-    if (!open) return;
-    const onKey = (e) => { if (e.key === "Escape") { setOpen(false); btnRef.current?.focus(); } };
-    document.addEventListener("keydown", onKey);
-    return () => document.removeEventListener("keydown", onKey);
-  }, [open]);
-
   return (
-    <div className="relative" onMouseEnter={() => setOpen(true)} onMouseLeave={() => setOpen(false)}
-      onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) setOpen(false); }}>
-      <button ref={btnRef} type="button" aria-expanded={open} aria-controls="services-menu" onClick={() => setOpen((o) => !o)}
-        className={`nav-link inline-flex items-center gap-1 py-2 ${active ? "active" : ""}`}>
-        Leistungen <ChevronDown className={`h-4 w-4 transition-transform duration-200 ${open ? "rotate-180" : ""}`} strokeWidth={1.75} />
-      </button>
-      {open && (
-        <div id="services-menu" className="absolute left-1/2 -translate-x-1/2 top-full pt-3">
-          <div className="w-[600px] bg-bone border border-anthracite/10 rounded-[4px] shadow-[0_16px_40px_-16px_rgba(45,45,42,0.3)] p-6">
-            <div className="grid grid-cols-2 gap-x-8">
-              {SERVICES.map((s) => (
-                <Link key={s.slug} to={s.href} className="group py-3 border-b border-anthracite/10">
-                  <span className="block font-medium text-anthracite group-hover:text-bordeaux transition-colors">{s.title}</span>
-                  <span className="block text-[13px] text-stone leading-snug mt-0.5">{s.teaser}</span>
+    <div className="group relative">
+      <NavLink to="/leistungen" className={({ isActive }) => `nav-link inline-flex items-center gap-1 py-2 ${isActive ? "active" : ""}`}>
+        Leistungen <span aria-hidden="true" className="text-xs">▾</span>
+      </NavLink>
+      <div className="invisible absolute top-full left-1/2 -translate-x-1/2 pt-3 opacity-0 transition-opacity group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
+        <div className="bg-bone border-anthracite/10 w-[600px] rounded-[4px] border p-6 shadow-[0_16px_40px_-16px_rgba(45,45,42,0.3)]">
+          <ul className="grid grid-cols-2 gap-x-8">
+            {SERVICES.map((s) => (
+              <li key={s.slug} className="border-anthracite/10 border-b">
+                <Link to={s.href} className="group/item block py-3">
+                  <span className="text-anthracite group-hover/item:text-bordeaux block font-medium transition-colors">{s.title}</span>
+                  <span className="text-stone mt-0.5 block text-[13px] leading-snug">{s.teaser}</span>
                 </Link>
-              ))}
-            </div>
-            <Link to="/leistungen" className="text-link mt-5">Alle Leistungen im Überblick <ArrowRight className="h-4 w-4" /></Link>
-          </div>
+              </li>
+            ))}
+          </ul>
+          <Link to="/leistungen" className="text-link mt-5">Alle Leistungen im Überblick <span aria-hidden="true">→</span></Link>
         </div>
-      )}
+      </div>
     </div>
   );
 }

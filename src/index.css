@@ -89,7 +89,7 @@
     display: block;
     height: 2px;
     width: 1.25rem;
-    background: #6B1D23;
+    background: currentColor;
   }
   .btn-primary {
     @apply inline-flex items-center justify-center gap-2 rounded-[4px] px-6 py-3.5 text-[15px] font-medium transition-colors duration-200;

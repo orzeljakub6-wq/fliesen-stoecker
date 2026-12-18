@@ -13,7 +13,7 @@ module.exports = {
   		colors: {
   			bone: '#FAF9F6',
   			sand: '#F2EFE9',
-  			bordeaux: { DEFAULT: '#6B1D23', hover: '#561419' },
+  			bordeaux: { DEFAULT: '#6B1D23', hover: '#561419', dark: '#561419' },
   			anthracite: { DEFAULT: '#2D2D2A', warm: '#2E2B28' },
   			stone: '#6D6D66',
   			brass: '#C2B176',

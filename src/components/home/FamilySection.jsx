@@ -1,29 +1,29 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import Reveal from "@/components/ui/Reveal";
 import SectionHeader from "@/components/ui/SectionHeader";
-import OwnersPhoto from "./OwnersPhoto";
+import { IMG } from "@/lib/siteData";
 
 const FACTS = [["1974", "Meisterbetrieb seit"], ["2002", "in zweiter Generation"], ["3.", "Generation im Betrieb"]];
 
 export default function FamilySection() {
   return (
-    <section className="bg-sand section">
-      <div className="container-x grid gap-10 lg:gap-16 lg:grid-cols-12 lg:items-center">
-        <Reveal className="lg:col-span-6"><OwnersPhoto /></Reveal>
-        <Reveal className="lg:col-span-6" delay={0.1}>
-          <SectionHeader label="Familienbetrieb" title="Markus und Patrick Stöcker – beide Meister, beide auf der Baustelle." />
-          <p className="mt-5 text-stone text-lg">1974 hat Bernhard Stöcker den Betrieb gegründet, 2002 haben seine Söhne übernommen. Heute arbeiten mit Philip, Noah und Robin Stöcker bereits die Enkel mit, welche auch schon die Meisterschule besuchen.</p>
-          <dl className="mt-8 grid grid-cols-3 gap-4 border-t border-anthracite/10 pt-6">
+    <section className="section bg-sand">
+      <div className="container-x grid items-center gap-10 lg:grid-cols-12 lg:gap-16">
+        <div className="lg:col-span-5">
+          <img src={IMG.echt_owners} alt="Markus und Patrick Stöcker, Geschäftsführer von Fliesen Stöcker" loading="lazy" className="h-auto w-full rounded-[4px]" />
+        </div>
+        <div className="lg:col-span-7">
+          <SectionHeader label="Familienbetrieb" title="Markus und Patrick Stöcker – beide Meister, beide auf der Baustelle." text="1974 hat Bernhard Stöcker den Betrieb gegründet, 2002 haben seine Söhne übernommen. Heute arbeiten mit Philip, Noah und Robin Stöcker bereits die Enkel mit, welche auch schon die Meisterschule besuchen." />
+          <dl className="mt-10 grid max-w-xl grid-cols-3 gap-6">
             {FACTS.map(([n, l]) => (
-              <div key={l}>
-                <dt className="text-xs uppercase tracking-[0.12em] text-stone">{l}</dt>
-                <dd className="mt-1 font-heading font-bold text-xl md:text-2xl">{n}</dd>
+              <div key={l} className="border-bordeaux/60 border-t-2 pt-4">
+                <dt className="text-stone order-2 mt-1 text-xs tracking-[0.1em] uppercase">{l}</dt>
+                <dd className="font-heading text-bordeaux text-3xl font-bold md:text-4xl">{n}</dd>
               </div>
             ))}
           </dl>
-          <Link to="/ueber-uns" className="btn-outline mt-9">Über Fliesen Stöcker</Link>
-        </Reveal>
+          <Link to="/ueber-uns" className="text-link mt-8">Mehr über uns <span aria-hidden="true">→</span></Link>
+        </div>
       </div>
     </section>
   );

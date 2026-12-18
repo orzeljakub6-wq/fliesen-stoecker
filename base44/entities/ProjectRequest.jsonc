@@ -59,6 +59,11 @@
         "in_bearbeitung",
         "abgeschlossen"
       ],
+      "enumColors": [
+        "blue",
+        "yellow",
+        "green"
+      ],
       "default": "neu"
     },
     "source_page": {
@@ -76,9 +81,7 @@
   "required": [
     "category",
     "first_name",
-    "last_name",
-    "email",
-    "phone"
+    "email"
   ],
   "rls": {
     "read": {

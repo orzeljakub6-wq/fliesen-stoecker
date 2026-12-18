@@ -65,7 +65,7 @@ export const LOGO_FALLBACK = p("logo.png");
 export const SITE_URL = "https://www.fliesen-stoecker.de";
 
 export const NAV = [
-  { label: "Home", to: "/" },
+  { label: "Startseite", to: "/" },
   { label: "Leistungen", to: "/leistungen", dropdown: true },
   { label: "Ausstellung", to: "/ausstellung" },
   { label: "Über uns", to: "/ueber-uns" },
@@ -139,9 +139,25 @@ export const TIMELINE = [
   { year: "2021 / 2023", title: "Dritte Generation", text: "Philip, Noah und Robin Stöcker, die Söhne von Markus und Patrick, steigen in den Betrieb ein." },
 ];
 
+export const HOME_FAQ = [
+  { q: "Kann ich bei Ihnen auch nur Fliesen kaufen, ohne sie verlegen zu lassen?", a: "Ja. Wir sind als Groß- und Einzelhandel tätig, und es ist selbstverständlich nicht erforderlich, die gelieferten Materialien auch durch uns verlegen zu lassen. Auch andere Fliesenverlegebetriebe können ihr Material über uns beziehen." },
+  { q: "Wo finde ich Ihre Fliesenausstellung und wann haben Sie geöffnet?", a: "Die Ausstellung befindet sich im Meisterhaus an der Friedrich-Ebert-Str. 100 in Recklinghausen. Geöffnet ist Montag bis Freitag von 10 bis 12 und von 13 bis 17 Uhr sowie samstags von 10 bis 13 Uhr. Jeden 1. Sonntag im Monat ist von 14 bis 17 Uhr Schautag – an diesen Sonntagen gibt es keine Beratung und keinen Verkauf." },
+  { q: "Wer verlegt die Fliesen?", a: "Unsere eigenen Fliesenleger. Das gesamte Fliesenlegerteam besteht aus Mitgliedern der Familie Stöcker. Die Geschäftsführer Markus und Patrick Stöcker sind Fliesenlegermeister und selbst auf den Baustellen tätig." },
+  { q: "Können Sie mein neues Bad vorab planen?", a: "Ja. Damit Sie sich Ihr Bauvorhaben besser vorstellen können, erstellen wir auf Wunsch eine 3D-Badplanung. Auch für Terrasse und Balkon entwickeln wir gemeinsam mit Ihnen Konzepte." },
+  { q: "Beliefern Sie auch Baustellen außerhalb von Recklinghausen?", a: "Ja. Wir beliefern Privat- und Großobjekte bundesweit, bei Bedarf mit Kranwagen oder LKW. Die Verlegung übernehmen wir in Recklinghausen, Herne, Gelsenkirchen und der Umgebung." },
+];
+
+// Öffnungszeiten in der Darstellung der Live-Website (Kontaktbereich, Footer)
+export const OPENING_HOURS = {
+  rows: [["Montag bis Freitag", "10:00–12:00 und 13:00–17:00 Uhr"], ["Samstag", "10:00–13:00 Uhr"]],
+  note: "Jeden 1. Sonntag im Monat von 14:00 bis 17:00 Uhr Schautag (keine Beratung, kein Verkauf)",
+};
+export const GOOGLE_PROFILE_URL = "https://www.google.com/maps/place/Fliesen-St%C3%B6cker+Fliesenhandels-+u.+Verlegungsgesellschaft+mbH/@51.6712711,7.0144944,11z/data=!3m1!4b1!4m6!3m5!1s0x47b8e376444ca59d:0x2e17c24e9f4c5b18!8m2!3d51.6711735!4d7.179298!16s%2Fg%2F1tf27r_y";
+
 export const DEFAULT_SETTINGS = {
   company_name: "Fliesen Stöcker",
   phone: "02361 16636",
+  fax: "02361 16655",
   email: "info@fliesen-stoecker.de",
   street: "Friedrich-Ebert-Str. 100",
   zip: "45659",
@@ -155,7 +171,7 @@ export const DEFAULT_SETTINGS = {
   logo_die_meister: DIE_MEISTER_LOGO,
   google_rating: 4.8,
   google_review_count: 22,
-  google_reviews_url: "https://www.google.com/maps/place/Fliesen-St%C3%B6cker+Fliesenhandels-+u.+Verlegungsgesellschaft+mbH/@51.6712711,7.0144944,11z/data=!3m1!4b1!4m6!3m5!1s0x47b8e376444ca59d:0x2e17c24e9f4c5b18!8m2!3d51.6711735!4d7.179298!16s%2Fg%2F1tf27r_y?entry=ttu&g_ep=EgoyMDI2MTEwNC4wIKXMDSoASAFQAw%3D%3D",
+  google_reviews_url: "https://www.google.com/maps/place/Fliesen-St%C3%B6cker+Fliesenhandels-+u.+Verlegungsgesellschaft+mbH/@51.6712711,7.0144944,11z/data=!3m1!4b1!4m6!3m5!1s0x47b8e376444ca59d:0x2e17c24e9f4c5b18!8m2!3d51.6711735!4d7.179298!16s%2Fg%2F1tf27r_y",
   banner_active: false,
   banner_headline: "",
   banner_text: "",
@@ -168,4 +184,4 @@ export const DEFAULT_SETTINGS = {
 };
 
 export const telHref = (phone) => `tel:+49${phone.replace(/[^\d]/g, "").replace(/^0/, "")}`;
-export const MAPS_ROUTE_URL = "https://www.google.com/maps/dir/?api=1&destination=Friedrich-Ebert-Str.+100,+45659+Recklinghausen";
+export const MAPS_ROUTE_URL = "https://www.google.com/maps/dir/?api=1&destination=Friedrich-Ebert-Str.%20100%2C%2045659%20Recklinghausen";

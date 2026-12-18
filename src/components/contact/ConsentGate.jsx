@@ -1,26 +1,18 @@
-import React, { useState } from "react";
+import React from "react";
 import { Link } from "react-router-dom";
 import { setConsent, useConsent } from "@/lib/consent";
 
-// Zwei-Klick-Lösung: externe Inhalte erst nach Zustimmung laden
-export default function ConsentGate({ icon: Icon, text, buttonLabel, dark = false, className = "", children }) {
-  const stored = useConsent();
-  const [once, setOnce] = useState(false);
-  const [always, setAlways] = useState(false);
-  if (stored || once) return children;
-
-  const load = () => { if (always) setConsent(true); setOnce(true); };
+// Zwei-Klick-Lösung wie auf der Live-Website: externe Inhalte erst nach Zustimmung laden.
+// Die Zustimmung wird gespeichert und lässt sich über „Cookie-Einstellungen“ im Footer widerrufen.
+export default function ConsentGate({ text, buttonLabel, className = "", children }) {
+  const consent = useConsent();
+  if (consent) return children;
   return (
-    <div className={`flex flex-col items-center justify-center text-center gap-4 p-6 md:p-10 rounded-[4px] ${dark ? "bg-bone/5 border border-bone/15 text-bone" : "bg-sand border border-anthracite/10"} ${className}`}>
-      <Icon className={`h-8 w-8 ${dark ? "text-bone/80" : "text-bordeaux"}`} strokeWidth={1.5} />
-      <p className={`max-w-sm text-[15px] ${dark ? "text-bone/80" : "text-stone"}`}>
-        {text} Mehr in der <Link to="/datenschutz" className="underline underline-offset-4">Datenschutzerklärung</Link>.
+    <div className={`flex w-full flex-col items-center justify-center gap-4 rounded-[4px] border border-anthracite/10 p-6 text-center md:p-10 ${className}`}>
+      <p className="max-w-sm text-[15px] text-stone">
+        {text} Ihre Einwilligung wird gespeichert und lässt sich über „Cookie-Einstellungen“ widerrufen. Mehr in der <Link to="/datenschutz" className="underline underline-offset-4">Datenschutzerklärung</Link>.
       </p>
-      <button type="button" onClick={load} className={dark ? "btn-light" : "btn-primary"}>{buttonLabel}</button>
-      <label className={`flex items-center gap-2 text-sm cursor-pointer ${dark ? "text-bone/75" : "text-stone"}`}>
-        <input type="checkbox" checked={always} onChange={(e) => setAlways(e.target.checked)} className="h-4 w-4 accent-[#6B1D23]" />
-        Immer laden
-      </label>
+      <button type="button" onClick={() => setConsent(true)} className="btn-primary cursor-pointer">{buttonLabel}</button>
     </div>
   );
 }
