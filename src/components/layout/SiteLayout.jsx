@@ -4,6 +4,7 @@ import NewsBanner from "./NewsBanner";
 import Header from "./Header";
 import Footer from "./Footer";
 import MobileStickyBar from "./MobileStickyBar";
+import CookieBanner from "@/components/consent/CookieBanner";
 
 export default function SiteLayout() {
   return (
@@ -16,6 +17,7 @@ export default function SiteLayout() {
       </main>
       <Footer />
       <MobileStickyBar />
+      <CookieBanner />
     </div>
   );
 }

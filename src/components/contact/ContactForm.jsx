@@ -1,6 +1,7 @@
 import React, { useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { submitProjectRequest } from "@/lib/contactApi";
+import { trackContactConversion } from "@/lib/googleAds";
 
 const FAIL = "Ihre Nachricht konnte leider nicht gesendet werden. Bitte rufen Sie uns an oder schreiben Sie eine E-Mail.";
 const label = "text-stone text-xs tracking-[0.16em] uppercase";
@@ -31,6 +32,7 @@ export default function ContactForm() {
     try {
       await submitProjectRequest({ category: "Kontaktanfrage", first_name: d.name, last_name: "", email: d.email, phone: d.phone, message: d.message, source_page: "/kontakt" });
       form.reset();
+      trackContactConversion();
       setState({ status: "success" });
     } catch {
       setState({ status: "error", message: FAIL });

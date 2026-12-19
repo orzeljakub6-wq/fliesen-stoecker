@@ -2,8 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import { useSiteSettings } from "@/hooks/useSiteSettings";
 import { SERVICES, GOOGLE_PROFILE_URL, telHref } from "@/lib/siteData";
-import { setConsent } from "@/lib/consent";
-import { toast } from "@/components/ui/use-toast";
+import { openCookieSettings } from "@/lib/consent";
 import Logo from "./Logo";
 import OpeningHours from "./OpeningHours";
 
@@ -14,10 +13,6 @@ const link = "hover:text-bone transition-colors";
 
 export default function Footer() {
   const s = useSiteSettings();
-  const resetConsent = () => {
-    setConsent(false);
-    toast({ title: "Cookie-Einstellungen zurückgesetzt", description: "Karte und Rundgang werden erst nach erneuter Zustimmung geladen." });
-  };
   return (
     <footer className="bg-anthracite text-bone/80">
       <div className="container-x pt-16 pb-24 md:pt-20 md:pb-8">
@@ -53,7 +48,7 @@ export default function Footer() {
             <ul className="flex flex-wrap gap-x-6 gap-y-2">
               <li><Link to="/impressum" className={link}>Impressum</Link></li>
               <li><Link to="/datenschutz" className={link}>Datenschutz</Link></li>
-              <li className={link}><button type="button" onClick={resetConsent}>Cookie-Einstellungen</button></li>
+              <li className={link}><button type="button" onClick={openCookieSettings}>Cookie-Einstellungen</button></li>
               <li><a href={GOOGLE_PROFILE_URL} rel="noopener noreferrer" target="_blank" className={link}>Google-Unternehmensprofil</a></li>
             </ul>
           </nav>
