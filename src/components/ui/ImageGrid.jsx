@@ -1,29 +1,29 @@
 import React, { useState } from "react";
 import { Image } from "@/components/ui/image";
-import Reveal from "@/components/ui/Reveal";
 import Lightbox from "@/components/ui/Lightbox";
 
-export default function ImageGrid({ items, cols = "md:grid-cols-3", aspect = "aspect-[4/3]" }) {
+// Bildergalerie wie auf der Live-Website: Bildtitel als Verlauf-Overlay, Klick öffnet die Großansicht.
+export default function ImageGrid({ items, cols = "sm:grid-cols-2 lg:grid-cols-3", aspect = "aspect-[4/3]" }) {
   const [active, setActive] = useState(null);
   return (
     <>
-      <div className={`grid gap-4 md:gap-6 ${cols}`}>
+      <ul className={`grid gap-4 md:gap-5 ${cols}`}>
         {items.map((item, i) => (
-          <Reveal key={`${item.src}-${i}`} delay={(i % 3) * 0.06}>
-            <figure>
-              <button type="button" onClick={() => setActive(i)} className={`group block w-full ${aspect} overflow-hidden rounded-[4px] bg-sand cursor-zoom-in`} aria-label={`Bild vergrößern: ${item.alt}`}>
+          <li key={`${item.src}-${i}`}>
+            <figure className="h-full">
+              <button type="button" onClick={() => setActive(i)} className={`group bg-sand relative block w-full cursor-zoom-in overflow-hidden rounded-[4px] ${aspect}`} aria-label={`Bild vergrößern: ${item.title || item.alt}`}>
                 <Image src={item.src} alt={item.alt} loading="lazy" className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]" />
+                {(item.title || item.category) && (
+                  <span className="from-anthracite/80 text-bone absolute inset-x-0 bottom-0 flex items-baseline justify-between gap-4 bg-gradient-to-t to-transparent p-4 pt-12 text-left">
+                    <span className="font-medium">{item.title}</span>
+                    <span className="text-bone/85 shrink-0 text-xs tracking-[0.12em] uppercase">{item.category}</span>
+                  </span>
+                )}
               </button>
-              {(item.title || item.category) && (
-                <figcaption className="mt-3 flex items-baseline justify-between gap-4">
-                  <span className="font-medium">{item.title}</span>
-                  {item.category && <span className="text-xs uppercase tracking-[0.12em] text-bordeaux shrink-0">{item.category}</span>}
-                </figcaption>
-              )}
             </figure>
-          </Reveal>
+          </li>
         ))}
-      </div>
+      </ul>
       <Lightbox items={items} index={active} onChange={setActive} onClose={() => setActive(null)} />
     </>
   );

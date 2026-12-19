@@ -1,19 +1,16 @@
 import React from "react";
-import Reveal from "@/components/ui/Reveal";
 import { TIMELINE } from "@/lib/siteData";
 
+// Chronik wie auf der Live-Website: senkrechte Linie mit Punkten.
 export default function Timeline() {
-  const items = TIMELINE;
   return (
-    <ol className="ml-2 md:ml-0 border-l md:border-l-0 border-anthracite/15 grid gap-10 md:grid-cols-3 md:gap-x-8 md:gap-y-12">
-      {items.map((it, i) => (
-        <li key={`${it.year}-${i}`} className="relative pl-7 md:pl-0 md:border-t md:border-anthracite/15 md:pt-6">
-          <span className="absolute -left-[8px] top-1 md:left-0 md:-top-[8px] h-[15px] w-[15px] rounded-full bg-bordeaux ring-4 ring-sand" />
-          <Reveal delay={(i % 3) * 0.08}>
-            <p className="font-heading font-extrabold text-2xl text-bordeaux">{it.year}</p>
-            <h3 className="mt-2 text-lg">{it.title}</h3>
-            {it.text && <p className="mt-2 text-[15px] text-stone">{it.text}</p>}
-          </Reveal>
+    <ol className="border-bordeaux/30 relative ml-2 space-y-8 border-l md:ml-4">
+      {TIMELINE.map((t) => (
+        <li key={t.year} className="relative pl-7 md:pl-10">
+          <span aria-hidden="true" className="bg-bordeaux absolute top-2 -left-[5px] h-2.5 w-2.5 rounded-full" />
+          <p className="text-bordeaux font-heading text-sm font-bold tracking-wide">{t.year}</p>
+          <h3 className="mt-1 text-lg md:text-xl">{t.title}</h3>
+          <p className="text-stone mt-1 max-w-2xl text-[15px]">{t.text}</p>
         </li>
       ))}
     </ol>

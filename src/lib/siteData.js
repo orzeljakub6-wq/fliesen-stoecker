@@ -134,6 +134,7 @@ export const TIMELINE = [
   { year: "1974", title: "Gründung", text: "Fliesenlegermeister Bernhard Stöcker macht sich mit einem Fliesenverlegebetrieb selbstständig." },
   { year: "1987", title: "Erste Ausstellung", text: "Die Nachfrage nach Terra-Cotta wächst – gleichzeitig eröffnet die erste eigene Fliesenausstellung." },
   { year: "2002", title: "Zweite Generation", text: "Markus und Patrick Stöcker, seit 2001 Fliesenlegermeister, übernehmen den Betrieb vom Vater." },
+  { year: "2003 / 2005", title: "Netzwerk und Barrierefreiheit", text: "Mitbegründer der Handwerkerkooperation „Die Meister“. 2005 Zertifizierung bei der Deutschen Gesellschaft für Gerontotechnik (GTT) für barrierefreie Gestaltung." },
   { year: "2007", title: "Meisterhaus", text: "Die neue Ausstellung eröffnet als Teil des Informationszentrums der Handwerkerkooperation „Die Meister“." },
   { year: "2015 / 2017", title: "Erweiterung & Gutachter", text: "Die Ausstellung wächst um ein Gebäude mit 300 m². Markus Stöcker wird öffentlich bestellter und vereidigter Sachverständiger." },
   { year: "2021 / 2023", title: "Dritte Generation", text: "Philip, Noah und Robin Stöcker, die Söhne von Markus und Patrick, steigen in den Betrieb ein." },

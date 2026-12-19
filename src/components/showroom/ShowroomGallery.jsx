@@ -17,11 +17,7 @@ const ITEMS = [
   ...[1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => ({ src: `/images/ausstellung-neu-${n}.jpg`, alt: "Blick in die Fliesenausstellung von Fliesen Stöcker" })),
 ];
 
-// Zusätzliche Ausstellungsbilder, fest im Projekt hinterlegt.
+// Bereich „Eindrücke“ der Ausstellungsseite, fest im Projekt hinterlegt.
 export default function ShowroomGallery() {
-  return (
-    <div className="mt-4 md:mt-6">
-      <ImageGrid items={ITEMS} />
-    </div>
-  );
+  return <ImageGrid items={ITEMS} cols="sm:grid-cols-2 lg:grid-cols-4" />;
 }
