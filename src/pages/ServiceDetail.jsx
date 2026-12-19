@@ -3,17 +3,15 @@ import { Link, Navigate, useParams } from "react-router-dom";
 import { usePageMeta } from "@/hooks/usePageMeta";
 import { useJsonLd, breadcrumbLd, AREA_SERVED } from "@/hooks/useJsonLd";
 import PageHero from "@/components/ui/PageHero";
-import PageBreadcrumb from "@/components/ui/PageBreadcrumb";
 import FeatureList from "@/components/ui/FeatureList";
 import ImageGrid from "@/components/ui/ImageGrid";
 import SectionHeader from "@/components/ui/SectionHeader";
-import Reveal from "@/components/ui/Reveal";
+import FaqSection from "@/components/ui/FaqSection";
 import CtaBand from "@/components/ui/CtaBand";
 import { Image } from "@/components/ui/image";
-import ServiceReviews from "@/components/services/ServiceReviews";
+import ReviewsCarousel from "@/components/home/ReviewsCarousel";
 import BeforeAfterSection from "@/components/home/BeforeAfterSection";
 import ServiceNav from "@/components/services/ServiceNav";
-import ServiceFaq from "@/components/services/ServiceFaq";
 import { SERVICES, SITE_URL } from "@/lib/siteData";
 import { SERVICE_PAGES } from "@/lib/servicesContent";
 
@@ -21,7 +19,7 @@ export default function ServiceDetail() {
   const { slug } = useParams();
   const service = SERVICES.find((s) => s.slug === slug);
   const page = SERVICE_PAGES[slug];
-  const crumbs = service ? [{ label: "Home", to: "/" }, { label: "Leistungen", to: "/leistungen" }, { label: service.title, to: service.href }] : [];
+  const crumbs = service ? [{ label: "Startseite", to: "/" }, { label: "Leistungen", to: "/leistungen" }, { label: service.title, to: service.href }] : [];
   usePageMeta(page?.seoTitle || "Leistungen | Fliesen Stöcker", page?.seoDescription || "");
   useJsonLd("breadcrumb", service ? breadcrumbLd(crumbs) : null);
   useJsonLd("service", service ? {
@@ -33,60 +31,63 @@ export default function ServiceDetail() {
     mainEntity: page.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
   } : null);
   if (!service || !page) return <Navigate to="/leistungen" replace />;
-  const anfrage = `/kontakt?bereich=${service.bereich}#anfrage`;
+  const topicsTitle = slug === "eingangsbereiche" ? "Was wir in Eingangsbereichen für Sie tun." : `Was wir bei ${service.title.toLowerCase()} für Sie tun.`;
 
   return (
     <>
-      <PageHero image={page.image} alt={service.alt} label={`Leistungen · ${service.title}`} title={page.heroTitle} text={page.heroText} breadcrumb={<PageBreadcrumb items={crumbs} />}>
-        <Link to={anfrage} className="btn-primary">Projekt anfragen</Link>
-        <Link to="/ausstellung" className="btn-ghost-light">Ausstellung entdecken</Link>
+      <PageHero image={page.image} alt={service.alt} label={service.title} title={page.heroTitle} text={page.heroText} crumbs={crumbs}>
+        <Link to="/kontakt#anfrage" className="btn-light">Projekt anfragen</Link>
+        <Link to="/ausstellung" className="btn-ghost-light">Ausstellung besuchen</Link>
       </PageHero>
 
       <section className="section">
-        <div className="container-x grid gap-8 lg:grid-cols-12">
-          <Reveal className="lg:col-span-4"><SectionHeader label="Einleitung" title={service.title} /></Reveal>
-          <Reveal className="lg:col-span-8 space-y-5 text-lg text-stone" delay={0.1}>{page.intro.map((p) => <p key={p}>{p}</p>)}</Reveal>
+        <div className="container-x grid gap-10 lg:grid-cols-12 lg:gap-16">
+          <div className="text-stone space-y-5 text-lg lg:col-span-6">{page.intro.map((p) => <p key={p}>{p}</p>)}</div>
+          {page.featureImage && (
+            <div className="lg:col-span-6">
+              <div className="bg-sand relative aspect-[4/3] overflow-hidden rounded-[4px]">
+                <Image src={page.featureImage} alt={page.featureAlt} loading="lazy" className="h-full w-full object-cover" />
+              </div>
+            </div>
+          )}
         </div>
       </section>
 
-      {page.featureImage && (
-        <Reveal className="container-x">
-          <div className="aspect-[16/9] md:aspect-[21/9] overflow-hidden rounded-[4px] bg-sand">
-            <Image src={page.featureImage} alt={page.featureAlt} loading="lazy" className="h-full w-full object-cover" />
-          </div>
-        </Reveal>
-      )}
+      <section className="section bg-sand">
+        <div className="container-x">
+          <SectionHeader className="mb-12" label="Das gehört dazu" title={topicsTitle} />
+          <FeatureList items={page.topics} cols="sm:grid-cols-2 lg:grid-cols-3" />
+        </div>
+      </section>
 
       <section className="section">
-        <div className="container-x">
-          <Reveal><SectionHeader label="Leistungsbereiche" title={`Was wir im Bereich ${service.title} umsetzen.`} className="mb-12" /></Reveal>
-          <FeatureList items={page.topics} />
+        <div className="container-x grid gap-12 lg:grid-cols-12 lg:gap-16">
+          <div className="lg:col-span-4"><SectionHeader label="Ablauf" title="So läuft Ihr Projekt ab." /></div>
+          <div className="lg:col-span-8"><FeatureList items={page.process} cols="sm:grid-cols-2" numbered /></div>
         </div>
       </section>
 
-      <section className="bg-sand section">
+      <section className="section bg-sand">
         <div className="container-x">
-          <Reveal><SectionHeader label="Planung & Ablauf" title="So läuft Ihr Projekt ab." className="mb-12" /></Reveal>
-          <FeatureList items={page.process} numbered />
+          <SectionHeader className="mb-12" label="Materialien" title="Welche Materialien in Frage kommen." />
+          <FeatureList items={page.materials} cols="sm:grid-cols-2 lg:grid-cols-3" />
         </div>
       </section>
 
       {page.gallery?.length > 0 && (
-        <section id="galerie" className="section pt-0">
+        <section className="section">
           <div className="container-x">
-            <Reveal><SectionHeader label="Galerie" title="Ausgeführte Arbeiten." className="mb-10" /></Reveal>
+            <SectionHeader className="mb-12" label="Beispiele" title="Aus unseren Projekten." />
             <ImageGrid items={page.gallery} />
           </div>
         </section>
       )}
 
-      <BeforeAfterSection bereich={slug} className={page.gallery?.length > 0 ? "bg-sand" : ""} label="Vorher & Nachher" title={`${service.title}: der Unterschied.`} />
-
-      <ServiceReviews />
-
-      <ServiceFaq items={page.faq} />
+      <BeforeAfterSection bereich={slug} className="bg-sand" />
+      <ReviewsCarousel />
+      <FaqSection className="bg-sand" title={`Häufige Fragen: ${service.title}`} items={page.faq} />
       <ServiceNav current={slug} />
-      <CtaBand title={`Sie planen ein Projekt im Bereich ${service.title}?`} primary={{ label: "Projekt anfragen", to: anfrage }} />
+      <CtaBand />
     </>
   );
 }

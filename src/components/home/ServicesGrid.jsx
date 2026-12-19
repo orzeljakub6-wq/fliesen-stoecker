@@ -4,12 +4,12 @@ import SectionHeader from "@/components/ui/SectionHeader";
 import ServiceTile from "./ServiceTile";
 import { SERVICES } from "@/lib/siteData";
 
-export default function ServicesGrid() {
+export default function ServicesGrid({ title = "Von der einzelnen Fläche bis zur kompletten Sanierung." }) {
   return (
     <section id="leistungen" className="section">
       <div className="container-x">
         <div className="mb-12 flex flex-col gap-6 md:mb-14 md:flex-row md:items-end md:justify-between">
-          <SectionHeader label="Leistungen" title="Von der einzelnen Fläche bis zur kompletten Sanierung." />
+          <SectionHeader label="Leistungen" title={title} />
           <Link to="/leistungen" className="text-link shrink-0 md:mb-2">Alle Leistungen <span aria-hidden="true">→</span></Link>
         </div>
         <ul className="grid gap-8 sm:grid-cols-2 md:gap-6 lg:grid-cols-4">

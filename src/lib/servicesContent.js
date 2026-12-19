@@ -16,8 +16,8 @@ export const SERVICE_PAGES = {
   baeder: {
     seoTitle: "Badsanierung & Badgestaltung in Recklinghausen | Fliesen Stöcker",
     seoDescription: "Bäder planen, sanieren und fliesen: 3D-Planung, Großformatfliesen, Naturstein und barrierefreie Umbauten vom Meisterbetrieb in Recklinghausen.",
-    heroTitle: "Bäder, die geplant sind – nicht nur gefliest.",
-    heroText: "Von der Teilsanierung bis zum vollständig neuen Bad: Wir planen Aufteilung, Material und Ablauf und setzen fachgerecht um.",
+    heroTitle: "Badsanierung und Badgestaltung in Recklinghausen",
+    heroText: "Bäder, die geplant sind – nicht nur gefliest. Von der Teilsanierung bis zum vollständig neuen Bad: Wir planen Aufteilung, Material und Ablauf und setzen fachgerecht um.",
     image: IMG.baeder,
     intro: [
       "Heutzutage ist ein Bad keine „Nasszelle“ mehr, sondern der Raum, in dem Sie gerne in den Tag starten möchten. Umso wichtiger ist, dass Aufteilung, Materialien und Details vor der Umsetzung geklärt sind. Wir nehmen uns dafür Zeit – in der Beratung, in der Planung und in der Ausstellung.",
@@ -84,10 +84,10 @@ export const SERVICE_PAGES = {
       q("Kann mein Badezimmer barrierearm oder altersgerecht umgebaut werden?", "Ja. Häufig lässt sich ein bestehendes Bad mit einer bodengleichen Dusche, breiteren Zugängen oder sinnvoll angeordneten Sanitärobjekten deutlich komfortabler gestalten. Welche Möglichkeiten bestehen, hängt von den räumlichen und technischen Gegebenheiten ab – das prüfen wir bei Ihnen vor Ort."),
     ],  },
   wohnraum: {
-    seoTitle: "Fliesen im Wohnraum – Böden, Estrich & Fußbodenheizung | Fliesen Stöcker",
+    seoTitle: "Fliesen im Wohnraum, Estrich & Fußbodenheizung | Fliesen Stöcker",
     seoDescription: "Großformatfliesen, Holzoptik und Naturstein für Wohnraum, Küche und Flur. Planung, Estrich und Fußbodenheizung aus einer Hand in Recklinghausen.",
-    heroTitle: "Böden, die Räume verbinden.",
-    heroText: "Wohnraum, Küche, Flur und Essbereich mit einem durchgehenden Belag – geplant bis zum Untergrund.",
+    heroTitle: "Fliesen im Wohnraum: Böden, Estrich und Fußbodenheizung in Recklinghausen",
+    heroText: "Böden, die Räume verbinden. Wohnraum, Küche, Flur und Essbereich mit einem durchgehenden Belag – geplant bis zum Untergrund.",
     image: IMG.wohnraum,
     intro: [
       "Ein Fliesenboden im Wohnbereich ist eine Entscheidung für Jahrzehnte. Er muss zu Licht, Möbeln und Nutzung passen, angenehm sein und mit der Fußbodenheizung zusammenspielen.",
@@ -121,16 +121,17 @@ export const SERVICE_PAGES = {
       g(pic("wohnraum-fussbodenheizung-eingefraest.jpg"), "Eingefräste Fußbodenheizung im Estrich"),
       g(pic("wohnraum-fussbodenheizung-elektrisch.jpg"), "Elektrische Fußbodenheizung unter dem Fliesenbelag"),
       g(pic("wohnraum-estrich-verlegung.jpg"), "Vorbereiteter Untergrund für die Verlegung im Wohnbereich"),
+      g(pic("wohnraum-kueche-fliesenspiegel.webp"), "Küche mit weißem Metro-Fliesenspiegel und dunkler Arbeitsplatte"),
     ],    faq: [
       q("Sind Fliesen im Wohnbereich nicht kalt und ungemütlich?", "Nein. Gerade in Verbindung mit einer Fußbodenheizung sind Fliesen ideal, da sie Wärme sehr gut übertragen und speichern. Mit modernen Oberflächen in Holz-, Naturstein- oder Betonoptik lassen sich zudem sehr wohnliche und warme Räume gestalten."),
       q("Welche Fliesen eignen sich am besten für Wohnzimmer, Küche und Essbereich?", "Das hängt vom Einrichtungsstil und der Nutzung ab. Großformatige Fliesen schaffen beispielsweise großzügige, ruhige Flächen mit wenigen Fugen. Wichtig sind aber auch Oberfläche, Beanspruchung und Pflege. Wir helfen Ihnen, Optik und technische Eigenschaften passend miteinander zu verbinden."),
       q("Kann man neue Fliesen auf einen vorhandenen Boden verlegen?", "Oft ja. Fliesen können je nach Zustand des vorhandenen Belags auch auf alten Fliesen oder anderen geeigneten Untergründen verlegt werden. Entscheidend sind Ebenheit, Haftung und Aufbauhöhe. Deshalb prüfen wir zunächst den vorhandenen Boden und entscheiden dann, welche Lösung sinnvoll ist."),
     ],  },
   treppen: {
-    seoTitle: "Treppen fliesen & renovieren | Fliesen Stöcker Recklinghausen",
+    seoTitle: "Treppen fliesen & renovieren Recklinghausen | Fliesen Stöcker",
     seoDescription: "Treppen mit Fliesen, Großformaten oder Naturstein in Blockstufenoptik – Renovierung und Neubelag vom Meisterbetrieb.",
-    heroTitle: "Treppen, die täglich benutzt werden – und gut aussehen.",
-    heroText: "Ob Renovierung oder Neubau: Wir belegen Treppen mit Fliesen, Großformaten und Naturstein – sauber, sicher und passend zum Boden.",
+    heroTitle: "Treppen fliesen in Recklinghausen: Fliesen, Großformat und Naturstein",
+    heroText: "Treppen, die täglich benutzt werden – und gut aussehen. Ob Renovierung oder Neubau: Wir belegen Treppen mit Fliesen, Großformaten und Naturstein – sauber, sicher und passend zum Boden.",
     image: IMG.treppen,
     intro: [
       "Eine Treppe ist eine der am stärksten beanspruchten Flächen im Haus. Sie muss trittsicher sein, Kanten müssen halten, und die Optik zum angrenzenden Boden passen.",
@@ -171,10 +172,10 @@ export const SERVICE_PAGES = {
       q("Was ist für eine Treppe besser – Fliesen oder Naturstein?", "Beides sind langlebige und hochwertige Lösungen. Fliesen bieten eine besonders große Auswahl an Farben, Formaten und Oberflächen, während Naturstein jede Treppe durch seine natürliche Struktur zu einem Unikat macht. Welche Variante besser passt, hängt von Nutzung, gewünschter Optik und Budget ab."),
     ],  },
   bodenaufbereitung: {
-    seoTitle: "Bodenaufbereitung – Reinigung, Versiegelung & Auffrischung | Fliesen Stöcker",
+    seoTitle: "Bodenaufbereitung für Fliesen & Naturstein | Fliesen Stöcker",
     seoDescription: "Bestehende Fliesen- und Natursteinböden reinigen, auffrischen, versiegeln und Schäden beseitigen – professionell aus Recklinghausen.",
-    heroTitle: "Bestehende Böden wieder in Form bringen.",
-    heroText: "Nicht jeder Boden muss raus. Viele Fliesen- und Natursteinflächen lassen sich reinigen, auffrischen und dauerhaft schützen.",
+    heroTitle: "Bodenaufbereitung für Fliesen und Naturstein in Recklinghausen",
+    heroText: "Bestehende Böden wieder in Form bringen. Nicht jeder Boden muss raus. Viele Fliesen- und Natursteinflächen lassen sich reinigen, auffrischen und dauerhaft schützen.",
     image: IMG.boden,
     intro: [
       "Fliesen und Naturstein verlieren mit den Jahren ihren Glanz, Fugen verfärben sich, einzelne Fliesen sind beschädigt. Oft ist das kein Grund für einen neuen Boden.",
@@ -209,10 +210,10 @@ export const SERVICE_PAGES = {
     ],
   },
   balkone: {
-    seoTitle: "Balkon fliesen & sanieren | Fliesen Stöcker Recklinghausen",
+    seoTitle: "Balkon fliesen & sanieren Recklinghausen | Fliesen Stöcker",
     seoDescription: "Balkonsanierung mit frostsicheren Fliesen, klassischen Formaten oder Großformaten – inklusive Abdichtung und Anschlüssen.",
-    heroTitle: "Balkone, die Wetter aushalten.",
-    heroText: "Frostsichere Beläge, funktionierende Abdichtung und saubere Anschlüsse – die Grundlage für einen Balkon ohne Folgeschäden.",
+    heroTitle: "Balkonsanierung und Balkonfliesen in Recklinghausen",
+    heroText: "Balkone, die Wetter aushalten. Frostsichere Beläge, funktionierende Abdichtung und saubere Anschlüsse – die Grundlage für einen Balkon ohne Folgeschäden.",
     image: IMG.balkone,
     intro: [
       "Balkone sind Wind, Regen und Frost ausgesetzt. Schäden entstehen meist nicht am Belag, sondern darunter: an Abdichtung, Gefälle und Anschlüssen.",
@@ -249,10 +250,10 @@ export const SERVICE_PAGES = {
     ],
   },
   terrassen: {
-    seoTitle: "Terrassen mit Naturstein & Großformat | Fliesen Stöcker Recklinghausen",
+    seoTitle: "Terrassenbeläge aus Naturstein & Großformat | Fliesen Stöcker",
     seoDescription: "Terrassen aus Feinsteinzeug, Naturstein und Großformatplatten – fachgerecht geplant und verlegt für dauerhafte Außenflächen.",
-    heroTitle: "Terrassen, die den Wohnraum nach außen fortsetzen.",
-    heroText: "Naturstein und Großformatplatten für Außenflächen, die zum Haus passen und viele Sommer überstehen.",
+    heroTitle: "Terrassenbeläge aus Naturstein und Großformat in Recklinghausen",
+    heroText: "Terrassen, die den Wohnraum nach außen fortsetzen. Naturstein und Großformatplatten für Außenflächen, die zum Haus passen und viele Sommer überstehen.",
     image: IMG.terrassen,
     intro: [
       "Eine gute Terrasse beginnt mit der Frage, wie sie genutzt wird: als Fortsetzung des Wohnraums, als Sitzplatz am Garten oder als Fläche am Pool.",
@@ -300,10 +301,10 @@ export const SERVICE_PAGES = {
     ],
   },
   eingangsbereiche: {
-    seoTitle: "Eingangsbereiche fliesen | Fliesen Stöcker Recklinghausen",
+    seoTitle: "Eingangsbereiche fliesen Recklinghausen | Fliesen Stöcker",
     seoDescription: "Robuste und repräsentative Eingangsbereiche mit Fliesen, Naturstein und Großformaten – für Wohnhäuser und Geschäftsräume.",
-    heroTitle: "Der erste Eindruck hält lange.",
-    heroText: "Eingangsbereiche brauchen Oberflächen, die Schmutz, Nässe und Frequenz vertragen – und trotzdem hochwertig wirken.",
+    heroTitle: "Eingangsbereiche und Hauseingänge fliesen in Recklinghausen",
+    heroText: "Der erste Eindruck hält lange. Eingangsbereiche brauchen Oberflächen, die Schmutz, Nässe und Frequenz vertragen – und trotzdem hochwertig wirken.",
     image: IMG.eingang,
     intro: [
       "Hauseingang, Flur und Treppenhaus werden täglich beansprucht: nasse Schuhe, Kies, Kinderwagen, Einkäufe. Der Belag muss das aushalten und leicht zu reinigen sein.",

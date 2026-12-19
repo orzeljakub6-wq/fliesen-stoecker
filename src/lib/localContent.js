@@ -4,8 +4,8 @@ export const LOCAL_PAGES = {
   recklinghausen: {
     city: "Recklinghausen",
     path: "/fliesenleger-recklinghausen",
-    seoTitle: "Fliesenleger in Recklinghausen – Meisterbetrieb seit 1974 | Fliesen Stöcker",
-    seoDescription: "Fliesen Stöcker: Fliesenleger-Meisterbetrieb in Recklinghausen mit eigener Ausstellung. Badsanierung, Großformatfliesen, Naturstein und barrierefreie Bäder.",
+    seoTitle: "Fliesenleger in Recklinghausen seit 1974 | Fliesen Stöcker",
+    seoDescription: "Fliesenleger-Meisterbetrieb in Recklinghausen mit eigener Ausstellung: Badsanierung, Großformate, Naturstein und barrierefreie Bäder.",
     h1: "Ihr Fliesenleger in Recklinghausen – mit eigener Ausstellung.",
     intro: "Fliesen Stöcker ist seit 1974 in Recklinghausen zu Hause. Unsere Ausstellung an der Friedrich-Ebert-Straße ist der Ort, an dem Projekte beginnen: Hier vergleichen Sie Fliesen, Großformate und Naturstein und sprechen direkt mit denen, die später auch verlegen.",
     image: IMG.echt_showroom,
@@ -24,8 +24,8 @@ export const LOCAL_PAGES = {
   herne: {
     city: "Herne",
     path: "/fliesenleger-herne",
-    seoTitle: "Fliesenleger für Herne – Badsanierung & Fliesen verlegen | Fliesen Stöcker",
-    seoDescription: "Fliesen Stöcker aus Recklinghausen ist Ihr Fliesenleger-Meisterbetrieb für Herne: Badsanierung, Fliesen verlegen, Großformate, Naturstein und barrierefreie Bäder.",
+    seoTitle: "Fliesenleger für Herne – Badsanierung & Fliesen | Fliesen Stöcker",
+    seoDescription: "Fliesenleger-Meisterbetrieb aus Recklinghausen für Herne: Badsanierung, Fliesen verlegen, Großformate, Naturstein und barrierefreie Bäder.",
     h1: "Fliesenleger für Herne: Bäder, Böden und Sanierung vom Meisterbetrieb.",
     intro: "Herne liegt direkt vor unserer Tür. Von unserem Standort in Recklinghausen betreuen wir Projekte in Herne-Mitte, Wanne-Eickel, Sodingen und den weiteren Stadtteilen – mit derselben Sorgfalt wie im eigenen Ort.",
     image: IMG.badsanierung,
@@ -44,8 +44,8 @@ export const LOCAL_PAGES = {
   gelsenkirchen: {
     city: "Gelsenkirchen",
     path: "/fliesenleger-gelsenkirchen",
-    seoTitle: "Fliesenleger für Gelsenkirchen – Fliesen, Naturstein & Bad | Fliesen Stöcker",
-    seoDescription: "Fliesen Stöcker verlegt Fliesen in Gelsenkirchen: Badsanierung, Großformatfliesen, Naturstein, Terrassen und barrierefreie Bäder vom Meisterbetrieb aus Recklinghausen.",
+    seoTitle: "Fliesenleger für Gelsenkirchen – Fliesen & Bad | Fliesen Stöcker",
+    seoDescription: "Fliesen Stöcker verlegt Fliesen in Gelsenkirchen: Badsanierung, Großformate, Naturstein, Terrassen und barrierefreie Bäder vom Meisterbetrieb.",
     h1: "Fliesen verlegen in Gelsenkirchen – geplant in Recklinghausen, umgesetzt bei Ihnen.",
     intro: "Ob Buer, Erle, Horst oder die Altstadt: Für Kunden aus Gelsenkirchen sind wir der Fliesenleger-Meisterbetrieb aus der Nachbarschaft – mit einer Ausstellung, in der Sie Materialien vergleichen, bevor entschieden wird.",
     image: IMG.projektTerrasse,

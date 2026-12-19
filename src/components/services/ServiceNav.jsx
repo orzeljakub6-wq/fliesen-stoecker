@@ -1,18 +1,20 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight } from "lucide-react";
+import SectionHeader from "@/components/ui/SectionHeader";
 import { SERVICES } from "@/lib/siteData";
 
+// „Weitere Leistungen“ als Linkliste wie auf der Live-Website.
 export default function ServiceNav({ current }) {
   return (
-    <section className="border-t border-anthracite/10">
-      <div className="container-x py-10 md:py-12">
-        <p className="text-xs font-semibold uppercase tracking-[0.14em] text-stone">Weitere Leistungen</p>
-        <ul className="mt-4 flex flex-wrap gap-2">
+    <section className="section">
+      <div className="container-x">
+        <SectionHeader className="mb-8" label="Weitere Leistungen" title="Das könnte Sie auch interessieren." />
+        <ul className="border-anthracite/10 divide-anthracite/10 divide-y border-y">
           {SERVICES.filter((s) => s.slug !== current).map((s) => (
             <li key={s.slug}>
-              <Link to={s.href} className="inline-flex items-center gap-1.5 rounded-[4px] border border-anthracite/15 px-4 py-2 text-[15px] font-medium hover:border-bordeaux hover:text-bordeaux transition-colors">
-                {s.title} <ArrowRight className="h-3.5 w-3.5" />
+              <Link to={s.href} className="group flex items-center justify-between gap-4 py-4">
+                <span className="group-hover:text-bordeaux font-medium transition-colors">{s.title}</span>
+                <span aria-hidden="true" className="text-bordeaux">→</span>
               </Link>
             </li>
           ))}

@@ -1,39 +1,28 @@
 export const IMPRESSUM_DEFAULT = `## Angaben gemäß § 5 DDG
-
-**Fliesen Stöcker**  
-[Rechtsform ergänzen]  
+Fliesen-Stöcker Fliesenhandels- u. Verlegungsgesellschaft mbH  
 Friedrich-Ebert-Str. 100  
 45659 Recklinghausen
 
-**Vertreten durch:** Markus Stöcker und Patrick Stöcker
+Vertreten durch: Markus Stöcker, Patrick Stöcker
 
-**Kontakt**  
-Telefon: 02361 16636  
-E-Mail: info@fliesen-stoecker.de
+## Kontakt
+Telefon: [02361 16636](tel:+49236116636)  
+Fax: 02361 16655  
+E-Mail: [info@fliesen-stoecker.de](mailto:info@fliesen-stoecker.de)
 
-**Umsatzsteuer-ID**  
-Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG: [ergänzen]
+## Registereintrag
+Registergericht: Amtsgericht Recklinghausen  
+Registernummer: HRB 4078
 
-**Berufsbezeichnung und berufsrechtliche Regelungen**  
-Berufsbezeichnung: Fliesen-, Platten- und Mosaiklegermeister (verliehen in Deutschland)  
-Zuständige Kammer: [ergänzen, vermutlich Handwerkskammer Münster]  
-Eintragung in die Handwerksrolle: [ergänzen]  
-Öffentlich bestellter und vereidigter Sachverständiger: Markus Stöcker, bestellt durch [ergänzen]
+## Umsatzsteuer
+Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG: DE812669883
 
-**Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV**  
-[ergänzen]
+## Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
+Markus Stöcker  
+Friedrich-Ebert-Str. 100, 45659 Recklinghausen
 
 ## Verbraucherstreitbeilegung
 Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
-
-## Haftung für Inhalte
-Die Inhalte dieser Seiten wurden mit größter Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte können wir jedoch keine Gewähr übernehmen. Als Diensteanbieter sind wir für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich.
-
-## Haftung für Links
-Unser Angebot enthält Links zu externen Websites Dritter, auf deren Inhalte wir keinen Einfluss haben. Deshalb können wir für diese fremden Inhalte auch keine Gewähr übernehmen. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber der Seiten verantwortlich.
-
-## Urheberrecht
-Die durch die Seitenbetreiber erstellten Inhalte und Werke auf diesen Seiten unterliegen dem deutschen Urheberrecht. Die Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung außerhalb der Grenzen des Urheberrechtes bedürfen der schriftlichen Zustimmung des jeweiligen Autors bzw. Erstellers.
 `;
 
 export const DATENSCHUTZ_DEFAULT = `## 1. Verantwortlicher
