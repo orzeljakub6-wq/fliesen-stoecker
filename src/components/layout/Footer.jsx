@@ -42,18 +42,18 @@ export default function Footer() {
             <Link to="/kontakt#anfrage" className="btn-light mt-6 !py-3">Projekt anfragen</Link>
           </section>
         </div>
-        <div className="border-bone/15 text-bone/60 mt-14 flex flex-col justify-between gap-4 border-t pt-6 text-sm md:flex-row md:items-center">
-          <p>© {new Date().getFullYear()} Fliesen-Stöcker Fliesenhandels- u. Verlegungsgesellschaft mbH</p>
-          <nav aria-label="Rechtliches">
-            <ul className="flex flex-wrap gap-x-6 gap-y-2">
-              <li><Link to="/impressum" className={link}>Impressum</Link></li>
-              <li><Link to="/datenschutz" className={link}>Datenschutz</Link></li>
-              <li className={link}><button type="button" onClick={openCookieSettings}>Cookie-Einstellungen</button></li>
-              <li><a href={GOOGLE_PROFILE_URL} rel="noopener noreferrer" target="_blank" className={link}>Google-Unternehmensprofil</a></li>
-            </ul>
-          </nav>
+        <nav aria-label="Rechtliches" className="text-bone/60 mt-14 text-sm">
+          <ul className="flex flex-wrap gap-x-6 gap-y-2 md:justify-end">
+            <li><Link to="/impressum" className={link}>Impressum</Link></li>
+            <li><Link to="/datenschutz" className={link}>Datenschutz</Link></li>
+            <li className={link}><button type="button" onClick={openCookieSettings}>Cookie-Einstellungen</button></li>
+            <li><a href={GOOGLE_PROFILE_URL} rel="noopener noreferrer" target="_blank" className={link}>Google-Unternehmensprofil</a></li>
+          </ul>
+        </nav>
+        <div className="border-bone/15 text-bone/60 mt-6 flex flex-col justify-between gap-4 border-t pt-6 text-sm md:flex-row md:items-center">
+          <p>© {new Date().getFullYear()} Fliesen-Stöcker Fliesenhandels- u. Verlegungsgesellschaft mbH · Alle Rechte vorbehalten</p>
+          <p>Design und Entwicklung von <a href="https://www.brandtiger.de" target="_blank" rel="noopener noreferrer" className="hover:text-bone font-bold transition-colors">Brandtiger.de</a></p>
         </div>
-        <p className="text-bone/40 mt-6 text-xs md:text-right">made by <a href="https://www.brandtiger.de" target="_blank" rel="noopener noreferrer" className="hover:text-bone/70 transition-colors">Brandtiger</a></p>
       </div>
     </footer>
   );
