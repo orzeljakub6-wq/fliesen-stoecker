@@ -4,6 +4,7 @@ import "@fontsource/inter/600.css";
 import "@fontsource/manrope/600.css";
 import "@fontsource/manrope/700.css";
 import "@fontsource/manrope/800.css";
+import { useEffect } from "react";
 import { Toaster } from "@/components/ui/toaster"
 import { QueryClientProvider } from '@tanstack/react-query'
 import { queryClientInstance } from '@/lib/query-client'
@@ -21,8 +22,33 @@ import LegalPage from '@/pages/LegalPage';
 import NotFound from '@/pages/NotFound';
 import SchoenerWohnenFliesen from '@/pages/SchoenerWohnenFliesen';
 
+// Einzelpaket (`npm run build:swf`): enthält nur die SCHÖNER-WOHNEN-Seite für den gleichnamigen
+// Unterordner. Alle anderen Links führen per normalem Seitenaufruf auf die bestehende Website.
+const SWF_ONLY = import.meta.env.MODE === "swf";
+
+function LeaveToMainSite() {
+  useEffect(() => { window.location.reload(); }, []);
+  return null;
+}
+
+function SwfApp() {
+  return (
+    <Router>
+      <ScrollToTop />
+      <Routes>
+        <Route element={<SiteLayout />}>
+          <Route path="/schoener-wohnen-fliesen" element={<SchoenerWohnenFliesen />} />
+          <Route path="/schoener-wohnen-fliesen/index.html" element={<SchoenerWohnenFliesen />} />
+        </Route>
+        <Route path="*" element={<LeaveToMainSite />} />
+      </Routes>
+    </Router>
+  )
+}
+
 // Rein statische Website: keine Anmeldung, kein Admin-Bereich, keine Datenbank.
 function App() {
+  if (SWF_ONLY) return <SwfApp />;
   return (
     <QueryClientProvider client={queryClientInstance}>
       <Router>

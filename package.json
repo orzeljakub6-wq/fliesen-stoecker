@@ -4,8 +4,9 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "build:swf": "vite build --mode swf && node scripts/static-pages.mjs swf",
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build && node scripts/static-pages.mjs",
     "lint": "eslint . --quiet",
     "lint:fix": "eslint . --fix",
     "typecheck": "tsc -p ./jsconfig.json",

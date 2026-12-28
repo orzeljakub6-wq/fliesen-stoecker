@@ -7,7 +7,7 @@ import { telHref } from "@/lib/siteData";
 export default function MobileStickyBar() {
   const { pathname } = useLocation();
   const s = useSiteSettings();
-  if (pathname === "/kontakt") return null;
+  if (/^\/kontakt\/?$/.test(pathname)) return null;
   return (
     <div className="border-anthracite/10 bg-bone/95 fixed inset-x-0 bottom-0 z-30 grid grid-cols-2 gap-2 border-t p-2.5 backdrop-blur-sm md:hidden">
       <a href={telHref(s.phone)} className="btn-outline !px-3 !py-3 text-center">Anrufen</a>

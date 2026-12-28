@@ -1,14 +1,18 @@
-// EINZIGE Stelle mit Backend-Anbindung: das Anfrageformular.
-// Beim Export auf eigenes Hosting hier nur diese zwei Funktionen ersetzen
-// (z. B. durch einen Formspree-/Netlify-/eigenen API-Endpunkt oder ein mailto:).
-import { base44 } from "@/api/base44Client";
+// Versand beider Formulare über das PHP-Mailskript, das auf dem Strato-Webspace liegt (/mail/send.php).
+// Das Skript ist nicht Teil dieses Projekts und darf auf dem Server nicht gelöscht werden.
+// Felder und Längen: name ≤ 120, email ≤ 200, phone ≤ 50, message 10–5000, website (Spamfalle), startedAt.
+const ENDPOINT = "/mail/send.php";
 
-// Sendet eine Projektanfrage. Muss bei Fehler eine Exception werfen.
-export async function submitProjectRequest(payload) {
-  return base44.entities.ProjectRequest.create(payload);
-}
-
-// Lädt einen Anhang hoch und liefert { file_uri }. Optional – kann beim Export entfallen.
-export async function uploadAttachment(file) {
-  return base44.integrations.Core.UploadPrivateFile({ file });
+// Wirft bei Fehlern; `userMessage` enthält – falls vorhanden – den Hinweis des Servers.
+export async function sendContactMail(data) {
+  const res = await fetch(ENDPOINT, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", Accept: "application/json" },
+    body: JSON.stringify(data),
+  });
+  const body = await res.json().catch(() => null);
+  // Ohne JSON-Antwort (z. B. Skript fehlt) gilt die Nachricht als nicht gesendet.
+  if (!res.ok || !body || body.error) {
+    throw Object.assign(new Error("send failed"), { userMessage: body?.error });
+  }
 }

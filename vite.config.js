@@ -3,7 +3,13 @@ import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
-export default defineConfig({
+// Modus "swf": nur die SCHÖNER-WOHNEN-Seite, lauffähig im Unterordner /schoener-wohnen-fliesen/.
+export default defineConfig(({ mode }) => ({
+  ...(mode === 'swf' && {
+    base: '/schoener-wohnen-fliesen/',
+    publicDir: false, // benötigte Dateien kopiert scripts/static-pages.mjs
+    build: { outDir: 'dist-swf' },
+  }),
   plugins: [
     base44({
       // Support for legacy code that imports the base44 SDK with @/integrations, @/entities, etc.
@@ -11,9 +17,9 @@ export default defineConfig({
       legacySDKImports: process.env.BASE44_LEGACY_SDK_IMPORTS === 'true',
       hmrNotifier: true,
       navigationNotifier: true,
-      analyticsTracker: true,
+      analyticsTracker: false, // statisches Hosting: kein Base44-Tracking
       visualEditAgent: true
     }),
     react(),
   ]
-});
+}));

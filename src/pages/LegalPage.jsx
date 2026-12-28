@@ -1,17 +1,19 @@
 import React from "react";
 import ReactMarkdown from "react-markdown";
 import { usePageMeta } from "@/hooks/usePageMeta";
+import { PAGE_META } from "@/lib/pageMeta";
 import { useSiteSettings } from "@/hooks/useSiteSettings";
 
 const META = {
-  impressum: { title: "Impressum", field: "impressum_markdown", seo: "Impressum | Fliesen Stöcker", desc: "Impressum von Fliesen Stöcker, Recklinghausen." },
-  datenschutz: { title: "Datenschutzerklärung", field: "datenschutz_markdown", seo: "Datenschutz | Fliesen Stöcker", desc: "Datenschutzerklärung von Fliesen Stöcker, Recklinghausen." },
+  impressum: { title: "Impressum", field: "impressum_markdown" },
+  datenschutz: { title: "Datenschutzerklärung", field: "datenschutz_markdown" },
 };
 
 // Rechtliche Seiten im schlichten Aufbau der Live-Website (ohne Bildkopf).
 export default function LegalPage({ kind }) {
   const m = META[kind];
-  usePageMeta(m.seo, m.desc);
+  const meta = PAGE_META[`/${kind}`];
+  usePageMeta(meta.title, meta.description);
   const s = useSiteSettings();
   return (
     <>

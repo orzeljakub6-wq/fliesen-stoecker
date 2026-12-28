@@ -15,7 +15,7 @@ export const BEREICH_MAP = {
 
 export const EMPTY_FORM = {
   category: "", project_type: "", stage: "", timeframe: "",
-  message: "", attachments: [],
+  message: "",
   first_name: "", last_name: "", email: "", phone: "", zip: "", city: "",
   privacy_accepted: false,
 };
@@ -34,4 +34,18 @@ export function validateContact(f) {
   if (f.zip && !/^\d{5}$/.test(f.zip.trim())) e.zip = "Bitte geben Sie eine fünfstellige PLZ an.";
   if (!f.privacy_accepted) e.privacy_accepted = "Bitte stimmen Sie der Verarbeitung Ihrer Angaben zu.";
   return e;
+}
+
+// Macht aus den Formularschritten eine lesbare E-Mail für /mail/send.php.
+export function buildMail(f) {
+  const rows = [
+    ["Kategorie", f.category], ["Vorhaben", f.project_type], ["Projektstand", f.stage], ["Zeitraum", f.timeframe],
+    ["PLZ / Ort", `${f.zip.trim()} ${f.city.trim()}`.trim()],
+  ].map(([k, v]) => `${k}: ${v || "–"}`);
+  return {
+    name: `${f.first_name.trim()} ${f.last_name.trim()}`.slice(0, 120),
+    email: f.email.trim(),
+    phone: f.phone.trim().slice(0, 50),
+    message: ["Projektanfrage über die Startseite", "", ...rows, "", "Beschreibung:", f.message.trim() || "–"].join("\n"),
+  };
 }

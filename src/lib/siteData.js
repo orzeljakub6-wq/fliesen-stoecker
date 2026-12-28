@@ -1,7 +1,7 @@
 import { IMPRESSUM_DEFAULT, DATENSCHUTZ_DEFAULT } from "./legalDefaults";
 
 // Alle Bilder liegen als feste Dateien im Projekt (public/images) – keine externen Quellen, keine Datenbank.
-const p = (file) => `/images/${file}`;
+const p = (file) => `${import.meta.env.BASE_URL}images/${file}`;
 
 export const IMG = {
   // Meisterhaus (Außen)
@@ -167,17 +167,12 @@ export const DEFAULT_SETTINGS = {
   instagram_url: "",
   facebook_url: "",
   maps_embed_url: "https://www.google.com/maps?q=Friedrich-Ebert-Str.+100,+45659+Recklinghausen&output=embed",
-  tour_3d_url: "https://www.fliesen-stoecker.de/vtour/vtour/tour.html",
+  tour_3d_url: "/rundgang/",
   die_meister_url: "http://www.diemeister.net/",
   logo_die_meister: DIE_MEISTER_LOGO,
   google_rating: 4.8,
   google_review_count: 22,
   google_reviews_url: "https://www.google.com/maps/place/Fliesen-St%C3%B6cker+Fliesenhandels-+u.+Verlegungsgesellschaft+mbH/@51.6712711,7.0144944,11z/data=!3m1!4b1!4m6!3m5!1s0x47b8e376444ca59d:0x2e17c24e9f4c5b18!8m2!3d51.6711735!4d7.179298!16s%2Fg%2F1tf27r_y",
-  banner_active: false,
-  banner_headline: "",
-  banner_text: "",
-  banner_link: "",
-  banner_link_text: "",
   impressum_markdown: IMPRESSUM_DEFAULT,
   datenschutz_markdown: DATENSCHUTZ_DEFAULT,
   logo_url: "",

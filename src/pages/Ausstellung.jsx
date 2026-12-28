@@ -1,5 +1,6 @@
 import React from "react";
 import { usePageMeta } from "@/hooks/usePageMeta";
+import { PAGE_META } from "@/lib/pageMeta";
 import { useJsonLd, breadcrumbLd } from "@/hooks/useJsonLd";
 import PageHero from "@/components/ui/PageHero";
 import SectionHeader from "@/components/ui/SectionHeader";
@@ -24,7 +25,7 @@ const AREAS = [
 ];
 
 export default function Ausstellung() {
-  usePageMeta("Fliesenausstellung in Recklinghausen | Fliesen Stöcker", "Die Fliesenausstellung von Fliesen Stöcker in Recklinghausen: Wandfliesen, Bodenfliesen, Großformate, Naturstein und Cotto – mit persönlicher Beratung und virtuellem Rundgang.");
+  usePageMeta(PAGE_META["/ausstellung"].title, PAGE_META["/ausstellung"].description);
   useJsonLd("breadcrumb", breadcrumbLd(CRUMBS));
   return (
     <>

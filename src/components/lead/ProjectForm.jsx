@@ -1,9 +1,8 @@
 import React, { useRef, useState } from "react";
-import { useLocation } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowLeft, ArrowRight, Loader2 } from "lucide-react";
-import { submitProjectRequest } from "@/lib/contactApi";
-import { STEPS, EMPTY_FORM, BEREICH_MAP, ERROR_TEXT, validateContact } from "./formOptions";
+import { sendContactMail } from "@/lib/contactApi";
+import { STEPS, EMPTY_FORM, BEREICH_MAP, ERROR_TEXT, validateContact, buildMail } from "./formOptions";
 import SelectionTiles from "./SelectionTiles";
 import DetailsStep from "./DetailsStep";
 import ContactStep from "./ContactStep";
@@ -15,16 +14,15 @@ const initial = () => {
 };
 
 export default function ProjectForm() {
-  const { pathname } = useLocation();
   const [{ form, step }, setState] = useState(initial);
   const [saving, setSaving] = useState(false);
-  const [uploading, setUploading] = useState(false);
   const [done, setDone] = useState(false);
   const [error, setError] = useState("");
   const [touched, setTouched] = useState({});
   const honeypot = useRef(null);
   const submitLock = useRef(false);
   const timer = useRef(null);
+  const startedAt = useRef(Date.now());
 
   const setForm = (fn) => setState((s) => ({ ...s, form: fn(s.form) }));
   const setStep = (n) => setState((s) => ({ ...s, step: n }));
@@ -33,7 +31,7 @@ export default function ProjectForm() {
   const isLast = step === STEPS.length - 1;
   const errors = validateContact(form);
   const contactValid = Object.keys(errors).length === 0;
-  const canContinue = current.options ? Boolean(form[current.key]) : !uploading;
+  const canContinue = current.options ? Boolean(form[current.key]) : true;
 
   const next = () => setState((s) => ({ ...s, step: Math.min(s.step + 1, STEPS.length - 1) }));
   const choose = (opt) => { update({ [current.key]: opt }); clearTimeout(timer.current); timer.current = setTimeout(next, 220); };
@@ -47,12 +45,10 @@ export default function ProjectForm() {
     submitLock.current = true;
     setSaving(true); setError("");
     try {
-      await submitProjectRequest({
-        ...form, email: form.email.trim(), phone: form.phone.trim(), status: "neu", source_page: pathname,
-      });
+      await sendContactMail({ ...buildMail(form), website: "", startedAt: startedAt.current });
       setDone(true);
-    } catch {
-      setError(ERROR_TEXT);
+    } catch (err) {
+      setError(err.userMessage || ERROR_TEXT);
     } finally {
       setSaving(false); submitLock.current = false;
     }
@@ -79,7 +75,7 @@ export default function ProjectForm() {
         <motion.div key={step} initial={{ opacity: 0, x: 24 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -16 }} transition={{ duration: 0.35 }} className="mt-10 min-h-[280px]">
           <h3 id="lead-step-title" className="text-2xl md:text-3xl mb-8">{current.title}</h3>
           {current.options && <SelectionTiles options={current.options} value={form[current.key]} onSelect={choose} labelledBy="lead-step-title" />}
-          {current.key === "details" && <DetailsStep form={form} update={update} onUploading={setUploading} />}
+          {current.key === "details" && <DetailsStep form={form} update={update} />}
           {current.key === "contact" && <ContactStep form={form} update={update} errors={errors} touched={touched} onBlur={(k) => setTouched((t) => ({ ...t, [k]: true }))} />}
         </motion.div>
       </AnimatePresence>

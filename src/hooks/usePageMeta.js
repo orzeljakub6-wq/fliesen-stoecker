@@ -15,7 +15,7 @@ function setTag(selector, attr, key, value) {
 export function usePageMeta(title, description) {
   useEffect(() => {
     const path = window.location.pathname;
-    const url = SITE_URL + (path === "/" ? "/" : path.replace(/\/$/, ""));
+    const url = SITE_URL + path.replace(/\/?$/, "/");
     document.title = title;
     setTag('meta[name="description"]', "name", "description", description || "");
     setTag('link[rel="canonical"]', "rel", "canonical", url);

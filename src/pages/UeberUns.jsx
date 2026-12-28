@@ -1,5 +1,6 @@
 import React from "react";
 import { usePageMeta } from "@/hooks/usePageMeta";
+import { PAGE_META } from "@/lib/pageMeta";
 import { useJsonLd, breadcrumbLd } from "@/hooks/useJsonLd";
 import PageHero from "@/components/ui/PageHero";
 import SectionHeader from "@/components/ui/SectionHeader";
@@ -21,7 +22,7 @@ const VALUES = [
 const AREAS = ["Recklinghausen", "Herne", "Gelsenkirchen", "Kreis Recklinghausen", "Ruhrgebiet"];
 
 export default function UeberUns() {
-  usePageMeta("Über uns – Familienbetrieb seit 1974 | Fliesen Stöcker", "Fliesen Stöcker ist ein Fliesenleger-Meisterbetrieb aus Recklinghausen, seit 1974 in Familienhand – geführt von Markus und Patrick Stöcker.");
+  usePageMeta(PAGE_META["/ueber-uns"].title, PAGE_META["/ueber-uns"].description);
   useJsonLd("breadcrumb", breadcrumbLd(CRUMBS));
   return (
     <>

@@ -1,5 +1,6 @@
 import React from "react";
 import { usePageMeta } from "@/hooks/usePageMeta";
+import { PAGE_META } from "@/lib/pageMeta";
 import { useJsonLd, breadcrumbLd } from "@/hooks/useJsonLd";
 import PageHero from "@/components/ui/PageHero";
 import SectionHeader from "@/components/ui/SectionHeader";
@@ -12,7 +13,7 @@ const CRUMBS = [{ label: "Startseite", to: "/" }, { label: "Kontakt", to: "/kont
 const POINTS = ["Unverbindlich und kostenlos", "Termin in der Ausstellung möglich", "Telefonisch erreichen Sie uns zu den Öffnungszeiten"];
 
 export default function Kontakt() {
-  usePageMeta("Kontakt & Projektanfrage Recklinghausen | Fliesen Stöcker", "Kontakt zu Fliesen Stöcker in Recklinghausen: Telefon, E-Mail, Adresse, Öffnungszeiten und Anfrageformular für Ihr Fliesenprojekt.");
+  usePageMeta(PAGE_META["/kontakt"].title, PAGE_META["/kontakt"].description);
   useJsonLd("breadcrumb", breadcrumbLd(CRUMBS));
   return (
     <>

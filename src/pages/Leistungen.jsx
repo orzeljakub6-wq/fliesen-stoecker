@@ -1,5 +1,6 @@
 import React from "react";
 import { usePageMeta } from "@/hooks/usePageMeta";
+import { PAGE_META } from "@/lib/pageMeta";
 import { useJsonLd, breadcrumbLd } from "@/hooks/useJsonLd";
 import PageHero from "@/components/ui/PageHero";
 import CtaBand from "@/components/ui/CtaBand";
@@ -10,7 +11,7 @@ import { SERVICES, IMG } from "@/lib/siteData";
 const CRUMBS = [{ label: "Startseite", to: "/" }, { label: "Leistungen", to: "/leistungen" }];
 
 export default function Leistungen() {
-  usePageMeta("Leistungen – Fliesen, Naturstein & Sanierung | Fliesen Stöcker", "Bäder, Wohnraum, Treppen, Bodenaufbereitung, Balkone, Terrassen und Eingangsbereiche: alle Leistungen von Fliesen Stöcker in Recklinghausen im Überblick.");
+  usePageMeta(PAGE_META["/leistungen"].title, PAGE_META["/leistungen"].description);
   useJsonLd("breadcrumb", breadcrumbLd(CRUMBS));
   return (
     <>

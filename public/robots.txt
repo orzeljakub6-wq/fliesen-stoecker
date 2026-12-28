@@ -1,5 +1,23 @@
-User-agent: *
+User-Agent: *
 Allow: /
-Disallow: /admin
+
+User-Agent: GPTBot
+User-Agent: OAI-SearchBot
+User-Agent: ChatGPT-User
+User-Agent: ClaudeBot
+User-Agent: Claude-SearchBot
+User-Agent: Claude-User
+User-Agent: anthropic-ai
+User-Agent: PerplexityBot
+User-Agent: Perplexity-User
+User-Agent: Google-Extended
+User-Agent: Applebot-Extended
+User-Agent: Meta-ExternalAgent
+User-Agent: Amazonbot
+User-Agent: DuckAssistBot
+User-Agent: MistralAI-User
+User-Agent: CCBot
+User-Agent: Bytespider
+Allow: /
 
 Sitemap: https://www.fliesen-stoecker.de/sitemap.xml

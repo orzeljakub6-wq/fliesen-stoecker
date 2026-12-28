@@ -1,5 +1,6 @@
 import React from "react";
 import { usePageMeta } from "@/hooks/usePageMeta";
+import { PAGE_META } from "@/lib/pageMeta";
 import Hero from "@/components/home/Hero";
 import ReviewsCarousel from "@/components/home/ReviewsCarousel";
 import VisitSection from "@/components/home/VisitSection";
@@ -15,10 +16,7 @@ import CtaBand from "@/components/ui/CtaBand";
 import { HOME_FAQ } from "@/lib/siteData";
 
 export default function Home() {
-  usePageMeta(
-    "Fliesenleger Recklinghausen – Meisterbetrieb | Fliesen Stöcker",
-    "Fliesenleger-Meisterbetrieb seit 1974 in Recklinghausen: Fliesenausstellung, Groß- und Einzelhandel und eigene Verlegung für Bäder, Wohnraum und Terrassen."
-  );
+  usePageMeta(PAGE_META["/"].title, PAGE_META["/"].description);
   return (
     <>
       <Hero />

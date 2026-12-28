@@ -19,7 +19,7 @@ export default function ContactStep({ form, update, errors, touched, onBlur }) {
         {FIELDS.map(([key, label, type, ac, req]) => (
           <div key={key}>
             <label htmlFor={`lead-${key}`} className="text-xs uppercase tracking-[0.16em] text-stone">{label}{req ? " *" : ""}</label>
-            <input id={`lead-${key}`} name={key} type={type} autoComplete={ac} required={req} inputMode={key === "zip" ? "numeric" : undefined}
+            <input id={`lead-${key}`} name={key} type={type} autoComplete={ac} required={req} maxLength={key === "email" ? 200 : key === "phone" ? 50 : 60} inputMode={key === "zip" ? "numeric" : undefined}
               value={form[key]} onChange={(e) => update({ [key]: e.target.value })} onBlur={() => onBlur(key)}
               aria-invalid={show(key) ? "true" : "false"} aria-describedby={show(key) ? `lead-${key}-err` : undefined} className="field mt-1" />
             {show(key) && <p id={`lead-${key}-err`} className="mt-1.5 text-xs text-[#B42318]">{errors[key]}</p>}
